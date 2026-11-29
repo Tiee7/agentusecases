@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/set-up-transactional-email-for-an-app",
+  "observed_at": "2026-11-29T09:40:25.376849+00:00",
+  "html_sha256": "3fbf89b9d12905c5e943179c764b280e1baa779102e837ecccb03359819cc613",
+  "body_sha256": "5ea815419a0cad4027057f0f8821666036f914005d691bb504e55e74274c1cfe",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Set up transactional email for an app",
+      "sha256": "6d8832ef6019e235bd8e1bfa754d4579c866682d570309dc102abcb28590b159"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "Claude Code set up transactional email for the author's app, added the sending domain's DNS records itself when asked, and built signup, password reset and receipt emails from one prompt.",
+      "sha256": "1e2911b4d4da06c9623564b0a6ba41cd9df2dc438b5070d5c6773ba98001d8f4"
+    },
+    "method": {
+      "status": "observed",
+      "value": "Ryan Robinson connected Claude Code to his MailerSend account through the MailerSend MCP connector. Claude pulled four DNS records for his new sending domain and added them in his DNS area. He made the API key himself and put it in Cloudflare so it stayed out of the chat. One prompt then had Claude build signup, password reset and receipt email templates and wire them into the app.",
+      "sha256": "43ea2518495e33a29f9ec3045f1a4c0c40b80da432744f4945a209cfbbc2bfbe"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "All DNS records passed, and the signup, reset and receipt emails each arrived from his own domain. Claude also checked delivery in MailerSend's activity feed. A WhatsApp code worked in the sandbox.",
+      "sha256": "e5b403b7050822f08ecc91e245394125e800f284da0e160a54191704def21845"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The WhatsApp sandbox only works with your own connected phone, allows 20 codes a day, and needs renewing every hour. Going live takes a paid add-on and Meta template approval.",
+      "sha256": "e6e48d93d78e5812e216968b2db55e9a791c7391aa8ebcebe93cc07015886078"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Claude Code"
+      ],
+      "sha256": "6351b4951d1874cb55c1e66d97a3348e019ee932c91367198c0c5653928df643"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.ryrob.com/send-emails-claude-code/"
+      ],
+      "sha256": "3f2f5dda7132466b0f4c55bd9eb435a1d948211b734568fdfa9e6226f753c1fb"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-28",
+      "sha256": "350603843ffc2a648366b7011bab3debb0f35467d2cf72804d553d51807e5110"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "22cb2cc85d2c5ac4ce2ec3a5ba3efe8f8d8e7b5979be2c88175eacc66e408ddb",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Set up transactional email for an app\nClaude Code set up transactional email for the author's app, added the sending domain's DNS records itself when asked, and built signup, password reset and receipt emails from one prompt.\nDone with\nCC\nClaude Code\nWhat they did\nRyan Robinson connected Claude Code to his MailerSend account through the MailerSend MCP connector. Claude pulled four DNS records for his new sending domain and added them in his DNS area. He made the API key himself and put it in Cloudflare so it stayed out of the chat. One prompt then had Claude build signup, password reset and receipt email templates and wire them into the app.\nHow it went\nAll DNS records passed, and the signup, reset and receipt emails each arrived from his own domain. Claude also checked delivery in MailerSend's activity feed. A WhatsApp code worked in the sandbox.\nWorth knowing\nThe WhatsApp sandbox only works with your own connected phone, allows 20 codes a day, and needs renewing every hour. Going live takes a paid add-on and Meta template approval.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nSet up transactional email for my app in [project folder] using [email provider, e.g. Resend or Postmark] with my sending domain [domain]. Build signup confirmation, password reset and purchase receipt emails that match my app's style, and wire them to the right events in the code. List the DNS records I need to add for the domain and show them to me before you change any DNS yourself. Before sending any real test email, pause and confirm the recipient with me. You're finished when all three emails send successfully to [test address].\nOriginal source: https://www.ryrob.com/send-emails-claude-code/",
+    "body_sha256": "5ea815419a0cad4027057f0f8821666036f914005d691bb504e55e74274c1cfe",
+    "archived_at": "2026-11-29T09:40:25.376849+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-29T09:40:25.376849+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/triage-a-1-600-email-inbox-and-diagnose-site-errors",
+  "observed_at": "2026-11-29T09:40:23.425800+00:00",
+  "html_sha256": "918c97b84a85652a2ae643c870483b59ad16ebe0a07fc3aefd200c5e4089745c",
+  "body_sha256": "0d9fa7b67d00e83e52f5bae65489f4f7a2083f26a114deef4531b48e2d1945e5",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Triage a 1,600-email inbox and diagnose site errors",
+      "sha256": "9aa6415e5a321f7bc42c371b757d42ab476787faaef8eff4f3199878a855f804"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The author used Claude Code to search, categorize and bulk-close inbox emails, then SSH into servers for 15 sites to read error logs and diagnose problems, fixing four sites.",
+      "sha256": "ffcfc4af557a76f11f7f157fff9da8beabfed7c18d6e52a7a6b8b1eefaa147bf"
+    },
+    "method": {
+      "status": "observed",
+      "value": "Austin Ginder gave Claude Code a WP-CLI email tool he built (Missive CLI) plus SSH access to his servers. With short prompts, it searched the inbox by category and bulk-closed the noise. It then SSHed into the sites behind 50 Kinsta error emails, read the logs, and patched files. He stayed in charge of the judgment calls and corrected one wrong diagnosis.",
+      "sha256": "f88623b45325c8d96e1888a63fad5d5834ebd64a7a107a195786f88641726a49"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "Over two sessions in one day it closed 1,600+ emails, reviewed 15 sites over SSH in about 2 minutes, found 4 with real errors, and patched 6 files. Two sites were still down, and one plugin mismatch needed a manual vendor download.",
+      "sha256": "7b231a8aea381f7ba817e003ff70e413f461e17b9777af2febf69e32e5c54e1d"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Review each category before closing it. Claude's first diagnosis of the PHP 8.3 fatal was wrong until the author pushed back.",
+      "sha256": "33eacd3c5892d79f39598a4e76fcb134b05a0d1b6b86a8254b62dcf30a20846b"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Claude Code"
+      ],
+      "sha256": "6351b4951d1874cb55c1e66d97a3348e019ee932c91367198c0c5653928df643"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://anchor.host/1600-emails-in-one-conversation-how-i-triage-my-inbox-with-claude-code/"
+      ],
+      "sha256": "4a20506e781f96a9f7bd61a60382dbd0b1f2f52d705b52fef3145dc86b17292c"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "operations",
+        "label": "Work & Operations"
+      },
+      "sha256": "5be0f6a63485fa147b43ed96520e279a0c66cd689b8b8c4ec86ee533560e3228"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-28",
+      "sha256": "350603843ffc2a648366b7011bab3debb0f35467d2cf72804d553d51807e5110"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "0bc7ff3e99561195f06f4416f00b71c640b275a13e7f1d23b5a1a3d42ca14d1c",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Triage a 1,600-email inbox and diagnose site errors\nThe author used Claude Code to search, categorize and bulk-close inbox emails, then SSH into servers for 15 sites to read error logs and diagnose problems, fixing four sites.\nDone with\nCC\nClaude Code\nWhat they did\nAustin Ginder gave Claude Code a WP-CLI email tool he built (Missive CLI) plus SSH access to his servers. With short prompts, it searched the inbox by category and bulk-closed the noise. It then SSHed into the sites behind 50 Kinsta error emails, read the logs, and patched files. He stayed in charge of the judgment calls and corrected one wrong diagnosis.\nHow it went\nOver two sessions in one day it closed 1,600+ emails, reviewed 15 sites over SSH in about 2 minutes, found 4 with real errors, and patched 6 files. Two sites were still down, and one plugin mismatch needed a manual vendor download.\nWorth knowing\nReview each category before closing it. Claude's first diagnosis of the PHP 8.3 fatal was wrong until the author pushed back.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nHelp me triage my inbox of about [number] emails using [email access method, e.g. a Gmail export or connected mailbox]. Search and group them into categories like [categories, e.g. receipts, newsletters, alerts, needs reply], then show me the groups with counts and a proposed action for each. Before archiving or deleting anything in bulk, pause and show me exactly what you are about to close. Then, for any error alerts about my sites [site list], SSH into [server details] read-only, check the logs, and give me a diagnosis for each with a suggested fix. Ask before changing anything on a server.\nOriginal source: https://anchor.host/1600-emails-in-one-conversation-how-i-triage-my-inbox-with-claude-code/",
+    "body_sha256": "0d9fa7b67d00e83e52f5bae65489f4f7a2083f26a114deef4531b48e2d1945e5",
+    "archived_at": "2026-11-29T09:40:23.425800+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-29T09:40:23.425800+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

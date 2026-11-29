@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/file-voice-notes-to-an-obsidian-kanban-board",
+  "observed_at": "2026-11-29T09:40:37.378599+00:00",
+  "html_sha256": "fbe1d8b7e37ffc39af6c5849e8a3d82a5a6b57fab6150458594daf75e1fb575c",
+  "body_sha256": "9a15933cc4547935db917f744ede01bff361f35632453b2635b0076ee81119e7",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "File voice notes to an Obsidian Kanban board",
+      "sha256": "fc754b9d9eece911b75038f318f6ed29aa71bf215467d4d5fa8163d904873b3f"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "Voice notes are transcribed and sent to Hermes, which confirms on Telegram and files them in Obsidian Kanban; it also helped build a homelab dashboard and Cloudflare tunnel.",
+      "sha256": "29f978962f501fd0db1f44b2e8a7f6901ae2aabce869734da7087dcf10197e99"
+    },
+    "method": {
+      "status": "observed",
+      "value": "One user set up an iPhone lock-screen shortcut triggered by a back tap so they could capture tasks or ideas without unlocking the phone. The shortcut writes a .txt file to iCloud; after it syncs to their Mac, Syncthing sends it to Hermes, which transcribes the note, replies on Telegram, and files it into the right spot on an Obsidian Kanban board.",
+      "sha256": "2997ada09d6a247e93457c7019442ddd167fe9bc8504376200672e7d66bafbbf"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "They said it works quite well and helps them avoid getting distracted by the phone, though the handoff is roundabout and introduces a small delay. In the same thread, another user said Hermes helped build a dashboard for an Arrs stack and Pi-hole and set up a Cloudflare tunnel to it.",
+      "sha256": "2158c6caed2f8dc112c6a99e1b5a0a9c7c715739e90aee983b70711b82c8b706"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The main catch was Apple’s lock-screen restrictions: their workaround was iCloud-to-Mac sync plus Syncthing, rather than sending straight from the phone.",
+      "sha256": "ac32156b5e6d9bbb4048befa72b4205a7b8f7b520af592fc321b768a8edd9fd3"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Hermes Agent"
+      ],
+      "sha256": "f8ea674179336e4a1ac886a45e463f9b8befd4d2ae38c7ffcada8d1351c35fd2"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/hermesagent/comments/1tkefoj/what_have_you_done_with_hermes_agent_this_week"
+      ],
+      "sha256": "eed481df3d79304388f746c64157f653bfb72bd8a3aec4a77b1743eb93d93754"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "life",
+        "label": "Life Admin & Home"
+      },
+      "sha256": "bf3f212414b7ec310a26c320d456a8bcca2c42d47a7f8d64fe240d270c8c3eed"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-28",
+      "sha256": "350603843ffc2a648366b7011bab3debb0f35467d2cf72804d553d51807e5110"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "38687f3a8a65e39df83b6359d5d8f21c642935661de510a82fc42082266100c0",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "File voice notes to an Obsidian Kanban board\nVoice notes are transcribed and sent to Hermes, which confirms on Telegram and files them in Obsidian Kanban; it also helped build a homelab dashboard and Cloudflare tunnel.\nDone with\nHA\nHermes Agent\nWhat they did\nOne user set up an iPhone lock-screen shortcut triggered by a back tap so they could capture tasks or ideas without unlocking the phone. The shortcut writes a .txt file to iCloud; after it syncs to their Mac, Syncthing sends it to Hermes, which transcribes the note, replies on Telegram, and files it into the right spot on an Obsidian Kanban board.\nHow it went\nThey said it works quite well and helps them avoid getting distracted by the phone, though the handoff is roundabout and introduces a small delay. In the same thread, another user said Hermes helped build a dashboard for an Arrs stack and Pi-hole and set up a Cloudflare tunnel to it.\nWorth knowing\nThe main catch was Apple’s lock-screen restrictions: their workaround was iCloud-to-Mac sync plus Syncthing, rather than sending straight from the phone.\nTry it yourself\nwith\nHermes Agent\nCopy prompt\nWhen I send you a transcribed voice note on Telegram, confirm receipt there, then turn it into a card on the Kanban board in my Obsidian vault at [vault path]. Put it in the right column, such as [column names], with a clear title and the details from the note. You are done when the card exists and you have replied with its title and column. Do not delete or move existing cards without asking me.\nOriginal source: https://www.reddit.com/r/hermesagent/comments/1tkefoj/what_have_you_done_with_hermes_agent_this_week",
+    "body_sha256": "9a15933cc4547935db917f744ede01bff361f35632453b2635b0076ee81119e7",
+    "archived_at": "2026-11-29T09:40:37.378599+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-29T09:40:37.378599+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

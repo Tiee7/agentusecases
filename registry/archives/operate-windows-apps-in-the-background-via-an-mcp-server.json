@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/operate-windows-apps-in-the-background-via-an-mcp-server",
+  "observed_at": "2026-11-29T09:39:59.312115+00:00",
+  "html_sha256": "30273374e1db8584da2d62ecd7fa8b721265a48df3e4f8712c3dc621d58c6ae0",
+  "body_sha256": "9a950b899858e2e141939b65599087b1178228511f26f04ceb110760ef0b5af0",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Operate Windows apps in the background via an MCP server",
+      "sha256": "67998b9391967784231c3db1c2269c612a7adb8639d0a885ed34eceb209659c1"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The poster built an MCP server for Claude Code that operates Windows apps in the background, handling some Oracle and remote desktop cases but not apps like Win 11 Paint.\n·\nOct 25, 2025",
+      "sha256": "31d2578735e427d871ff4e3097b86aa5b641a5253c28542816be135bfb5bc26a"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The poster built PC-Control as an MCP server for Claude Code that drives Windows controls in the background by sending window messages and using UI Automation instead of the real mouse or keyboard. It chooses between UI text, OCR, or screenshots to keep tokens down and only sends changed parts after each action; protected windows require the user to approve access in Claude Code, and Word gets a separate insertion point so Claude does not disturb the user’s selection.",
+      "sha256": "fd25adb7951fd002c9c475c077f7c5145e8f8affb94f6e56e63011e4f6c6c9b2"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "They say it works for Windows apps while you keep using the PC and highlights Claude’s actions with an orange cursor. The stated limitation is narrower app coverage than real-mouse tools: Win 11 Paint ignores it, and keyboard shortcuts are not supported.",
+      "sha256": "5bfb96fda4476a81b09613bd334ecf3262fbe9ce2a57442d7dd0790e09df6325"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "It is described as an early open-source MIT release, and the main catch is compatibility: some apps, including Windows 11 Paint, do not respond to this approach.",
+      "sha256": "e84c3d662b847aedca604a9877626f5e4a7d56db419f8a6f2372963426e0e500"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Claude Code"
+      ],
+      "sha256": "6351b4951d1874cb55c1e66d97a3348e019ee932c91367198c0c5653928df643"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/claudeskills/comments/1x12pi5/pccontrol_an_mcp_server_that_lets_claude_use"
+      ],
+      "sha256": "7ec05caf9650350f412d018fea5a61c81caab41dea387403daab9172b4ff8615"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-28",
+      "sha256": "350603843ffc2a648366b7011bab3debb0f35467d2cf72804d553d51807e5110"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "f6b3d4e374376d92b3d90b4961bd82c46e005fbcd7a8c151629512961c925c6c",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Operate Windows apps in the background via an MCP server\nThe poster built an MCP server for Claude Code that operates Windows apps in the background, handling some Oracle and remote desktop cases but not apps like Win 11 Paint.\n·\nOct 25, 2025\nDone with\nCC\nClaude Code\nWhat they did\nThe poster built PC-Control as an MCP server for Claude Code that drives Windows controls in the background by sending window messages and using UI Automation instead of the real mouse or keyboard. It chooses between UI text, OCR, or screenshots to keep tokens down and only sends changed parts after each action; protected windows require the user to approve access in Claude Code, and Word gets a separate insertion point so Claude does not disturb the user’s selection.\nHow it went\nThey say it works for Windows apps while you keep using the PC and highlights Claude’s actions with an orange cursor. The stated limitation is narrower app coverage than real-mouse tools: Win 11 Paint ignores it, and keyboard shortcuts are not supported.\nWorth knowing\nIt is described as an early open-source MIT release, and the main catch is compatibility: some apps, including Windows 11 Paint, do not respond to this approach.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nBuild an MCP server for this machine that lets you operate Windows apps in the background through UI automation, with no mouse takeover. Test it on [app name, e.g. Notepad or a remote desktop session], and for each app report which controls you could read and click and which ones failed. Stop once you have a working server, a short README on how to connect it, and a list of known limitations. Ask me before running any action that would save, send, or delete data in an app.\nOriginal source: https://www.reddit.com/r/claudeskills/comments/1x12pi5/pccontrol_an_mcp_server_that_lets_claude_use",
+    "body_sha256": "9a950b899858e2e141939b65599087b1178228511f26f04ceb110760ef0b5af0",
+    "archived_at": "2026-11-29T09:39:59.312115+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-29T09:39:59.312115+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

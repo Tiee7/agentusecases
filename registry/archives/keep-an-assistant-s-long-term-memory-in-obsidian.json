@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/keep-an-assistant-s-long-term-memory-in-obsidian",
+  "observed_at": "2026-11-29T09:40:43.319145+00:00",
+  "html_sha256": "8173a8e98788ec9c9e769f19f8e65d0e6241a3b769b479db73a5b1150218bc9d",
+  "body_sha256": "b030d312c750dcbdb4c1b3671678635660fd15ea17e4475e0fdc17a1cd4ab0a4",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Keep an assistant's long-term memory in Obsidian",
+      "sha256": "ebd70b2dc03417498370a2a2b7a01a8ba00fc565be8db1ff49d842952bdb0c10"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "Hermes reads from and writes to an Obsidian vault, creating and updating daily notes autonomously as the assistant's long-term memory.",
+      "sha256": "e21c78c698a204c2d51d28eb82658c82b06695431af39a7fc268e63da9ff3bea"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The setup gives Hermes file access to an Obsidian vault plus scheduled jobs that pull in Todoist, Google Calendar, and other data. It keeps a small “hot memory” loaded every turn, promotes stable facts into vault files when that fills up, and creates or updates dated daily notes; the user also seeds core context, preferences, and environment files and can tell it what to log or save.",
+      "sha256": "4cc7375b882ea3f378dabd1638cb30dfa236f7a896f1e0c13a0e3da9e658059d"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "It produced autonomous weekday briefings to Telegram and a searchable timeline of tasks, events, fixes, and decisions in the vault. The post gives no hard performance metrics, and the author notes this was an earlier setup before they later moved to Mnemosyne.",
+      "sha256": "94917f84f9587216dcebd60066debcac5483b3d01186f63a740e9e381603a154"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The main catch is discipline: daily notes are append-only, files need consistent routing and wiki-links, and the only concrete threshold given is promoting hot memory when it reaches about 67% capacity.",
+      "sha256": "bd3922b739a532c2c65853ae426c8f431746cf948a01669f0ee2ce5afabd466e"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Hermes Agent"
+      ],
+      "sha256": "f8ea674179336e4a1ac886a45e463f9b8befd4d2ae38c7ffcada8d1351c35fd2"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/hermesagent/comments/1stz6gd/how_i_use_obsidian_as_the_longterm_memory"
+      ],
+      "sha256": "f77237893c00b94b9da721440554664c08fbd923f395e0ec6f576147d9650899"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "research",
+        "label": "Research & Knowledge"
+      },
+      "sha256": "28ebe5eafeac0c6aa76d45ce6b216f264a795f07a54fca28c54666aebf043199"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-28",
+      "sha256": "350603843ffc2a648366b7011bab3debb0f35467d2cf72804d553d51807e5110"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "43f647994cae84ba7d299a4d66e51cbc68fcadbd7dd6e7625f12606ca0240a9a",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Keep an assistant's long-term memory in Obsidian\nHermes reads from and writes to an Obsidian vault, creating and updating daily notes autonomously as the assistant's long-term memory.\nDone with\nHA\nHermes Agent\nWhat they did\nThe setup gives Hermes file access to an Obsidian vault plus scheduled jobs that pull in Todoist, Google Calendar, and other data. It keeps a small “hot memory” loaded every turn, promotes stable facts into vault files when that fills up, and creates or updates dated daily notes; the user also seeds core context, preferences, and environment files and can tell it what to log or save.\nHow it went\nIt produced autonomous weekday briefings to Telegram and a searchable timeline of tasks, events, fixes, and decisions in the vault. The post gives no hard performance metrics, and the author notes this was an earlier setup before they later moved to Mnemosyne.\nWorth knowing\nThe main catch is discipline: daily notes are append-only, files need consistent routing and wiki-links, and the only concrete threshold given is promoting hot memory when it reaches about 67% capacity.\nTry it yourself\nwith\nHermes Agent\nCopy prompt\nUse my Obsidian vault at [vault path] as your long-term memory. At the end of each day, create or update a daily note with what we worked on, decisions I made, and open follow-ups, and read recent notes before answering questions so you remember context. You are done when today's note exists and links to any related notes. Do not rewrite or delete my own notes, only add to them.\nOriginal source: https://www.reddit.com/r/hermesagent/comments/1stz6gd/how_i_use_obsidian_as_the_longterm_memory",
+    "body_sha256": "b030d312c750dcbdb4c1b3671678635660fd15ea17e4475e0fdc17a1cd4ab0a4",
+    "archived_at": "2026-11-29T09:40:43.319145+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-29T09:40:43.319145+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

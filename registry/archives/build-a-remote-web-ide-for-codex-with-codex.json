@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/build-a-remote-web-ide-for-codex-with-codex",
+  "observed_at": "2026-11-29T09:40:09.390437+00:00",
+  "html_sha256": "db7b0dbe6e7586795c4175ec94e7693eb908dbe0fd8654a71b3fb6cc8305d3ee",
+  "body_sha256": "3fadf485a9c80a698ac27bbe106d1ea06471fe08f6e94946af54b0d38307796e",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Build a remote web IDE for Codex with Codex",
+      "sha256": "50578b40c9a89b8bda78d8c8c42e96f0a5e0cb037b7d6297cd54a75c28a21c8a"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The author had Codex build a mobile/web UI with chat and autopilot to manage Codex remotely, though it still doesn't match the VS Code extension's behavior.\n·\nFeb 27, 2026",
+      "sha256": "fe758d93ec013b7836e4c48f53b60ecc9ce1f73188b6667c41a81c727986dec4"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The author had Codex build a remote web IDE so they could manage active Codex projects from a phone or while traveling instead of saving notes for later. The setup used separate project workspaces for local and SSH repos, with a file tree, editor, terminal, @file context controls, model selection, and two modes: chat for single-request loops and autopilot for background multi-step jobs with step limits, retries, logs, status, token/cost tracking, resume after the browser closes, plus git actions and TODO-based task generation.",
+      "sha256": "f8d07b9fea6f043f06bf649db778145842291c92b4a73573739b654ac3d3fbfc"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "It worked well enough to support short tasks in chat mode and longer runs in autopilot, but the author says it still was not as smooth or reliable as using Codex directly in the VS Code extension. They specifically call out tool-step/time limits, context quality, git conflicts, and job reliability as remaining problems.",
+      "sha256": "e9d8e4ea8f5b07df1633ee10a7b3e5cce6e0865d481d6b250d33fd97a8724787"
+    },
+    "notes": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Codex"
+      ],
+      "sha256": "0209e5290d7602c2118c7b23078c00bab8c73baf63cb9fc86f5b416703b107b7"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/codex/comments/1r7p1gd/built_a_mobileweb_ui_for_codex_chat_autopilot_but"
+      ],
+      "sha256": "50aa912413c606afee4d55aa6e8df4112de31b6e3266bbc4d1ca6a0efd0ee586"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-28",
+      "sha256": "350603843ffc2a648366b7011bab3debb0f35467d2cf72804d553d51807e5110"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "1df71ad680e2c9d48e9b990acf0d6e28c38c39c635505917ae24444e46549308",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Build a remote web IDE for Codex with Codex\nThe author had Codex build a mobile/web UI with chat and autopilot to manage Codex remotely, though it still doesn't match the VS Code extension's behavior.\n·\nFeb 27, 2026\nDone with\nCX\nCodex\nWhat they did\nThe author had Codex build a remote web IDE so they could manage active Codex projects from a phone or while traveling instead of saving notes for later. The setup used separate project workspaces for local and SSH repos, with a file tree, editor, terminal, @file context controls, model selection, and two modes: chat for single-request loops and autopilot for background multi-step jobs with step limits, retries, logs, status, token/cost tracking, resume after the browser closes, plus git actions and TODO-based task generation.\nHow it went\nIt worked well enough to support short tasks in chat mode and longer runs in autopilot, but the author says it still was not as smooth or reliable as using Codex directly in the VS Code extension. They specifically call out tool-step/time limits, context quality, git conflicts, and job reliability as remaining problems.\nTry it yourself\nwith\nCodex\nCopy prompt\nBuild me a simple mobile-friendly web UI in [folder] that lets me chat with and manage Codex sessions running on my computer from my phone, including starting tasks and an autopilot mode that keeps going until a task is done. Make it reachable only on [my home network or VPN] with a password. Stop when I can open it on my phone, send a task and see the result, and note any limitations compared with the desktop editor extension.\nOriginal source: https://www.reddit.com/r/codex/comments/1r7p1gd/built_a_mobileweb_ui_for_codex_chat_autopilot_but",
+    "body_sha256": "3fadf485a9c80a698ac27bbe106d1ea06471fe08f6e94946af54b0d38307796e",
+    "archived_at": "2026-11-29T09:40:09.390437+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-29T09:40:09.390437+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}
