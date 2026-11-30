@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/run-spoken-instructions-from-telegram-voice-notes",
+  "observed_at": "2026-11-30T10:49:28.256724+00:00",
+  "html_sha256": "f31ec88b0efd740f0a6840d87e4c94469bb56299e957ea889969f3c5a0fa6650",
+  "body_sha256": "fad0aae6e39a116b716e7b21e0041da81d5e7cb91f38465a47c97a928a8f9a2a",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Run spoken instructions from Telegram voice notes",
+      "sha256": "2b431070aedbb03581b21a8ee4650c93c87ef84dc83b16acdb5b67c20aa78b4a"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "An OpenClaw user sends Telegram voice notes; a trigger word makes the agent transcribe them, show what it heard, and carry out the instruction.\n·\nNov 29, 2026",
+      "sha256": "8b871e5ec42677f9d1d1f8a3b3f4928f50d4f42a8f74a5f16117847fa93b06d2"
+    },
+    "method": {
+      "status": "observed",
+      "value": "OpenClaw saves incoming Telegram voice files, but its built-in transcription doesn't fire for them (as of v2026.1.30). The author added two shell scripts that send the latest file to Deepgram's whisper-large model, with retries. After a voice note, they type \"audio\". The agent runs the scripts, replies with the transcript, then carries out the instruction.",
+      "sha256": "a5c868588a153fc6264cbfa21d8abbcebd516914140960dc37fb2d3429e1d2fb"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The author reports it works reliably and uses voice notes as their main input, for example for disk checks and calendar queries. It costs one extra \"audio\" message each time, and no automatic transcription exists yet.",
+      "sha256": "fdd4d37dd435425416b8558f84ba04380ad611b150df3f51962d222355597630"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Deepgram's free tier gives $200 credit, about 770 hours. After that it's about $0.0043 a minute. Under systemd, the API key must go in the service file, not .bashrc.",
+      "sha256": "bd4387e18783df919d4c17f427abba740a68b3cc51c65b1fdc16a956753777b3"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "OpenClaw"
+      ],
+      "sha256": "3087ed1ba6d97193976f965e453317e99208d20db26fc7dc86d49f04855955f5"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://openclaw.turtleand.com/topics/voice-notes-telegram/"
+      ],
+      "sha256": "782e048edf99b1f04324f5344ff5d79c7dc2cf342d7db5d96350aad72d0f0c18"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "life",
+        "label": "Life Admin & Home"
+      },
+      "sha256": "bf3f212414b7ec310a26c320d456a8bcca2c42d47a7f8d64fe240d270c8c3eed"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-29",
+      "sha256": "b6bc126c7974c6cb5938dce094a4c44cecfadf0acc706f303467eb6aa297526b"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "c5e16c61b87176961fa8ff9b74b0645d36379d3f63781455085481705540f4e0",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Run spoken instructions from Telegram voice notes\nAn OpenClaw user sends Telegram voice notes; a trigger word makes the agent transcribe them, show what it heard, and carry out the instruction.\n·\nNov 29, 2026\nDone with\nOC\nOpenClaw\nWhat they did\nOpenClaw saves incoming Telegram voice files, but its built-in transcription doesn't fire for them (as of v2026.1.30). The author added two shell scripts that send the latest file to Deepgram's whisper-large model, with retries. After a voice note, they type \"audio\". The agent runs the scripts, replies with the transcript, then carries out the instruction.\nHow it went\nThe author reports it works reliably and uses voice notes as their main input, for example for disk checks and calendar queries. It costs one extra \"audio\" message each time, and no automatic transcription exists yet.\nWorth knowing\nDeepgram's free tier gives $200 credit, about 770 hours. After that it's about $0.0043 a minute. Under systemd, the API key must go in the service file, not .bashrc.\nTry it yourself\nwith\nOpenClaw\nCopy prompt\nSet up my Telegram so that when I send a voice note starting with the trigger word [trigger word], you transcribe it and reply with exactly what you heard. Then wait for my 'ok' before carrying out the instruction. You're done when I can send a test voice note like '[example instruction]' and see it transcribed, confirmed, and completed. Always pause before sending messages, spending money, or deleting anything.\nOriginal source: https://openclaw.turtleand.com/topics/voice-notes-telegram/",
+    "body_sha256": "fad0aae6e39a116b716e7b21e0041da81d5e7cb91f38465a47c97a928a8f9a2a",
+    "archived_at": "2026-11-30T10:49:28.256724+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-30T10:49:28.256724+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

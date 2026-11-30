@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/rebook-flights-from-a-war-zone-with-a-browser-agent",
+  "observed_at": "2026-11-30T10:49:36.388934+00:00",
+  "html_sha256": "040ab130f9a2facf2662875724c2f7ee840995ea1b1527c84945c223ba701b2d",
+  "body_sha256": "e910ef08623bb91fc8afaf954fed49daff33c4aa792e2c023ecc15bf63364bd6",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Rebook flights from a war zone with a browser agent",
+      "sha256": "0283dc7f3a31d4b7c85b538c9ff7f3fbe2ec9a5f520e3de3843f36b0bbbee541"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The poster tried Claude Code with Chrome to wait for a human and message the airline to rebook their flight, but the run hit rate limits during the waiting step.\n·\nFeb 1, 2025",
+      "sha256": "4de93e079f9c089d0e34e362b2f0d6f274980b978b4a911c9d881812959ad5c4"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The poster used Claude Code with Chrome to open the airline’s live chat, using a simple prompt that included their full name, flight PNR, and disruption details. The agent got the support chat started and sent the first message, then kept checking screenshots every 30 seconds to see whether a human had joined; when that waiting loop stalled or disconnected, the poster restarted it and later replaced the wait with a browser console script that played a sound when someone responded.",
+      "sha256": "cd60377700d2690325e44c07670f11f8b472ce90b65899040c6a1752c06a4d5d"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "It worked for starting the live chat, but not for completing the rebooking. The first run lasted 12 minutes 45 seconds before stopping, later runs disconnected after 21 minutes or 5 minutes, and the poster then hit the API rate limit.",
+      "sha256": "15375cc5045efbe19cc1eb9142aa5c94c4d7afd1c2070386aa95e69a45b90308"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Their main catch was cost: each 30-second wait used about 100 to 200 tokens, so passive monitoring quickly ran into limits.",
+      "sha256": "2a2e188db219a06feb4ab093391ecccb585a3ea97a5528ba5be1c707aa61f384"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Claude Code",
+        "Claude in Chrome"
+      ],
+      "sha256": "26d7c6393d195b6a2043f2308cf31fe4b749fcbee3a1054fe8c79d0902fe6e96"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/ClaudeCode/comments/1ri4j7i/using_cc_chrome_in_a_war_zone_to_rebook_my_flights"
+      ],
+      "sha256": "c119fd0e124fb6bd51718e91078d058692a835e8048be756e72218441a9a8cf8"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "travel",
+        "label": "Travel & Bookings"
+      },
+      "sha256": "0fb9bd3e5b8a960b179aad7e0bd008f36504996f7ddf9edcc8e88e80df70335b"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-29",
+      "sha256": "b6bc126c7974c6cb5938dce094a4c44cecfadf0acc706f303467eb6aa297526b"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "768366059eee44c280dc809d2326cb6c0d673b8470cf5465b3ad7a8698aaa813",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Rebook flights from a war zone with a browser agent\nThe poster tried Claude Code with Chrome to wait for a human and message the airline to rebook their flight, but the run hit rate limits during the waiting step.\n·\nFeb 1, 2025\nDone with\nCC\nClaude Code\nCH\nClaude in Chrome\nWhat they did\nThe poster used Claude Code with Chrome to open the airline’s live chat, using a simple prompt that included their full name, flight PNR, and disruption details. The agent got the support chat started and sent the first message, then kept checking screenshots every 30 seconds to see whether a human had joined; when that waiting loop stalled or disconnected, the poster restarted it and later replaced the wait with a browser console script that played a sound when someone responded.\nHow it went\nIt worked for starting the live chat, but not for completing the rebooking. The first run lasted 12 minutes 45 seconds before stopping, later runs disconnected after 21 minutes or 5 minutes, and the poster then hit the API rate limit.\nWorth knowing\nTheir main catch was cost: each 30-second wait used about 100 to 200 tokens, so passive monitoring quickly ran into limits.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nOpen the [airline name] website and sign in with my account for booking [confirmation code]. My flight on [date] was disrupted, so find the rebooking or contact option and prepare a request to move me to the next available flight to [destination], preferably before [date/time]. Pause and show me the exact message or rebooking choice before you submit anything, and tell me if you hit a waiting step or queue so I can decide how long to keep it going.\nOriginal source: https://www.reddit.com/r/ClaudeCode/comments/1ri4j7i/using_cc_chrome_in_a_war_zone_to_rebook_my_flights",
+    "body_sha256": "e910ef08623bb91fc8afaf954fed49daff33c4aa792e2c023ecc15bf63364bd6",
+    "archived_at": "2026-11-30T10:49:36.388934+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-30T10:49:36.388934+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

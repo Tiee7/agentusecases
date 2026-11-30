@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/let-an-agent-build-and-verify-a-project-on-its-own-linux-ser",
+  "observed_at": "2026-11-30T10:49:34.252244+00:00",
+  "html_sha256": "7d02ef14f94b88a47c5d171c279759e2143baf2fe73cca1704c8c43c513217ff",
+  "body_sha256": "8aad928fe6f50164a9d92d369e9281c5f9def94a895bff259cc693a12c3f2a7c",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Let an agent build and verify a project on its own Linux server",
+      "sha256": "45a549528868f78fad7a7cdb6c9d23b7e89a66efc351c5e06031fb8e5a8bef95"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The author gave Hermes Agent a remote Ubuntu VM where it inspected the machine, made a workspace, wrote a project, ran the code, documented it and verified the result.",
+      "sha256": "0d39578f741571859f9bf33379eb2dab699fdc79525b0ef1f2713574041a6bac"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The author installed Hermes Agent on an Ubuntu 24.04 VM with the one-line installer, then reached it over SSH from a Mac. He prompted it to inspect the machine, create a workspace, and build a small Python project. It wrote the files, ran the code, put the output in the README, and checked the files. He confirmed the workspace files himself.",
+      "sha256": "6e3a589b1790e801b831c42321ad9fb2b90d92d599008531f0cf8ed8976859bb"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The environment report and the hello project both worked, and the program exited with code 0. Hermes briefly ran a wrong Python check and then fixed it. The task-manager test has no reported result, and the tasks were small.",
+      "sha256": "9003fbf8813637011bc571d72a18fa118463085f9f0331b832698de5e5726ceb"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The VM used Fish shell, so sourcing .bashrc failed. He added ~/.local/bin to the Fish PATH instead. Each prompt also limited Hermes to one folder.",
+      "sha256": "310eb18b83bdb8ae44946ac72494cce3244019c7dec63bffd6d557c55b161529"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Hermes Agent"
+      ],
+      "sha256": "f8ea674179336e4a1ac886a45e463f9b8befd4d2ae38c7ffcada8d1351c35fd2"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://medium.com/@techlatest.net/i-gave-hermes-its-own-linux-server-heres-what-happened-786f5058abde"
+      ],
+      "sha256": "1682047236be523841d50325382dfa2ac82ce271908e6fe6e5ff2b19240d8fef"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-29",
+      "sha256": "b6bc126c7974c6cb5938dce094a4c44cecfadf0acc706f303467eb6aa297526b"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "b9298ca0d542f8a2449aa67fb7ae935a159a3bbff9e4fff0f458dd5b1337ab64",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Let an agent build and verify a project on its own Linux server\nThe author gave Hermes Agent a remote Ubuntu VM where it inspected the machine, made a workspace, wrote a project, ran the code, documented it and verified the result.\nDone with\nHA\nHermes Agent\nWhat they did\nThe author installed Hermes Agent on an Ubuntu 24.04 VM with the one-line installer, then reached it over SSH from a Mac. He prompted it to inspect the machine, create a workspace, and build a small Python project. It wrote the files, ran the code, put the output in the README, and checked the files. He confirmed the workspace files himself.\nHow it went\nThe environment report and the hello project both worked, and the program exited with code 0. Hermes briefly ran a wrong Python check and then fixed it. The task-manager test has no reported result, and the tasks were small.\nWorth knowing\nThe VM used Fish shell, so sourcing .bashrc failed. He added ~/.local/bin to the Fish PATH instead. Each prompt also limited Hermes to one folder.\nTry it yourself\nwith\nHermes Agent\nCopy prompt\nConnect to my remote Ubuntu server at [server address] and first inspect the machine (OS version, installed tools, disk space). Then create a workspace folder, build a small [project idea, e.g. a command-line tool that does X] in [language], run it to confirm it works, and write a short README explaining how to use it. Finish by showing me the test output and a summary of what you built, and pause and ask me before installing system-wide packages or deleting any files.\nOriginal source: https://medium.com/@techlatest.net/i-gave-hermes-its-own-linux-server-heres-what-happened-786f5058abde",
+    "body_sha256": "8aad928fe6f50164a9d92d369e9281c5f9def94a895bff259cc693a12c3f2a7c",
+    "archived_at": "2026-11-30T10:49:34.252244+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-30T10:49:34.252244+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

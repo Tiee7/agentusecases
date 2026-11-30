@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/add-explanatory-summary-comments-to-every-file-in-a-codebase",
+  "observed_at": "2026-11-30T10:49:14.289571+00:00",
+  "html_sha256": "591a26b12bfcdbabd000e0096135e690f4551051a1d4e72e5623034d73b49c3c",
+  "body_sha256": "39001a95a7779c3df3269a370bf15167bc73dca58d59d60eb09921bf7ed35919",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Add explanatory summary comments to every file in a codebase",
+      "sha256": "c8625989cefa596592e1fb44e7d8226311b9709bbe477387a35488d157a30c96"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A developer used Cursor's Background Agent with Claude 4 Opus to go through the codebase and add file-top notes on purpose, references, and possible refactors.\n·\nJun 27, 2025",
+      "sha256": "484fe2748c2e590e8e1965c6d953ac31433aee0ff8c6771494739a323dad216f"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The developer ran Cursor’s Background Agent with Claude 4 Opus in Max Mode on their repository and pointed it at a prd.md file first so it had the app’s product context. The agent then went through the codebase file by file and inserted one comment block at the top of each file explaining what it does, why it exists, how it works, what it references, possible refactors, and security considerations, with repeated instructions not to change any code; the human merged the separate background instance’s work afterward.",
+      "sha256": "dbc715f4441214870e7de6ddacf63abbf80b317babcc10500940e250c8a791c1"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The result was that every file got an executive-summary-style header, which the poster said helped them understand the codebase and architecture better, gave Cursor more context, and would help a future engineer ramp up faster. No quantitative results or failures were given.",
+      "sha256": "0e6b9b6c490778c5300e3556d5c9a5ac7318fa19f3c5a4f3ac799293fc178612"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The main catch mentioned was cost: a commenter called it a very expensive prompt, and the poster noted the background agent worked in a separate instance that you merge in when it finishes.",
+      "sha256": "dc85123f43e0468feefdc81e71f1515e9a1fdae179569aeddf3ec107c3feef27"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Cursor",
+        "Claude"
+      ],
+      "sha256": "5f41fd8e528377756d52469ca9af74f38ade4b15d18814d9916940329fb39ec5"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/cursor/comments/1lm0pep"
+      ],
+      "sha256": "9b6baa6d413d60f3c9ea78a4022a6ced7926d56cc92f1c531ebdb9aa1a7e6925"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-29",
+      "sha256": "b6bc126c7974c6cb5938dce094a4c44cecfadf0acc706f303467eb6aa297526b"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "fd7bf2bd28e305c4b6bafb0d15959f7c271135747a6728eef9a3e7e8b3635e18",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Add explanatory summary comments to every file in a codebase\nA developer used Cursor's Background Agent with Claude 4 Opus to go through the codebase and add file-top notes on purpose, references, and possible refactors.\n·\nJun 27, 2025\nDone with\nCR\nCursor\nCL\nClaude\nWhat they did\nThe developer ran Cursor’s Background Agent with Claude 4 Opus in Max Mode on their repository and pointed it at a prd.md file first so it had the app’s product context. The agent then went through the codebase file by file and inserted one comment block at the top of each file explaining what it does, why it exists, how it works, what it references, possible refactors, and security considerations, with repeated instructions not to change any code; the human merged the separate background instance’s work afterward.\nHow it went\nThe result was that every file got an executive-summary-style header, which the poster said helped them understand the codebase and architecture better, gave Cursor more context, and would help a future engineer ramp up faster. No quantitative results or failures were given.\nWorth knowing\nThe main catch mentioned was cost: a commenter called it a very expensive prompt, and the poster noted the background agent worked in a separate instance that you merge in when it finishes.\nTry it yourself\nwith\nCursor\nCopy prompt\nGo through every source file in [repo or folder] and add a short comment block at the top of each file covering its purpose, which other files or modules it references or is used by, and any refactors you'd suggest. Do not change any code logic, only add comments, using the comment style for each language. When every file is done, open a pull request for me to review and summarize which files you skipped, such as generated or vendored ones.\nOriginal source: https://www.reddit.com/r/cursor/comments/1lm0pep",
+    "body_sha256": "39001a95a7779c3df3269a370bf15167bc73dca58d59d60eb09921bf7ed35919",
+    "archived_at": "2026-11-30T10:49:14.289571+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-30T10:49:14.289571+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

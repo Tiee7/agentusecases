@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/transcribe-meeting-recordings-in-a-group-chat-bot",
+  "observed_at": "2026-11-30T10:49:30.263482+00:00",
+  "html_sha256": "d13066f2bffe843fef04d275af176b70872a13e865f42e202e82919457454f39",
+  "body_sha256": "261ccfac1ebee6ea47a0954338417eb3dabd768ffbda8261dd9ce1912cc94ecc",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Transcribe meeting recordings in a group chat bot",
+      "sha256": "07f38e77a6c3ab9d3ee7aaeeeeb23fa8ba369f726f540178c24d09711f304564"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A contributor added an audio-to-text tool to a QQ group chat agent so it could turn a 58MB meeting recording into minutes, which worked end to end in production.\n·\nNov 29, 2026",
+      "sha256": "56262360be854265b1f8bccc0b545d83f4ba0efab4cf232add92eb845eaa8b02"
+    },
+    "method": {
+      "status": "observed",
+      "value": "An AI agent (Hermes Agent with a GLM model), supervised by foxlesbiao, wrote a get_message_audio tool. It fetches the voice, video or audio-file URL from the QQ message, downloads it, writes a temp file, converts it with ffmpeg to 16k PCM, and sends that to Seed-ASR over WebSocket. The transcript goes back to the chat model. The maintainer reviewed it and requested fixes.",
+      "sha256": "1b64a968148fad8e3bd6a9bcb4c0a2987484e9b9d38672cb3f44d9ce21ab610b"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "A 58MB real meeting recording transcribed end to end on the production instance. The first PR version had a bug that made ffmpeg fail on every call; fixes followed, and the PR was merged.",
+      "sha256": "3c8c4c3cd584cc2432d4b80226c742ef25e334b7c359bd62aea3fb326d61ed09"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Writing the file to disk before ffmpeg matters, since m4a/mp4 files often have their metadata at the end. Set a per-hour quota, because pay-per-use transcription can run up the bill.",
+      "sha256": "0e2695489190b0f90799aa84581d8cc1e205068856a06ec0767cc8a4fc9c7d16"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "custom-built or unnamed agent"
+      ],
+      "sha256": "1124a548027ce4d5a45e5c42f788aeead759cffbb2652596e93730c649b43da8"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://github.com/sakurawwwxh/qq-agent-plus/pull/13"
+      ],
+      "sha256": "e022e6c38664c645ac37fb4cad25da38282ed2b4f1f668ef69c416004f808ca4"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "operations",
+        "label": "Work & Operations"
+      },
+      "sha256": "5be0f6a63485fa147b43ed96520e279a0c66cd689b8b8c4ec86ee533560e3228"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-29",
+      "sha256": "b6bc126c7974c6cb5938dce094a4c44cecfadf0acc706f303467eb6aa297526b"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "4488d77818768eb2cf01485be51149d3d32faa2e03f77e590dfde63d4307e378",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Transcribe meeting recordings in a group chat bot\nA contributor added an audio-to-text tool to a QQ group chat agent so it could turn a 58MB meeting recording into minutes, which worked end to end in production.\n·\nNov 29, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nAn AI agent (Hermes Agent with a GLM model), supervised by foxlesbiao, wrote a get_message_audio tool. It fetches the voice, video or audio-file URL from the QQ message, downloads it, writes a temp file, converts it with ffmpeg to 16k PCM, and sends that to Seed-ASR over WebSocket. The transcript goes back to the chat model. The maintainer reviewed it and requested fixes.\nHow it went\nA 58MB real meeting recording transcribed end to end on the production instance. The first PR version had a bug that made ffmpeg fail on every call; fixes followed, and the PR was merged.\nWorth knowing\nWriting the file to disk before ffmpeg matters, since m4a/mp4 files often have their metadata at the end. Set a per-hour quota, because pay-per-use transcription can run up the bill.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nIn my chat bot project at [folder path], add a tool that takes an uploaded meeting recording ([format, e.g. mp3], up to [size] MB) and turns it into text, then into meeting minutes with attendees, decisions, and action items. Use [speech-to-text service or local model] and split long files if needed. You're done when a sample recording in [path] produces minutes end to end, and show me the plan before changing any existing code.\nOriginal source: https://github.com/sakurawwwxh/qq-agent-plus/pull/13",
+    "body_sha256": "261ccfac1ebee6ea47a0954338417eb3dabd768ffbda8261dd9ce1912cc94ecc",
+    "archived_at": "2026-11-30T10:49:30.263482+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-30T10:49:30.263482+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/test-a-conversational-sdr-agent-in-n8n",
+  "observed_at": "2026-11-30T10:49:20.324332+00:00",
+  "html_sha256": "a01e8191a43b21a6849f9fe84687a0529a154d3ac002603eff66b24c17ec9515",
+  "body_sha256": "11a4f0546878159e18a8532be6d4cce2365c1ecc15b40fb0a6fbeaa9d8d17b45",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Test a conversational SDR agent in n8n",
+      "sha256": "cd1d6eab41690fbb17f6bb31bb8b81ab960a12426a811195b94cffce52313f02"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The poster wired an n8n agent with email and CRM tools for an SDR-style conversation, but testing showed conversation history wasn't preserved.\n·\nApr 10, 2025",
+      "sha256": "b2cfecc950bb86bab0abde292c8a34a6db534d8ff3e38c3660eb5f773ec086fd"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The poster tried building an SDR-style conversational agent in n8n by wiring an agent chain to an LLM and giving it tools such as email retrieval plus CRM or email access. In testing through n8n’s chat flow, they found each turn was treated like a fresh start, so preserving conversation history would require adding another component, and they also noted human review seemed to depend on channels like Slack or Telegram.",
+      "sha256": "05e9d6b3b5a180e396a430b9312e1e788442e965c03461d56d209803d24df1ff"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The setup was easy enough to assemble, but it did not deliver the fluid back-and-forth they wanted because memory was missing. No performance metrics or business results were reported.",
+      "sha256": "38b9c959bf4e10093985584b04fd9f041aa6c1237c0384ad23a3733233ee790b"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The main catch was architectural: the poster says n8n handled backend workflows, but conversational memory and multi-agent UI still had to be bolted on separately.",
+      "sha256": "3d14e22d70b1b188854688d0e0f05e121562bf6c7a8a087d2ea8ce17d3b88e50"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "n8n"
+      ],
+      "sha256": "a086af9fc49622854dd717ee83bfbad12021610168c4589279a5a2a8cff6db1b"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/AI_Agents/comments/1jvyq9u/n8n_agents_are_they_useful_as_conversational"
+      ],
+      "sha256": "7557f89e102471e5e40d0a70422cb3a7131679a24933188b0b4cdfcb2043cb0f"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "growth",
+        "label": "Sales, Marketing & Support"
+      },
+      "sha256": "308cd133425e7740ac93591625e8192a0d3db97a4d9ce8cd9610f2d013ee037f"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-29",
+      "sha256": "b6bc126c7974c6cb5938dce094a4c44cecfadf0acc706f303467eb6aa297526b"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "920f2bed878dad758e52355a1feeeb3b7aa40fdf18e3b03c455f0a667d900a88",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Test a conversational SDR agent in n8n\nThe poster wired an n8n agent with email and CRM tools for an SDR-style conversation, but testing showed conversation history wasn't preserved.\n·\nApr 10, 2025\nDone with\nN8\nn8n\nWhat they did\nThe poster tried building an SDR-style conversational agent in n8n by wiring an agent chain to an LLM and giving it tools such as email retrieval plus CRM or email access. In testing through n8n’s chat flow, they found each turn was treated like a fresh start, so preserving conversation history would require adding another component, and they also noted human review seemed to depend on channels like Slack or Telegram.\nHow it went\nThe setup was easy enough to assemble, but it did not deliver the fluid back-and-forth they wanted because memory was missing. No performance metrics or business results were reported.\nWorth knowing\nThe main catch was architectural: the poster says n8n handled backend workflows, but conversational memory and multi-agent UI still had to be bolted on separately.\nTry it yourself\nwith\nn8n\nCopy prompt\nBuild an n8n workflow with an AI Agent node acting as an SDR for [my company and offer], with tools to send email via [email provider] and look up and update contacts in [CRM]. Add a memory node keyed on [email address or thread ID] so the agent keeps conversation history across replies. Test with a three-message conversation and confirm earlier messages are remembered; keep email sending in draft mode or require my approval before anything is actually sent.\nOriginal source: https://www.reddit.com/r/AI_Agents/comments/1jvyq9u/n8n_agents_are_they_useful_as_conversational",
+    "body_sha256": "11a4f0546878159e18a8532be6d4cce2365c1ecc15b40fb0a6fbeaa9d8d17b45",
+    "archived_at": "2026-11-30T10:49:20.324332+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-30T10:49:20.324332+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

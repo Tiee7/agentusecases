@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/rewrite-legacy-scientific-software-with-a-code-modernization",
+  "observed_at": "2026-11-30T10:49:24.307612+00:00",
+  "html_sha256": "40b31000f4bf2b3b17005c2d0448d64f0dfd65d8776ffba9c236a4f4a5893f01",
+  "body_sha256": "8313b99c4c575df8b4b54052fdbacc4e432a3dc3248760d9b71a5f558b423113",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Rewrite legacy scientific software with a code modernization plugin",
+      "sha256": "43f62c90b76735f37dd740f933d52691084980605dde49ead3aeb664ef04bf19"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A write-up on using Claude Code's code modernization plugin to rewrite scientific software with agents, verifying results rather than reading the code.\n·\nNov 25, 2026",
+      "sha256": "3dc6702e2285bf1e2faab22a9069a8a314709d9dad41a5f1e727d60ac9ae12eb"
+    },
+    "method": {
+      "status": "observed",
+      "value": "Stephen Turner describes Claude Code's code modernization plugin. It analyzes a codebase, maps dependencies and extracts behavior into testable rules with source citations. You approve a plan before it writes anything. It then rebuilds the code and compares old and new versions on identical inputs, with set floating-point tolerances. It adds edge cases and deliberate defects to check the tests catch them.",
+      "sha256": "933ded4367ba78512b893f387225ce0803c95042f23d5f98b6385e6e8ce53b20"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The post doesn't report a rewrite he ran himself. It describes the plugin's PROVEN, PARTLY PROVEN or NOT PROVEN verdicts and cites other rewrites, such as RustQC cutting one run from 15 hours to 15 minutes.",
+      "sha256": "35b4c37b59d09e2a26e4f4d9d722903bf796a92b49e4ed1c78652ccb74e37a4c"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The plugin also offers an assessment-only mode with no rebuild, which could suit an inherited codebase whose developer has left.",
+      "sha256": "04f8c44c32fd9b0ad25bc62d9fa04a6cf95de95718e06af9bb99259ac33e89f6"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Claude Code"
+      ],
+      "sha256": "6351b4951d1874cb55c1e66d97a3348e019ee932c91367198c0c5653928df643"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://open.substack.com/pub/stephenturner/p/rewriting-scientific-software-with-agents?r=57j98&utm_campaign=post-expanded-share&utm_medium=web"
+      ],
+      "sha256": "af66c589f052bfe04d04a6343f9f6eb67d07751f9a6a6f9257133f215e7501b7"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-29",
+      "sha256": "b6bc126c7974c6cb5938dce094a4c44cecfadf0acc706f303467eb6aa297526b"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "2c53b8b5010ab32167454c854498f1eca0d618c45d1d2acb9c928297fc91eeb2",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Rewrite legacy scientific software with a code modernization plugin\nA write-up on using Claude Code's code modernization plugin to rewrite scientific software with agents, verifying results rather than reading the code.\n·\nNov 25, 2026\nDone with\nCC\nClaude Code\nWhat they did\nStephen Turner describes Claude Code's code modernization plugin. It analyzes a codebase, maps dependencies and extracts behavior into testable rules with source citations. You approve a plan before it writes anything. It then rebuilds the code and compares old and new versions on identical inputs, with set floating-point tolerances. It adds edge cases and deliberate defects to check the tests catch them.\nHow it went\nThe post doesn't report a rewrite he ran himself. It describes the plugin's PROVEN, PARTLY PROVEN or NOT PROVEN verdicts and cites other rewrites, such as RustQC cutting one run from 15 hours to 15 minutes.\nWorth knowing\nThe plugin also offers an assessment-only mode with no rebuild, which could suit an inherited codebase whose developer has left.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nHelp me modernize this legacy code in [folder path], written in [old language, e.g. Fortran], into [target language]. First write tests or capture reference outputs from the existing code on [sample inputs], then rewrite it module by module and compare the new outputs against the references. You're done when all the results match within [tolerance], and give me a short report of any differences. Ask me before deleting any original files.\nOriginal source: https://open.substack.com/pub/stephenturner/p/rewriting-scientific-software-with-agents?r=57j98&utm_campaign=post-expanded-share&utm_medium=web",
+    "body_sha256": "8313b99c4c575df8b4b54052fdbacc4e432a3dc3248760d9b71a5f558b423113",
+    "archived_at": "2026-11-30T10:49:24.307612+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-30T10:49:24.307612+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

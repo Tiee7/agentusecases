@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/orchestrate-claude-agent-runs-in-production-n8n-workflows",
+  "observed_at": "2026-11-30T10:49:22.368051+00:00",
+  "html_sha256": "e7b46d6c8354e3f7b6e59c8bc0db275b8b7e37927360344bfcda74f5053a56b0",
+  "body_sha256": "d5d1c61f66d6e8d124f3638a741d05af89397fc20bc2bcc809b29e736235f4c0",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Orchestrate Claude agent runs in production n8n workflows",
+      "sha256": "ca3c4e075ff3d1d3a63de61dfa35e0065e609f2b235d52f477bfece3f8d02276"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The poster has built production n8n workflows with the Claude API for six months, with n8n starting the agent, routing outputs and writing results to other services.\n·\nApr 28, 2026",
+      "sha256": "eee0ebfdce379dfd591f5bc8ba69f2669627c9dc91dd55d316057631392ce02d"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The poster says they have run production n8n workflows with the Claude API for about six months and see n8n as the layer that starts the agent, routes outputs, and writes results into many other services. In their setup, Claude handles the multi-step AI work, while n8n provides triggers like webhooks, cron, app watchers, and the surrounding workflow logic; the post does not describe a detailed human approval step.",
+      "sha256": "f5917deb7dc35379c467e465c2ec4ba359d0282391be317247a5da93978465f1"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "They argue Managed Agents is useful for long-running, checkpointed execution with built-in recovery and a stated cost of $0.08 per session hour, but it does not replace n8n’s integrations, visual builder, or self-hosting. The post gives no performance metrics or concrete production results.",
+      "sha256": "5c83ab1bd4bf414fae2ba618cf7b317ac24676b800299aa63716501327609492"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The main catch is architectural: you still need another system such as n8n to trigger runs, move data between services, and handle governance around the agent.",
+      "sha256": "3fac4caa2321127812517dac61ef438dfccf08fc5207565dc477b55542f0e37f"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "n8n",
+        "Claude"
+      ],
+      "sha256": "626dc6080e0eae93b5db32c6a118f72b3242bb2352cbed2c8406c97e135f5706"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/n8n/comments/1sgysnv/managed_agents_launched_yesterday_heres_what_it"
+      ],
+      "sha256": "7d5b83092861752ebd0a1429a88ef27eb6cdbdd6ac53ced879b8563c7c190a08"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "operations",
+        "label": "Work & Operations"
+      },
+      "sha256": "5be0f6a63485fa147b43ed96520e279a0c66cd689b8b8c4ec86ee533560e3228"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-29",
+      "sha256": "b6bc126c7974c6cb5938dce094a4c44cecfadf0acc706f303467eb6aa297526b"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "a6992b585bab890bf65e4777adfbbe3ca3a57a76a99f688effe72ad74fce30ef",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Orchestrate Claude agent runs in production n8n workflows\nThe poster has built production n8n workflows with the Claude API for six months, with n8n starting the agent, routing outputs and writing results to other services.\n·\nApr 28, 2026\nDone with\nN8\nn8n\nCL\nClaude\nWhat they did\nThe poster says they have run production n8n workflows with the Claude API for about six months and see n8n as the layer that starts the agent, routes outputs, and writes results into many other services. In their setup, Claude handles the multi-step AI work, while n8n provides triggers like webhooks, cron, app watchers, and the surrounding workflow logic; the post does not describe a detailed human approval step.\nHow it went\nThey argue Managed Agents is useful for long-running, checkpointed execution with built-in recovery and a stated cost of $0.08 per session hour, but it does not replace n8n’s integrations, visual builder, or self-hosting. The post gives no performance metrics or concrete production results.\nWorth knowing\nThe main catch is architectural: you still need another system such as n8n to trigger runs, move data between services, and handle governance around the agent.\nTry it yourself\nwith\nn8n\nCopy prompt\nDesign an n8n workflow that is triggered by [event, e.g. new form submission or incoming email], sends the data to the Claude API with the instructions [what Claude should do], then routes the output based on [conditions] and writes results to [destination, e.g. Google Sheets, Slack, or CRM]. Add error handling and a retry for failed API calls. The job is finished when a test run flows end to end and I can see the result in [destination]; show me before any step that sends messages or overwrites existing data.\nOriginal source: https://www.reddit.com/r/n8n/comments/1sgysnv/managed_agents_launched_yesterday_heres_what_it",
+    "body_sha256": "d5d1c61f66d6e8d124f3638a741d05af89397fc20bc2bcc809b29e736235f4c0",
+    "archived_at": "2026-11-30T10:49:22.368051+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-30T10:49:22.368051+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

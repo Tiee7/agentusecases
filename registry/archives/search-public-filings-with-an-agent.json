@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/search-public-filings-with-an-agent",
+  "observed_at": "2026-11-30T10:49:32.268933+00:00",
+  "html_sha256": "e395a81b9784432c9b6293d79165b4cbe8ea2c7a406514842c36e2e5575c4369",
+  "body_sha256": "7d6d0a9638bd3b6ef7e95d31e56c50a76b91d31049ce269bcbff8da144180e68",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Search public filings with an agent",
+      "sha256": "614ebce0fc887cff9b0d906d8ac56dca796eb84ac1a18c14fb0d04ac051d74f8"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A poster has an agent searching public filings, which worked the previous night, though it sometimes needed workarounds when it didn't follow instructions exactly.",
+      "sha256": "105215bf5944cd8c02937f4a5c0136536066b6d825e42b9da54b3dc7fbe0cdf4"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The poster had a Zapier agent set up to search public filings and said they had repeated the same behavior across about 10 other company-specific agents the night before with solid results. The next day, the agent followed a different process, stopped finishing the task, and even after being reminded it could read XBRL data, it kept trying alternate workarounds instead of the instructed path; Zapier staff later rolled the account back to the prior architecture.",
+      "sha256": "32e3dab84e307ae2097b5b56afeebe0d74d0fa2dba1ac7da1907e6c3a01d6374"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "It had worked reliably the previous night across roughly 10 agents, then regressed after a new architecture rollout. After the rollback, the poster said behavior looked closer to normal again, but they also saw an 11-action limit message they had not noticed before.",
+      "sha256": "0a50ed42729ff6306051077fca21c65c6fd65f7f7e5db09482553e15e0858eea"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Main catch: the behavior changed overnight because of a backend architecture rollout, so reliability depended on which agent version the account was on.",
+      "sha256": "162bd650db12d12eb04be9209b2daede05d71776a8548d4b879a8987139b00d0"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Zapier Agents"
+      ],
+      "sha256": "f722674cb518bc01691d24a4b486658dab34c0fb35457369b48d016a51218db9"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/zapier/comments/1mqxybw/agent_changes"
+      ],
+      "sha256": "e1e5d0c7c269f55dc2cd26991e2bf2e457bdd65acf0e4319ea25b57c668c0dad"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "research",
+        "label": "Research & Knowledge"
+      },
+      "sha256": "28ebe5eafeac0c6aa76d45ce6b216f264a795f07a54fca28c54666aebf043199"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-29",
+      "sha256": "b6bc126c7974c6cb5938dce094a4c44cecfadf0acc706f303467eb6aa297526b"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "1e109f683ddc4e14bb2feaafc95f3362b73572e8977dcfd4268d1983cdea32dc",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Search public filings with an agent\nA poster has an agent searching public filings, which worked the previous night, though it sometimes needed workarounds when it didn't follow instructions exactly.\nDone with\nZA\nZapier Agents\nWhat they did\nThe poster had a Zapier agent set up to search public filings and said they had repeated the same behavior across about 10 other company-specific agents the night before with solid results. The next day, the agent followed a different process, stopped finishing the task, and even after being reminded it could read XBRL data, it kept trying alternate workarounds instead of the instructed path; Zapier staff later rolled the account back to the prior architecture.\nHow it went\nIt had worked reliably the previous night across roughly 10 agents, then regressed after a new architecture rollout. After the rollback, the poster said behavior looked closer to normal again, but they also saw an 11-action limit message they had not noticed before.\nWorth knowing\nMain catch: the behavior changed overnight because of a backend architecture rollout, so reliability depended on which agent version the account was on.\nTry it yourself\nwith\nChatGPT Agent\nCopy prompt\nSearch public filings from [source, e.g. SEC EDGAR or Companies House] for [company or topic] covering [date range]. Pull out [specific details, e.g. risk factors, executive changes, revenue figures] and give me a table with each finding and a link to the filing. You're done when you've covered all matching filings. If you can't follow a step exactly, tell me what workaround you used rather than silently substituting.\nOriginal source: https://www.reddit.com/r/zapier/comments/1mqxybw/agent_changes",
+    "body_sha256": "7d6d0a9638bd3b6ef7e95d31e56c50a76b91d31049ce269bcbff8da144180e68",
+    "archived_at": "2026-11-30T10:49:32.268933+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-11-30T10:49:32.268933+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}
