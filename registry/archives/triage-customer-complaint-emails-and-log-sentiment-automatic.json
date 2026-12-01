@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/triage-customer-complaint-emails-and-log-sentiment-automatic",
+  "observed_at": "2026-12-01T18:22:50.573530+00:00",
+  "html_sha256": "c5ddb2bbbbdb4db050ca5e995966c7069cbed5ed475d9bcdfa216865dc4d028b",
+  "body_sha256": "cded8b9228616cef59402a0393b868ebb57ee1c618aeace1bcdee4d57c5c0dae",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Triage customer complaint emails and log sentiment automatically",
+      "sha256": "0e1e34751b2445fae0bfadfdf3ade04f6f4c866f3a55e059b9d00951df7d15aa"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A Make AI workflow extracts complaint types and sentiment from 500 daily emails into Google Sheets, and a triage pattern creates GitHub tickets and Slack notifications.",
+      "sha256": "31d7c069f1a4183d7bfa05e9ad31431df1aa77a0f755e1bc05ef317fdfcbc2f4"
+    },
+    "method": {
+      "status": "observed",
+      "value": "In Make.com, an AI Agent module is given a narrowly scoped instruction and triggered by an inbox or webhook. It reads each email's content, pulls out complaint type and customer sentiment, and logs the results to Google Sheets. The article describes a related pattern in which the agent output creates GitHub tickets and posts Slack notifications. Escalation thresholds and handoff rules are set by the builder.",
+      "sha256": "3d7a7c5faa332b55b0b80327546e5351c057ca24a21f7f3b213b915e4313fac5"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The article says one workflow extracted complaint types and sentiment from 500 daily emails into Google Sheets. It gives no accuracy figures. The triage time cut (4 hours to 12 minutes) comes from an unnamed team, not the author.",
+      "sha256": "cf467d63493a866f12e17c241f9af48da33a98427e5bc586bcb0aa7c15a8b3c2"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Run at least 20 test cases, including typos and incomplete data. Add a Router after the AI module that logs failed decisions to a sheet, and add retry logic for rate limits.",
+      "sha256": "90aa8225279b56c6f83108957e655d5fafb3860b3db7da818798091855908912"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Make"
+      ],
+      "sha256": "0509e922cf9bb48aa8c605e35ac20ee21e9dc52eb40ca4f40974367fcc19533a"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://neurosignal.tech/make-ai-agents-review-automate-workflows-intelligent-ai/"
+      ],
+      "sha256": "456760f8d2c143c4a6ebacdcb509d1987e0b33f12f9763f8c0d91d56aaece5b1"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "operations",
+        "label": "Work & Operations"
+      },
+      "sha256": "5be0f6a63485fa147b43ed96520e279a0c66cd689b8b8c4ec86ee533560e3228"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-30",
+      "sha256": "93ccb6595ee6df3e3429c854583fe1664be54a05a114761c1b74844faff4548c"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "ce841061dbe5d85210a0f7bdaba459456179189a7d5397460b71d35bab6128d4",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Triage customer complaint emails and log sentiment automatically\nA Make AI workflow extracts complaint types and sentiment from 500 daily emails into Google Sheets, and a triage pattern creates GitHub tickets and Slack notifications.\nDone with\nMK\nMake\nWhat they did\nIn Make.com, an AI Agent module is given a narrowly scoped instruction and triggered by an inbox or webhook. It reads each email's content, pulls out complaint type and customer sentiment, and logs the results to Google Sheets. The article describes a related pattern in which the agent output creates GitHub tickets and posts Slack notifications. Escalation thresholds and handoff rules are set by the builder.\nHow it went\nThe article says one workflow extracted complaint types and sentiment from 500 daily emails into Google Sheets. It gives no accuracy figures. The triage time cut (4 hours to 12 minutes) comes from an unnamed team, not the author.\nWorth knowing\nRun at least 20 test cases, including typos and incomplete data. Add a Router after the AI module that logs failed decisions to a sheet, and add retry logic for rate limits.\nTry it yourself\nwith\nMake\nCopy prompt\nBuild a Make scenario that watches [support inbox] for new emails, has an AI step label each as a complaint type from [list of categories] with a sentiment of positive, neutral, or negative, and adds a row to [Google Sheet]. For negative complaints, draft a ticket in [GitHub repo or ticket tool] and a [Slack channel] message, but show me both before creating or sending them. Finish when five test emails are logged correctly.\nOriginal source: https://neurosignal.tech/make-ai-agents-review-automate-workflows-intelligent-ai/",
+    "body_sha256": "cded8b9228616cef59402a0393b868ebb57ee1c618aeace1bcdee4d57c5c0dae",
+    "archived_at": "2026-12-01T18:22:50.573530+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-01T18:22:50.573530+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

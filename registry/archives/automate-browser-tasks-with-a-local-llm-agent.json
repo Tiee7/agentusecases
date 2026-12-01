@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/automate-browser-tasks-with-a-local-llm-agent",
+  "observed_at": "2026-12-01T18:22:36.618897+00:00",
+  "html_sha256": "934e63f556943ba5034c7e720548f99d9569078c7e8bd52a6f2bb33dd0ba46b7",
+  "body_sha256": "27e34e77510c0aa9ac145e96e9727610eb2848871995a1f53ba244d566c013a4",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Automate browser tasks with a local-LLM agent",
+      "sha256": "c041224cbf23f36ca1d3b813c8967ab3e1ab8f4271ecfcea1e2ba2dfcfda45e8"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "WebBrain is an open-source browser agent that runs on local models (Ollama, llama.cpp) to carry out tasks in the browser.\n·\nNov 29, 2026",
+      "sha256": "be2b6b9cf115594cc0d62661318cd6cc3300198864e247061743ce5763614028"
+    },
+    "method": {
+      "status": "observed",
+      "value": "WebBrain is a Chrome, Firefox and Edge extension that puts an agent in a side panel. You point it at a local OpenAI-compatible server such as Ollama or llama.cpp, then give it a task. It reads pages through the accessibility tree and clicks, types and navigates. Ask, Act and Dev modes limit what it may do, and consequential actions trigger per-site permission prompts.",
+      "sha256": "33c981db773920b9b860436969f5ff50ef782783eeb768a04355e8f0fc9c6f3e"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The source gives no benchmark results. It does say Firefox is meaningfully weaker than Chrome, and that small local models need enough context window, since 16k is only a fallback.",
+      "sha256": "5f31880509e2316aa73237b377afa22904b2ae50280ec84b56328971b33d2012"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Set the model's context window large enough for the system prompt and tool schemas. Compact is not guaranteed to fit 8k, and Mid and Full can exceed 16k.",
+      "sha256": "9d4f5ef331c6d9f721430be8289ac3f652d8168a6c7671fc7985a11bd9d1ee66"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "custom-built or unnamed agent"
+      ],
+      "sha256": "1124a548027ce4d5a45e5c42f788aeead759cffbb2652596e93730c649b43da8"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://github.com/webbrain-one/webbrain"
+      ],
+      "sha256": "446ea954d123c843475ad10d75ea2858f8fe2fff5d52cca63c3b2079c18103bf"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "operations",
+        "label": "Work & Operations"
+      },
+      "sha256": "5be0f6a63485fa147b43ed96520e279a0c66cd689b8b8c4ec86ee533560e3228"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-30",
+      "sha256": "93ccb6595ee6df3e3429c854583fe1664be54a05a114761c1b74844faff4548c"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "dd101b8e4d3a7e335a79dab6d6da83b823d9078853483eccd26b27bd2c40ebaa",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Automate browser tasks with a local-LLM agent\nWebBrain is an open-source browser agent that runs on local models (Ollama, llama.cpp) to carry out tasks in the browser.\n·\nNov 29, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nWebBrain is a Chrome, Firefox and Edge extension that puts an agent in a side panel. You point it at a local OpenAI-compatible server such as Ollama or llama.cpp, then give it a task. It reads pages through the accessibility tree and clicks, types and navigates. Ask, Act and Dev modes limit what it may do, and consequential actions trigger per-site permission prompts.\nHow it went\nThe source gives no benchmark results. It does say Firefox is meaningfully weaker than Chrome, and that small local models need enough context window, since 16k is only a fallback.\nWorth knowing\nSet the model's context window large enough for the system prompt and tool schemas. Compact is not guaranteed to fit 8k, and Mid and Full can exceed 16k.\nTry it yourself\nwith\nHermes Agent\nCopy prompt\nUsing a local model running through [Ollama or llama.cpp], open [website] in my browser and [task, e.g. find the pricing page and list every plan with its price]. Tell me each step before you take it, and finish by giving me the result as a short list. Pause and show me what you are about to do before submitting any form, sending any message, or buying anything.\nOriginal source: https://github.com/webbrain-one/webbrain",
+    "body_sha256": "27e34e77510c0aa9ac145e96e9727610eb2848871995a1f53ba244d566c013a4",
+    "archived_at": "2026-12-01T18:22:36.618897+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-01T18:22:36.618897+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

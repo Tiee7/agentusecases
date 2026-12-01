@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/operate-windows-apps-in-the-background-via-an-mcp-server",
-  "observed_at": "2026-11-30T10:48:26.224841+00:00",
-  "html_sha256": "5ff31e64946b117282a760687e4304a651024a7240265b87055bca60b70b1d66",
+  "observed_at": "2026-12-01T18:21:08.536248+00:00",
+  "html_sha256": "b0431f6ab732de58e9b55c792dc9e016c4500ff7d06fb0b665b502f08714481b",
   "body_sha256": "9a950b899858e2e141939b65599087b1178228511f26f04ceb110760ef0b5af0",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Operate Windows apps in the background via an MCP server\nThe poster built an MCP server for Claude Code that operates Windows apps in the background, handling some Oracle and remote desktop cases but not apps like Win 11 Paint.\n·\nOct 25, 2025\nDone with\nCC\nClaude Code\nWhat they did\nThe poster built PC-Control as an MCP server for Claude Code that drives Windows controls in the background by sending window messages and using UI Automation instead of the real mouse or keyboard. It chooses between UI text, OCR, or screenshots to keep tokens down and only sends changed parts after each action; protected windows require the user to approve access in Claude Code, and Word gets a separate insertion point so Claude does not disturb the user’s selection.\nHow it went\nThey say it works for Windows apps while you keep using the PC and highlights Claude’s actions with an orange cursor. The stated limitation is narrower app coverage than real-mouse tools: Win 11 Paint ignores it, and keyboard shortcuts are not supported.\nWorth knowing\nIt is described as an early open-source MIT release, and the main catch is compatibility: some apps, including Windows 11 Paint, do not respond to this approach.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nBuild an MCP server for this machine that lets you operate Windows apps in the background through UI automation, with no mouse takeover. Test it on [app name, e.g. Notepad or a remote desktop session], and for each app report which controls you could read and click and which ones failed. Stop once you have a working server, a short README on how to connect it, and a list of known limitations. Ask me before running any action that would save, send, or delete data in an app.\nOriginal source: https://www.reddit.com/r/claudeskills/comments/1x12pi5/pccontrol_an_mcp_server_that_lets_claude_use",
     "body_sha256": "9a950b899858e2e141939b65599087b1178228511f26f04ceb110760ef0b5af0",
-    "archived_at": "2026-11-30T10:48:26.224841+00:00",
+    "archived_at": "2026-12-01T18:21:08.536248+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-11-30T10:48:26.224841+00:00",
+    "at": "2026-12-01T18:21:08.536248+00:00",
     "status": "fetched",
     "error": null
   }

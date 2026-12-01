@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/automate-article-creation-and-social-posting",
+  "observed_at": "2026-12-01T18:22:26.644864+00:00",
+  "html_sha256": "21d88f5f721654fc60bf0ccfa4a4f658f745fea44942eaf5fd03dccb6c8ba136",
+  "body_sha256": "455bfda302e6cc32fd7c1e02fe366bd244a61270329e5afbaeef29c4c638d38d",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Automate article creation and social posting",
+      "sha256": "ef47be347b1be7cf2e258852c7f13735c8335fe77eaf56b999f18a4a1dc5e267"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The author rebuilt their article generation system as an authorized API app with Replit Agent v2 and connected it to Make, automating articles, media and social posts.",
+      "sha256": "78065d51faddbe45896da37ade37946b3831a050f291a5e908930b0bbfbbc70a"
+    },
+    "method": {
+      "status": "observed",
+      "value": "Alan Walsh used Replit Agent v2 to build a web app that takes a topic, calls the Claude API to write an article, and publishes it to WordPress. WordPress credentials sit in environment variables. He added an API endpoint that accepts a topic and outline, then added fal.ai image generation and API-key authorization. A Make.com scenario calls the endpoint. He also had the agent write API documentation.",
+      "sha256": "815c6ff8e7f6c11f71e5e04dc2b9cece341eec803d9f01dd60ae694e9953e151"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The end-to-end test worked after he added the missing authorization header, which had caused a 401 error. He describes the experiment as successful overall, but says the image generation integration caused problems.",
+      "sha256": "cf26a4cbc7b6f2b685cfd43cd35a40d2acbdbec14b4059be792f8e310945d67f"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Expect to spend time testing and refining. The author wants better error handling and a better interface, so error reporting may be weak at first.",
+      "sha256": "4980e7ec4afdb0b551120b4a4a2155c1c44bb89a7107cfa27a92004cdb2bd930"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Replit Agent",
+        "Make"
+      ],
+      "sha256": "28e7eb2e4baa08adeb51319f0b8c53587400f89a370c4a306ccabbd166424c26"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.theaiautomators.com/automate-anything-with-make-com-replit-agent-v2/"
+      ],
+      "sha256": "f4e31e0b46f266b954aae68fbeb4e4d4354fa2a139659c03f1df7ef54ba8cd12"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "creative",
+        "label": "Content & Creative"
+      },
+      "sha256": "9cf1b8016dcb862e1f5b8d02a784cb1beb8b47bcc5c26339f4f0d477a1cf4ad5"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-11-30",
+      "sha256": "93ccb6595ee6df3e3429c854583fe1664be54a05a114761c1b74844faff4548c"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "25a3829526aa3daf5bd3dbda3618468a678a1cefc970557ce40cce4d3326fa8e",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Automate article creation and social posting\nThe author rebuilt their article generation system as an authorized API app with Replit Agent v2 and connected it to Make, automating articles, media and social posts.\nDone with\nRA\nReplit Agent\nMK\nMake\nWhat they did\nAlan Walsh used Replit Agent v2 to build a web app that takes a topic, calls the Claude API to write an article, and publishes it to WordPress. WordPress credentials sit in environment variables. He added an API endpoint that accepts a topic and outline, then added fal.ai image generation and API-key authorization. A Make.com scenario calls the endpoint. He also had the agent write API documentation.\nHow it went\nThe end-to-end test worked after he added the missing authorization header, which had caused a 401 error. He describes the experiment as successful overall, but says the image generation integration caused problems.\nWorth knowing\nExpect to spend time testing and refining. The author wants better error handling and a better interface, so error reporting may be weak at first.\nTry it yourself\nwith\nReplit Agent\nCopy prompt\nBuild me an app that generates [type of article, e.g. blog posts] on [topic or niche], creates a matching image for each one, and exposes an authorized API endpoint protected by a secret key. Then give me a webhook-ready output so I can connect it to Make and have it post to [social platforms]. You're done when I can trigger one article from a test request and see the article text, image URL and a draft social post returned. Pause and show me before anything is actually published to a social account.\nOriginal source: https://www.theaiautomators.com/automate-anything-with-make-com-replit-agent-v2/",
+    "body_sha256": "455bfda302e6cc32fd7c1e02fe366bd244a61270329e5afbaeef29c4c638d38d",
+    "archived_at": "2026-12-01T18:22:26.644864+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-01T18:22:26.644864+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

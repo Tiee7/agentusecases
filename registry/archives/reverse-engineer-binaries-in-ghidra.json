@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/reverse-engineer-binaries-in-ghidra",
-  "observed_at": "2026-11-30T09:30:25.956798+00:00",
-  "html_sha256": "f5a0b089eecc7d6ed631e7b50433ff222aef9895209ec8d438675a755661495a",
+  "observed_at": "2026-12-01T17:03:08.428004+00:00",
+  "html_sha256": "7a7d9b84b648d425ce66fe30f1f6588050eb8a38b1485e97a7e5010ae2bd62ac",
   "body_sha256": "c413dac13e14aced8b1c439b1971d976475b273a833e891c057880f898878cbd",
   "status": "observed",
   "fields": {
@@ -95,7 +95,7 @@
     "language": "en",
     "body": "Reverse-engineer binaries in Ghidra\nAn MCP server exposing 110 Ghidra tools for AI-assisted reverse engineering.\n·\nFeb 4, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nA Ghidra plugin starts an HTTP server on localhost, and a Python bridge exposes it to MCP clients such as Claude or Cursor. The agent decompiles functions, follows call graphs and cross-references, and renames, retypes and comments in batches. A person builds and deploys the plugin and enables it in CodeBrowser.\nHow it went\nThe README now lists 253 tools, not 110. It claims 93% fewer API calls from batching, and says it was refined over hundreds of documented functions. It gives no benchmark of results.\nWorth knowing\nLazy tool loading is on by default because Gemini rejects the full tool list. Script-running endpoints are off unless you set GHIDRA_MCP_ALLOW_SCRIPTS, and the server has no authentication on localhost.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nConnect to the Ghidra MCP server I have set up and open the binary at [path to binary]. Identify its main functions, rename them based on what they do, and list any suspicious behavior such as network calls or file writes. Finish with a short written summary of what the program does and the functions that support that conclusion.\nOriginal source: https://github.com/bethington/ghidra-mcp",
     "body_sha256": "c413dac13e14aced8b1c439b1971d976475b273a833e891c057880f898878cbd",
-    "archived_at": "2026-11-30T09:30:25.956798+00:00",
+    "archived_at": "2026-12-01T17:03:08.428004+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "source_history": [
@@ -113,7 +113,7 @@
     }
   ],
   "last_attempt": {
-    "at": "2026-11-30T09:30:25.956798+00:00",
+    "at": "2026-12-01T17:03:08.428004+00:00",
     "status": "fetched",
     "error": null
   }
