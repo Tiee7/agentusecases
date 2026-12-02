@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/add-explanatory-summary-comments-to-every-file-in-a-codebase",
-  "observed_at": "2026-12-01T18:21:56.623679+00:00",
-  "html_sha256": "d936b0d58cc9c719095c4e0b95e4345c1224fbb73073915f4ae527140a304ecf",
+  "observed_at": "2026-12-02T23:45:50.688558+00:00",
+  "html_sha256": "22248db0ac5dba31d26ff2f65e3b5a75ccc17d82b5aaf3fd140490fdd4ce1c00",
   "body_sha256": "39001a95a7779c3df3269a370bf15167bc73dca58d59d60eb09921bf7ed35919",
   "status": "observed",
   "fields": {
@@ -96,11 +96,11 @@
     "language": "en",
     "body": "Add explanatory summary comments to every file in a codebase\nA developer used Cursor's Background Agent with Claude 4 Opus to go through the codebase and add file-top notes on purpose, references, and possible refactors.\n·\nJun 27, 2025\nDone with\nCR\nCursor\nCL\nClaude\nWhat they did\nThe developer ran Cursor’s Background Agent with Claude 4 Opus in Max Mode on their repository and pointed it at a prd.md file first so it had the app’s product context. The agent then went through the codebase file by file and inserted one comment block at the top of each file explaining what it does, why it exists, how it works, what it references, possible refactors, and security considerations, with repeated instructions not to change any code; the human merged the separate background instance’s work afterward.\nHow it went\nThe result was that every file got an executive-summary-style header, which the poster said helped them understand the codebase and architecture better, gave Cursor more context, and would help a future engineer ramp up faster. No quantitative results or failures were given.\nWorth knowing\nThe main catch mentioned was cost: a commenter called it a very expensive prompt, and the poster noted the background agent worked in a separate instance that you merge in when it finishes.\nTry it yourself\nwith\nCursor\nCopy prompt\nGo through every source file in [repo or folder] and add a short comment block at the top of each file covering its purpose, which other files or modules it references or is used by, and any refactors you'd suggest. Do not change any code logic, only add comments, using the comment style for each language. When every file is done, open a pull request for me to review and summarize which files you skipped, such as generated or vendored ones.\nOriginal source: https://www.reddit.com/r/cursor/comments/1lm0pep",
     "body_sha256": "39001a95a7779c3df3269a370bf15167bc73dca58d59d60eb09921bf7ed35919",
-    "archived_at": "2026-12-01T18:21:56.623679+00:00",
+    "archived_at": "2026-12-02T23:45:50.688558+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-01T18:21:56.623679+00:00",
+    "at": "2026-12-02T23:45:50.688558+00:00",
     "status": "fetched",
     "error": null
   }

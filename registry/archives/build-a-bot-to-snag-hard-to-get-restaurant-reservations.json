@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/build-a-bot-to-snag-hard-to-get-restaurant-reservations",
+  "observed_at": "2026-12-02T23:47:10.589106+00:00",
+  "html_sha256": "a3af866be1be0fcffac413c014294c2f813456f33565f7ab48f8ad3ac3a57160",
+  "body_sha256": "51474748ae3f6f4ce7438ee1d33a55681ffe15e3395ca4d105e7c675ca888b61",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Build a bot to snag hard-to-get restaurant reservations",
+      "sha256": "3b667c3f00db52b4490ce577f253e352d319f0adb694705f438aad77ff1ad3f3"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "George Xing built a bot on Resy's reverse-engineered API to book Carbone; a test booking worked but the Carbone slot was gone and he got banned.",
+      "sha256": "7093c41a910494ae7cf2958f572eddc75bb2d29b10ce5f705ed57549291b01ec"
+    },
+    "method": {
+      "status": "observed",
+      "value": "He wrapped Claude Code in non-interactive mode as a Telegram-controlled service, calling Resy's three reverse-engineered endpoints (find, details, book). On-demand bookings asked him to confirm. Cron jobs handled cancellation polling and drop-time booking, using drop times Claude researched, and checked calendars for conflicts. He moved it from a cloud VM to a Mac Mini after IP blocks.",
+      "sha256": "05b22fbe51d4cfd510f727c48880063a2a73268b1458867d44393845412714e5"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "Cancellation monitoring was ineffective. Drop-time booking landed Ha's Snack Bar and I Cavallini. Polling every 50ms starting one second early finally won a Friday 5:30pm Carbone table, but Resy banned his account the next day.",
+      "sha256": "52bf323230fc21f46363fb9272455641c2fccb34fcc5bef26f52e63a58b4f021"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Resy banned his account the day after the bot succeeded, and the Railway VM was IP-blocked, so a residential IP was needed. Bots like this violate Resy's terms.",
+      "sha256": "59d3d3e5c1d5e1d9320bbcfa3ae93c858cbb74e26f0a705543c16ddc1eb667d7"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "OpenClaw"
+      ],
+      "sha256": "3087ed1ba6d97193976f965e453317e99208d20db26fc7dc86d49f04855955f5"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://georgexing.substack.com/p/how-i-built-a-bot-to-snag-a-reservation"
+      ],
+      "sha256": "51555379c9e4f7e31b630552fa0a61a5f321534d4cff0d9b1d24c935a315d4f2"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "travel",
+        "label": "Travel & Bookings"
+      },
+      "sha256": "0fb9bd3e5b8a960b179aad7e0bd008f36504996f7ddf9edcc8e88e80df70335b"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-01",
+      "sha256": "6acf9310c02192cab48cdfeae19ab82af37f5c20d585b2916003e16d89ec701d"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "8737f44fc6ae3da31305172daaa5cc9af80615ea202d336df10abed5cd1418c4",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Build a bot to snag hard-to-get restaurant reservations\nGeorge Xing built a bot on Resy's reverse-engineered API to book Carbone; a test booking worked but the Carbone slot was gone and he got banned.\nDone with\nOC\nOpenClaw\nWhat they did\nHe wrapped Claude Code in non-interactive mode as a Telegram-controlled service, calling Resy's three reverse-engineered endpoints (find, details, book). On-demand bookings asked him to confirm. Cron jobs handled cancellation polling and drop-time booking, using drop times Claude researched, and checked calendars for conflicts. He moved it from a cloud VM to a Mac Mini after IP blocks.\nHow it went\nCancellation monitoring was ineffective. Drop-time booking landed Ha's Snack Bar and I Cavallini. Polling every 50ms starting one second early finally won a Friday 5:30pm Carbone table, but Resy banned his account the next day.\nWorth knowing\nResy banned his account the day after the bot succeeded, and the Railway VM was IP-blocked, so a residential IP was needed. Bots like this violate Resy's terms.\nTry it yourself\nwith\nOpenClaw\nCopy prompt\nI want a reservation at [restaurant] on [date range] for [party size] at [time window]. Check the booking platform [Resy/OpenTable] through its normal public interface at a polite rate, no more than [once every X minutes], and alert me as soon as a matching table opens. Do not use anything that violates the site's terms, and before you confirm any booking, pause and show me the slot and details so I can approve. Stop once I approve a booking or after [end date].\nOriginal source: https://georgexing.substack.com/p/how-i-built-a-bot-to-snag-a-reservation",
+    "body_sha256": "51474748ae3f6f4ce7438ee1d33a55681ffe15e3395ca4d105e7c675ca888b61",
+    "archived_at": "2026-12-02T23:47:10.589106+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-02T23:47:10.589106+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

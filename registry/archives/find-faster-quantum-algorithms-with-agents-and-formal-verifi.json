@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/find-faster-quantum-algorithms-with-agents-and-formal-verifi",
+  "observed_at": "2026-12-02T23:47:34.450424+00:00",
+  "html_sha256": "e4cd214db0a187c6f096a744d88648bc0701cd6bea65ab4a72c68fea572330f3",
+  "body_sha256": "558f128f56d62658be1512e6c554d5b2bf057a3ec376a0c4e5fd9d930a0e83f4",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Find faster quantum algorithms with agents and formal verification",
+      "sha256": "edef171f6e1e4b8f406cbe67db7ff8b5469264492e5f09ccc44e4dab6016c6df"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "DeepMind describes using agents with formal verification to search for faster quantum algorithms.\n·\nDec 2, 2026",
+      "sha256": "2683a6212aed55fa0ade107cc50b15b26f50f28e7ac9c5e22f279c4c9d37ca85"
+    },
+    "method": {
+      "status": "observed",
+      "value": "Researchers gave each problem to a separate, independent team of Gemini 4 agents, tasked with improving a known quantum algorithm. Each idea was proved correct in Lean, using an open-sourced quantum library, before it went into a shared notebook. Every four hours, agents from the different teams met to trade and debate ideas. Humans chose the problems and supervised progress.",
+      "sha256": "26601cc6105ff395783cb7225ac52b6c698a9b4e62c694cd81cc64e1b707af69"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "Fusion circuit cost fell 11.8×, with memory down from 5,650 to 4,338 qubits. Other gains: 8× for a light-sensitive molecule, 2.5× for Cytochrome P450, 2.57× for Grover, 290× for arcsin. The circuits still need more resources than early error-corrected machines will have.",
+      "sha256": "5d8fddac37fc1bfc374cd1aaa819a081781348d36e070416465feb83b61315c1"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The circuits can't be tested on classical computers or today's small quantum chips, so a formal proof library like Lean is what makes the results trustworthy.",
+      "sha256": "b3c1e8a9d1673b2b55f004e55c997b4a0ba4a02a93823ee013e9b9ff98ba4ef7"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "custom-built or unnamed agent"
+      ],
+      "sha256": "1124a548027ce4d5a45e5c42f788aeead759cffbb2652596e93730c649b43da8"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+      ],
+      "sha256": "47252e32403d5b6fbeabcca42cabfbfe8f9e56849102d002d3f3f4d7a37ca3c6"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "science",
+        "label": "Security, Science & Hardware"
+      },
+      "sha256": "2f6aea2d6088fb073ea56be07086c7a9956482dd5646031b9f52382186bbd291"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-02",
+      "sha256": "c4dde6d36c4240062de46ed1b1870778ff50ba81a0b916aad38928645f3534ea"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "3e63853777580c2e2050b4f1e294fedadb8f75e644a68f5c0143e990c287f3a9",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Find faster quantum algorithms with agents and formal verification\nDeepMind describes using agents with formal verification to search for faster quantum algorithms.\n·\nDec 2, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nResearchers gave each problem to a separate, independent team of Gemini 4 agents, tasked with improving a known quantum algorithm. Each idea was proved correct in Lean, using an open-sourced quantum library, before it went into a shared notebook. Every four hours, agents from the different teams met to trade and debate ideas. Humans chose the problems and supervised progress.\nHow it went\nFusion circuit cost fell 11.8×, with memory down from 5,650 to 4,338 qubits. Other gains: 8× for a light-sensitive molecule, 2.5× for Cytochrome P450, 2.57× for Grover, 290× for arcsin. The circuits still need more resources than early error-corrected machines will have.\nWorth knowing\nThe circuits can't be tested on classical computers or today's small quantum chips, so a formal proof library like Lean is what makes the results trustworthy.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nI want to explore whether a faster algorithm exists for [problem, e.g. a specific quantum or computational task]. Set up a project in this folder that proposes candidate algorithms, then checks each one with a formal verification tool such as [Lean, Coq, or another prover you prefer]. Keep going until you have at least [number] candidates that either verify or are ruled out, and finish with a short report listing what was proven, what failed, and why.\nOriginal source: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "body_sha256": "558f128f56d62658be1512e6c554d5b2bf057a3ec376a0c4e5fd9d930a0e83f4",
+    "archived_at": "2026-12-02T23:47:34.450424+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-02T23:47:34.450424+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

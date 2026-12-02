@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/plan-execute-and-review-coding-agent-work-as-files",
+  "observed_at": "2026-12-02T23:47:08.596394+00:00",
+  "html_sha256": "b46095898b6942999c6f26ea3a8120762ae4004a71f6ab5a7586aef63106035c",
+  "body_sha256": "ef4f896d45987b6bfe5f95eba267e9d94f39491e3c815ab4aeb246232db19ede",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Plan, execute and review coding-agent work as files",
+      "sha256": "69522ec20c973e78654fa7e5f801cdfd2a0b1f6e5939dda147932a5bf98915ac"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "Nightshift has a coding agent brainstorm a punch list, work through it while parking decisions, and leave per-item receipts on disk for team review.\n·\nDec 1, 2026",
+      "sha256": "a1c943ff3638c10f20a832cd6ca0191f9d0f52172d0a61d24593b356b8fddbdd"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The author describes a three-phase loop kept in a .nightshift/ folder. In planning, the agent brainstorms with you while code is read-only, reading code, tests and history, then produces a punch list with a definition of done. In execution it works through every item, parking decisions it can't make, choosing a default and recording why.",
+      "sha256": "f633b3238acbd9b32f5dfa2062739c1d52f771a5b99931c7de501b25a1ed1369"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The source gives no results or numbers, only the design. Each item ends with a receipt covering changes, rejected attempts, parked decisions, checks run, and tokens and time used. Progress survives crashes and context compaction.",
+      "sha256": "93af3e31b86f287a0f890ceda9d743be86d6579d7492e558b99cc3d3648d57cb"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Because state lives on disk, you can commit it with the repo and switch agents (Codex, Claude Code, Cursor) in two commands, with no summary to hand over.",
+      "sha256": "074823b1483a304ad79d1928a6ce6edefc9780fa592ee8c4a17eb177dc3402ac"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Codex",
+        "Claude Code",
+        "Cursor"
+      ],
+      "sha256": "b76c489959e14f215cc95c6a9a7aadd6d71aedc4396ef718934cb09ce54e36e1"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://news.ycombinator.com/item?id=50721802"
+      ],
+      "sha256": "03fadcc10c058ac510a7d5237ae06114ee6c25863b9dc3f40cb7204c4fe4a428"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-01",
+      "sha256": "6acf9310c02192cab48cdfeae19ab82af37f5c20d585b2916003e16d89ec701d"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "ecc3a24fec8836e9fbe98c44ffecf7d4866d9245753ba1bc107c54bfb39be1d7",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Plan, execute and review coding-agent work as files\nNightshift has a coding agent brainstorm a punch list, work through it while parking decisions, and leave per-item receipts on disk for team review.\n·\nDec 1, 2026\nDone with\nCX\nCodex\nCC\nClaude Code\nCR\nCursor\nWhat they did\nThe author describes a three-phase loop kept in a .nightshift/ folder. In planning, the agent brainstorms with you while code is read-only, reading code, tests and history, then produces a punch list with a definition of done. In execution it works through every item, parking decisions it can't make, choosing a default and recording why.\nHow it went\nThe source gives no results or numbers, only the design. Each item ends with a receipt covering changes, rejected attempts, parked decisions, checks run, and tokens and time used. Progress survives crashes and context compaction.\nWorth knowing\nBecause state lives on disk, you can commit it with the repo and switch agents (Codex, Claude Code, Cursor) in two commands, with no summary to hand over.\nTry it yourself\nwith\nCodex\nCopy prompt\nIn my repo at [path or project name], brainstorm a punch list of [goal, e.g. cleanup tasks or small features] and save it as a file called punchlist.md. Then work through the items one at a time; when you hit a decision that needs me, write it to a decisions.md file and move on instead of guessing. For each finished item, save a short receipt file in a receipts folder showing what changed, why, and how you checked it. Stop when every item is either done or parked, and do not push or merge anything without showing me first.\nOriginal source: https://news.ycombinator.com/item?id=50721802",
+    "body_sha256": "ef4f896d45987b6bfe5f95eba267e9d94f39491e3c815ab4aeb246232db19ede",
+    "archived_at": "2026-12-02T23:47:08.596394+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-02T23:47:08.596394+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}
