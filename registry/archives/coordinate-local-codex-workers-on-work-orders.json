@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/coordinate-local-codex-workers-on-work-orders",
+  "observed_at": "2026-12-04T03:09:42.761213+00:00",
+  "html_sha256": "5883a902b6ec0e9669119909faffbe5c271aaab7d85ac1af3afc147924c063fa",
+  "body_sha256": "3244e41455dc95608e5a04060030fe3afa7304cbd8fdfad31b51502013eae004",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Coordinate local Codex workers on work orders",
+      "sha256": "dd4445f3ed0d41ff6fea5a391850c14716e714de63d4cf471de85760e7c564a3"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A commenter set up scheduled tasks so local Codex workers check a thread every five minutes for work orders, with Dot overseeing the background work.\n·\nDec 3, 2026",
+      "sha256": "f2c65e38911fb2764a53c28c7787b1cc4fe167a3c51f712ab5254dfbdca547b7"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The commenter set up a free Slack workspace with a coordination thread, added Dot through the ChatGPT Slack plugin, and ran scheduled tasks on two PCs so local Codex workers checked that thread every five minutes for work orders. Each worker only accepted orders addressed to its name, posted when it picked one up, rechecked two minutes after delivering output, and relied on Dot to troubleshoot, relay orders across workers and platforms, message the user about roadblocks, and even cue Claude Code workers via computer use.",
+      "sha256": "d958c4e15273df8e34b2edd15b8cba559a94d02d739ed92689d02b50847cf8e6"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "They said it worked well enough that, for something requiring no technical setup, they were impressed. They also noted a limit: they avoided having Claude poll the thread directly because they were on a $20 Claude Code plan and didn’t want to waste usage.",
+      "sha256": "fe071758917e0272e74ebdc06e7257a9d3f5cf2da506cc0f3643ee86817b7a4d"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The key catch was cost control: they used scheduled polling and had Dot paste a simple check-thread command so Claude usage wasn’t burned on constant polling.",
+      "sha256": "96f605a1379dbe623bb952a8bc82198242d2f0a183176510e22d52090a433daa"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Dots",
+        "Codex"
+      ],
+      "sha256": "57846d8358261dd304a855f1a90ea2801555b6e3d59253a8c665e7fbb0c5b69a"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/ChatGPT/comments/1ybi75n/how_are_you_using_dot_so_far"
+      ],
+      "sha256": "b02d379500bac9b1fa4cd867151c00e25b9c62e8eb11b5bf74cf81705f2bdef8"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-03",
+      "sha256": "fe638d272c74cc3a79be719565204225fd35bcb5810836e07909c11116a0991c"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "99192b7ee4138d8164c93b5e6ca567bb8a0417aa4c499e4eb2f97dc3fa0614b4",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Coordinate local Codex workers on work orders\nA commenter set up scheduled tasks so local Codex workers check a thread every five minutes for work orders, with Dot overseeing the background work.\n·\nDec 3, 2026\nDone with\nDO\nDots\nCX\nCodex\nWhat they did\nThe commenter set up a free Slack workspace with a coordination thread, added Dot through the ChatGPT Slack plugin, and ran scheduled tasks on two PCs so local Codex workers checked that thread every five minutes for work orders. Each worker only accepted orders addressed to its name, posted when it picked one up, rechecked two minutes after delivering output, and relied on Dot to troubleshoot, relay orders across workers and platforms, message the user about roadblocks, and even cue Claude Code workers via computer use.\nHow it went\nThey said it worked well enough that, for something requiring no technical setup, they were impressed. They also noted a limit: they avoided having Claude poll the thread directly because they were on a $20 Claude Code plan and didn’t want to waste usage.\nWorth knowing\nThe key catch was cost control: they used scheduled polling and had Dot paste a simple check-thread command so Claude usage wasn’t burned on constant polling.\nTry it yourself\nwith\nDots\nCopy prompt\nSet up a scheduled task that checks [thread or file] every five minutes for new work orders in my repo at [path]. For each new order, do the work on a separate branch, run tests, and post a status reply to the thread. Do not merge, push, or delete anything without my approval, and stop when there are no open work orders.\nOriginal source: https://www.reddit.com/r/ChatGPT/comments/1ybi75n/how_are_you_using_dot_so_far",
+    "body_sha256": "3244e41455dc95608e5a04060030fe3afa7304cbd8fdfad31b51502013eae004",
+    "archived_at": "2026-12-04T03:09:42.761213+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-04T03:09:42.761213+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

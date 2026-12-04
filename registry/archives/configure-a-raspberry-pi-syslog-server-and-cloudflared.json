@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/configure-a-raspberry-pi-syslog-server-and-cloudflared",
+  "observed_at": "2026-12-04T03:08:34.659156+00:00",
+  "html_sha256": "c7a587cc100b658f8bfd3c9af5ab1ab4608035c86c58f9c95fa4bb05708fb4ac",
+  "body_sha256": "0e3a2ba6d1b70165347c71f99f7e96ecc89dc2a4d79b6b95d2422620d15df263",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Configure a Raspberry Pi syslog server and cloudflared",
+      "sha256": "f416fed8be2ef9ef20c7be4ef0e9200c045224216521bb72d3484dd1cc91e086"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A commenter gave OpenClaw access to a Pi, and it installed and configured a syslog server and cloudflared, with Obsidian serving as its memory database.\n·\nJan 1, 2026",
+      "sha256": "e5a2d3f253670d12ea3f3be6671abeaf59c43f4528068cf88be60f5db55ea730"
+    },
+    "method": {
+      "status": "observed",
+      "value": "One commenter said they ran OpenClaw on a Mac mini on their home network and gradually gave it SSH, then root, access to a Raspberry Pi and an Unraid server. With that access, the agent installed and configured a syslog server and cloudflared on old 32-bit Pi 3Bs, and on other tasks it would ask permission to implement changes, make them itself, and return links instead of making the user paste commands manually.",
+      "sha256": "422ca05d7a26e83f15644163975f3d3a819fd6366b6ad709c405774675018c11"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "They said it worked well even on old 32-bit Pis, and a switch to Kimi 2.5 made the setup much smoother; for one Grafana task it returned a working dashboard link within a minute. Earlier models fell short by giving outdated instructions, asking for manual JSON uploads, and dragging the process out over days.",
+      "sha256": "ef748b8dd712c9bbf5e314b424385dc356c21992c4a0629be9ce6a7084ea2247"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The main catch was trust: the commenter only gave root access after hesitation, and said model choice mattered a lot to how autonomous the workflow felt.",
+      "sha256": "bd3f4a0d26586e3e91a13d04798f67d30cf46f997509e2879437915f5dac06dd"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "OpenClaw"
+      ],
+      "sha256": "3087ed1ba6d97193976f965e453317e99208d20db26fc7dc86d49f04855955f5"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/openclaw/comments/1rdvkhg/local_ai_for_homelab_control"
+      ],
+      "sha256": "c007c5b389c6ac67ac9b30152a13c7879a7afcff3236312c259bed7912cc400f"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-02",
+      "sha256": "c4dde6d36c4240062de46ed1b1870778ff50ba81a0b916aad38928645f3534ea"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "3f4d73efc2cb5fb7450106f2df5cd8f3af35f6dba5e4d811b99514bdb32c34a6",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Configure a Raspberry Pi syslog server and cloudflared\nA commenter gave OpenClaw access to a Pi, and it installed and configured a syslog server and cloudflared, with Obsidian serving as its memory database.\n·\nJan 1, 2026\nDone with\nOC\nOpenClaw\nWhat they did\nOne commenter said they ran OpenClaw on a Mac mini on their home network and gradually gave it SSH, then root, access to a Raspberry Pi and an Unraid server. With that access, the agent installed and configured a syslog server and cloudflared on old 32-bit Pi 3Bs, and on other tasks it would ask permission to implement changes, make them itself, and return links instead of making the user paste commands manually.\nHow it went\nThey said it worked well even on old 32-bit Pis, and a switch to Kimi 2.5 made the setup much smoother; for one Grafana task it returned a working dashboard link within a minute. Earlier models fell short by giving outdated instructions, asking for manual JSON uploads, and dragging the process out over days.\nWorth knowing\nThe main catch was trust: the commenter only gave root access after hesitation, and said model choice mattered a lot to how autonomous the workflow felt.\nTry it yourself\nwith\nOpenClaw\nCopy prompt\nYou have SSH access to my Raspberry Pi at [hostname or IP]. Install and configure a syslog server that collects logs from [list devices], and set up cloudflared to securely expose [service or port] through my Cloudflare account. Keep notes on everything you set up in my Obsidian vault at [vault path] so you can pick it up later. When finished, show me a test log arriving and the working tunnel URL. Pause and ask before changing firewall rules or touching DNS.\nOriginal source: https://www.reddit.com/r/openclaw/comments/1rdvkhg/local_ai_for_homelab_control",
+    "body_sha256": "0e3a2ba6d1b70165347c71f99f7e96ecc89dc2a4d79b6b95d2422620d15df263",
+    "archived_at": "2026-12-04T03:08:34.659156+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-04T03:08:34.659156+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

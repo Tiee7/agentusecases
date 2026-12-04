@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/turn-receipt-photos-into-bookkeeping-and-a-tax-return-csv",
+  "observed_at": "2026-12-04T03:08:26.664745+00:00",
+  "html_sha256": "ad17a8b86fbcb130c6cd8c1f523f61fe5d56c79f72f3a9fc1bbe5d3775f7d057",
+  "body_sha256": "647fd03d240280b9984580d77dc7ad28cce7481bb47faae715214f50f5c1608a",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Turn receipt photos into bookkeeping and a tax-return CSV",
+      "sha256": "1f32d64d4d72150b81256eb30b3f237b16b0d75344c7ee1a8f1fe227158b52a5"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "Claude Code agents OCR receipt photos dropped in a Google Drive folder, classify accounts, enter them in a spreadsheet, and generate a tax-return CSV, replacing two days of work.",
+      "sha256": "25a0ab16862e023a59b14ddf2fc66da3b4620fd26d58387a4533066923f06427"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The author built a set of Claude Code agents. You drop phone photos of receipts into a Google Drive inbox and ask Claude to process them. The agent reads each receipt and assigns an account title using a business profile file. Deterministic Python CLIs handle Drive moves, sheet appends and CSV export. Ambiguous items get flagged for human review.",
+      "sha256": "b96bf463b961e1699495f908231beebc2a5d90c0387fe77affb634e31b2f87c4"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "Entries land in the spreadsheet, images move to a processed folder, and freee or Money Forward import CSVs are produced, with review items excluded by default. The source gives no measured accuracy figures. It says the work used to take two days.",
+      "sha256": "d4453e91283f56ac644a8eda8c08371b48dd8a15c5ee6587a3fd1dfd65309761"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The full package is paid (2,980 JPY note purchase, or a monthly community). Setup takes 20–30 minutes, and a no-credentials local dry run lets you test first.",
+      "sha256": "7bf038a65ce6cdd0c52eefaa453b454a690376aeb53d3eac19524377d134ad82"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Claude Code"
+      ],
+      "sha256": "6351b4951d1874cb55c1e66d97a3348e019ee932c91367198c0c5653928df643"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://note.com/samurai_worker/n/nc550876b1dd6?hl=en"
+      ],
+      "sha256": "e4fb51473b506913bf8e5a838808e7ec50bd5ce7d3fb157649c565b2dc74a64a"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "money",
+        "label": "Money, Bills & Benefits"
+      },
+      "sha256": "dc09e54658306e2e0582c07582931707727ebcd3e9e735fea945c6c7aca1222a"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-02",
+      "sha256": "c4dde6d36c4240062de46ed1b1870778ff50ba81a0b916aad38928645f3534ea"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "e5a8bde84e0aa4d3c11a0d5cbf0171fc67e1396de05d77f72cf4620f9574f475",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Turn receipt photos into bookkeeping and a tax-return CSV\nClaude Code agents OCR receipt photos dropped in a Google Drive folder, classify accounts, enter them in a spreadsheet, and generate a tax-return CSV, replacing two days of work.\nDone with\nCC\nClaude Code\nWhat they did\nThe author built a set of Claude Code agents. You drop phone photos of receipts into a Google Drive inbox and ask Claude to process them. The agent reads each receipt and assigns an account title using a business profile file. Deterministic Python CLIs handle Drive moves, sheet appends and CSV export. Ambiguous items get flagged for human review.\nHow it went\nEntries land in the spreadsheet, images move to a processed folder, and freee or Money Forward import CSVs are produced, with review items excluded by default. The source gives no measured accuracy figures. It says the work used to take two days.\nWorth knowing\nThe full package is paid (2,980 JPY note purchase, or a monthly community). Setup takes 20–30 minutes, and a no-credentials local dry run lets you test first.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nEvery photo in my Google Drive folder [folder name or path] is a receipt. Read each one with OCR, pull out the date, vendor, amount and tax, assign each to an account from my chart of accounts [list your categories], and add a row to my spreadsheet [spreadsheet name]. When every receipt is entered, export a tax-return CSV in the format [your tax software or accountant's format] and list any receipts you couldn't read or weren't sure how to classify. Don't delete or rename any of my original files.\nOriginal source: https://note.com/samurai_worker/n/nc550876b1dd6?hl=en",
+    "body_sha256": "647fd03d240280b9984580d77dc7ad28cce7481bb47faae715214f50f5c1608a",
+    "archived_at": "2026-12-04T03:08:26.664745+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-04T03:08:26.664745+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

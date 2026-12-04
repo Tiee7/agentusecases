@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/code-and-orchestrate-servers-from-gemini-s-remote-computer",
+  "observed_at": "2026-12-04T03:09:20.656560+00:00",
+  "html_sha256": "fd25090133596a6493e85a83796380f51d8aa9a15ee2ef19f6b63a6c5dafd93d",
+  "body_sha256": "1beb8e722d082de26037891a27a3036d65059eb18ed648d2f114e5207052a8cf",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Code and orchestrate servers from Gemini's remote computer",
+      "sha256": "bd530fce9b59b996c51256c14886da98465debbc755e5eb7c476c7c1162228c0"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "Users run Gemini's Task mode on a remote computer to code, and one uses Tailscale to access machines, run scripts, orchestrate bots and push work to VPS boxes.\n·\nNov 27, 2026",
+      "sha256": "cb7dc03866faf1ebe4f635dee6eafa19e4732de8fec9d44f1c0b716533801e18"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The poster enabled Gemini App’s Tasks setting for network access on its remote computer, which let the VM install repos, skills, packages, and external APIs instead of just browsing them. In comments, they said Gemini then used Tailscale to reach their other machines, ran a script through their Tailscale Funnel to access coding agents, orchestrated bots and agent harnesses on VPS boxes, and handed plans/specs to builder agents while the person supplied the shared context and workflows.",
+      "sha256": "022df59f0e992dc6eb659779979e5be64be1956880a106560e41a6a0c2d769b0"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "They report it was “pretty useful” for generating media, video, and code and pushing it into their apps, with Gemini app limits separate from Antigravity’s. No concrete performance numbers are given, and the thread doesn’t detail failures beyond saying Gemini without that access is “just another llm.”",
+      "sha256": "900eef992a4b13732df45c82d9cd91fc8a1a62745bbb1d7336ba40b2464b3a87"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The main catch mentioned is security: turning on networked remote-computer access increases prompt-injection risk, so the poster suggests adding security rules and inspecting skills first.",
+      "sha256": "4214d3161b8145562baf188838cb1ee034ade4df04f72308e181a815abd4d59f"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Gemini"
+      ],
+      "sha256": "33465b812c627c77e1d7c620f21d042a47736b00fb898d5ecb4d7a4880940ce3"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/GeminiAI/comments/1y6fs4d/reminder_gemini_app_has_a_remote_computer_you_can"
+      ],
+      "sha256": "05bab02bda54f0e92c9046a273fc0d7d4865e7a1978d79e7f1d1c70b325504e5"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-03",
+      "sha256": "fe638d272c74cc3a79be719565204225fd35bcb5810836e07909c11116a0991c"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "040dc64c6d73c504db247d23598e96fb7aaf1d6d25cd60884ba3cf4b9fc16712",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Code and orchestrate servers from Gemini's remote computer\nUsers run Gemini's Task mode on a remote computer to code, and one uses Tailscale to access machines, run scripts, orchestrate bots and push work to VPS boxes.\n·\nNov 27, 2026\nDone with\nGE\nGemini\nWhat they did\nThe poster enabled Gemini App’s Tasks setting for network access on its remote computer, which let the VM install repos, skills, packages, and external APIs instead of just browsing them. In comments, they said Gemini then used Tailscale to reach their other machines, ran a script through their Tailscale Funnel to access coding agents, orchestrated bots and agent harnesses on VPS boxes, and handed plans/specs to builder agents while the person supplied the shared context and workflows.\nHow it went\nThey report it was “pretty useful” for generating media, video, and code and pushing it into their apps, with Gemini app limits separate from Antigravity’s. No concrete performance numbers are given, and the thread doesn’t detail failures beyond saying Gemini without that access is “just another llm.”\nWorth knowing\nThe main catch mentioned is security: turning on networked remote-computer access increases prompt-injection risk, so the poster suggests adding security rules and inspecting skills first.\nTry it yourself\nwith\nGemini\nCopy prompt\nUse Task mode on your remote computer to build [describe the script or small project] in [language]. Run it and fix any errors until it works, then show me the output and the final code. If it needs to connect to my machines over Tailscale or push anything to a server, stop and show me the exact commands before you run them.\nOriginal source: https://www.reddit.com/r/GeminiAI/comments/1y6fs4d/reminder_gemini_app_has_a_remote_computer_you_can",
+    "body_sha256": "1beb8e722d082de26037891a27a3036d65059eb18ed648d2f114e5207052a8cf",
+    "archived_at": "2026-12-04T03:09:20.656560+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-04T03:09:20.656560+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

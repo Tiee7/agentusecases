@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/triage-a-1-600-email-inbox-and-diagnose-site-errors",
-  "observed_at": "2026-12-02T23:45:26.701604+00:00",
-  "html_sha256": "eb48042045ade6f94a1b86f636eb1bf66ae77d5c845393697dd72a173f9da7fd",
+  "observed_at": "2026-12-04T03:06:10.730999+00:00",
+  "html_sha256": "cfd1ad3dd291d6d293adbb9609a7f48fe999b0ac7d084be8f68c4a4e4d8087ed",
   "body_sha256": "0d9fa7b67d00e83e52f5bae65489f4f7a2083f26a114deef4531b48e2d1945e5",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Triage a 1,600-email inbox and diagnose site errors\nThe author used Claude Code to search, categorize and bulk-close inbox emails, then SSH into servers for 15 sites to read error logs and diagnose problems, fixing four sites.\nDone with\nCC\nClaude Code\nWhat they did\nAustin Ginder gave Claude Code a WP-CLI email tool he built (Missive CLI) plus SSH access to his servers. With short prompts, it searched the inbox by category and bulk-closed the noise. It then SSHed into the sites behind 50 Kinsta error emails, read the logs, and patched files. He stayed in charge of the judgment calls and corrected one wrong diagnosis.\nHow it went\nOver two sessions in one day it closed 1,600+ emails, reviewed 15 sites over SSH in about 2 minutes, found 4 with real errors, and patched 6 files. Two sites were still down, and one plugin mismatch needed a manual vendor download.\nWorth knowing\nReview each category before closing it. Claude's first diagnosis of the PHP 8.3 fatal was wrong until the author pushed back.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nHelp me triage my inbox of about [number] emails using [email access method, e.g. a Gmail export or connected mailbox]. Search and group them into categories like [categories, e.g. receipts, newsletters, alerts, needs reply], then show me the groups with counts and a proposed action for each. Before archiving or deleting anything in bulk, pause and show me exactly what you are about to close. Then, for any error alerts about my sites [site list], SSH into [server details] read-only, check the logs, and give me a diagnosis for each with a suggested fix. Ask before changing anything on a server.\nOriginal source: https://anchor.host/1600-emails-in-one-conversation-how-i-triage-my-inbox-with-claude-code/",
     "body_sha256": "0d9fa7b67d00e83e52f5bae65489f4f7a2083f26a114deef4531b48e2d1945e5",
-    "archived_at": "2026-12-02T23:45:26.701604+00:00",
+    "archived_at": "2026-12-04T03:06:10.730999+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-02T23:45:26.701604+00:00",
+    "at": "2026-12-04T03:06:10.730999+00:00",
     "status": "fetched",
     "error": null
   }

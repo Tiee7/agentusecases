@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/process-github-issues-into-pull-requests-overnight",
-  "observed_at": "2026-12-02T23:44:42.683706+00:00",
-  "html_sha256": "6cfc8d72176c19cfb2aa029dcbd9c7fc1997b2016edc1d5c8978811ed300a7ca",
+  "observed_at": "2026-12-04T03:05:26.430184+00:00",
+  "html_sha256": "15e0b7cf09ab50c29ce24b4b8e9a3d9d47209625e5a85c05609cc58c075bd982",
   "body_sha256": "ec39f15de1237936c9b83c0eb8a4dee3c86dd77dc87738190747d171d6fa5eb5",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Process GitHub issues into pull requests overnight\nA cron job triggers an OpenClaw agent to pick one unstarted GitHub issue, implement and test the change, open a PR, and relabel the issue ai-completed.\nDone with\nOC\nOpenClaw\nWhat they did\nAn openclaw cron job runs every 10 minutes on an Apple Silicon Mac. Each run reads a local engineer.md that lists repos, maps each to a local folder, and defines the labels. The agent uses gh to pick one ai-ready issue and mark it ai-wip. It implements the change, runs tests (Docker preferred), opens a PR, and marks the issue ai-completed, or ai-failed on errors.\nHow it went\nThe author says he runs this in production and finds PRs lined up by morning. The article gives no counts or success rates. It warns that unattended meta-tasks, where the AI writes its own issues, can drift off target.\nWorth knowing\nGetting tests to run locally (for example docker compose) is the heaviest setup work. Without it you wake up to failed PRs.\nTry it yourself\nwith\nOpenClaw\nCopy prompt\nEvery night at [time, e.g. 1:00 AM], look at the open issues in my GitHub repo [owner/repo] and pick one that has no label and no one working on it. Implement the change on a new branch, run the tests, and open a pull request that links the issue. When the PR is open, relabel the issue [ai-completed] and stop, and do not merge anything or touch more than one issue per run.\nOriginal source: https://medium.com/@takamasa1222/keep-openclaw-working-while-you-sleep-92752cd575ce",
     "body_sha256": "ec39f15de1237936c9b83c0eb8a4dee3c86dd77dc87738190747d171d6fa5eb5",
-    "archived_at": "2026-12-02T23:44:42.683706+00:00",
+    "archived_at": "2026-12-04T03:05:26.430184+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-02T23:44:42.683706+00:00",
+    "at": "2026-12-04T03:05:26.430184+00:00",
     "status": "fetched",
     "error": null
   }

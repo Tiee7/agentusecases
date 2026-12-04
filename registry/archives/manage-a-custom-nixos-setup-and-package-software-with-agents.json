@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/manage-a-custom-nixos-setup-and-package-software-with-agents",
+  "observed_at": "2026-12-04T03:09:44.577655+00:00",
+  "html_sha256": "96f9ceb0fb26b5ac71ae4329c0833d7f0a158437eb8843a2d77061c344b86c28",
+  "body_sha256": "0f383b4249012846a0a94f1696be37bd6e1ebc9cf039e4c0531f23e3374f2a02",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Manage a custom NixOS setup and package software with agents",
+      "sha256": "4ca5308d43df04f281906194ce297046ca1159b00ff7947d05ae8a13b1554744"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The author hands NixOS config changes and packaging of GitHub-only software to an agent, and had one build its own systemd container sandbox.\n·\nDec 3, 2026",
+      "sha256": "0dc52f603970a03d51821bf85c638ecdc84d603f760c7e437a46236181f3bc63"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The author keeps their whole NixOS config organized by module and, when something about the setup annoys them, gives the problem to an agent. The agent also packages software that only exists on GitHub. They had an agent write a systemd container sandbox that reuses most of the host config but can reach only a couple of directories in the real home.",
+      "sha256": "612549417311e3de08b670fdb88269bc05df3610ee88586ce29fd48e6b129039"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The sandbox took about an hour and a file of roughly 100 lines. Changes are committed and pushed, so laptop and servers stay in sync, and a disliked change is dropped by rebuilding. No failures are mentioned.",
+      "sha256": "b1af85ebb5c2e2b9cba82260cbcd52574cd8f03db82ca6a41a96f790aa388e6f"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Keeping the config in version control makes agent experiments cheap to abandon: if a change or package is unwanted, drop it and rebuild.",
+      "sha256": "9a46d740107cdf706e91bb871e7d67b548daff3a04be6b19b74aad25a3fd6e50"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "custom-built or unnamed agent"
+      ],
+      "sha256": "1124a548027ce4d5a45e5c42f788aeead759cffbb2652596e93730c649b43da8"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://news.ycombinator.com/item?id=50752207"
+      ],
+      "sha256": "f78713469e4f1de9bf2acfd7c41a3c334bc7068dc104f682ed5bc9af084d5181"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-03",
+      "sha256": "fe638d272c74cc3a79be719565204225fd35bcb5810836e07909c11116a0991c"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "0e9fe0e70d8f7244008a6b0d563e24e6a0630faed12f14c1f920448ee1c4bfb8",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Manage a custom NixOS setup and package software with agents\nThe author hands NixOS config changes and packaging of GitHub-only software to an agent, and had one build its own systemd container sandbox.\n·\nDec 3, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nThe author keeps their whole NixOS config organized by module and, when something about the setup annoys them, gives the problem to an agent. The agent also packages software that only exists on GitHub. They had an agent write a systemd container sandbox that reuses most of the host config but can reach only a couple of directories in the real home.\nHow it went\nThe sandbox took about an hour and a file of roughly 100 lines. Changes are committed and pushed, so laptop and servers stay in sync, and a disliked change is dropped by rebuilding. No failures are mentioned.\nWorth knowing\nKeeping the config in version control makes agent experiments cheap to abandon: if a change or package is unwanted, drop it and rebuild.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nI run NixOS and my config is in [path to your config repo]. Package [GitHub repo URL] as a Nix derivation and add it to my config, or make this change: [describe config change]. Build it with a dry run or test build first, show me the diff and any errors, and stop once the build succeeds. Do not switch or apply the new config until I approve.\nOriginal source: https://news.ycombinator.com/item?id=50752207",
+    "body_sha256": "0f383b4249012846a0a94f1696be37bd6e1ebc9cf039e4c0531f23e3374f2a02",
+    "archived_at": "2026-12-04T03:09:44.577655+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-04T03:09:44.577655+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

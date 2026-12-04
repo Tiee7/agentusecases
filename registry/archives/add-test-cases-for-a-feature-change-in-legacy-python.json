@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/add-test-cases-for-a-feature-change-in-legacy-python",
+  "observed_at": "2026-12-04T03:08:48.498771+00:00",
+  "html_sha256": "88dd50282514abbecd2c05ce8283b4736684fa32b6065d53ec061ba69dbabb15",
+  "body_sha256": "7ca80816bcbbc2dffb95217f53d017c4b375225e4f0a04d7ecc0b8f19ccf4003",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Add test cases for a feature change in legacy Python",
+      "sha256": "f1821285c248547d30916b9ea02062da573283cbb1e773785ccc2b71b6a2aa39"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The poster asked Claude Code to write test cases for a feature change in a legacy Python SaaS codebase.",
+      "sha256": "387197bc18603b48a2cef29de606dfdd9c42e6dc18e005a26da53a3b53d85d71"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The poster used Claude Code on a legacy Python SaaS codebase after making a feature change and asked it to add tests. They explicitly named which API client methods to mock and told it to compare full expected output structures, but the agent still mocked extra methods, reverted to element-by-element assertions in later tests, and only fixed some missed call-check cases after the poster pointed them out.",
+      "sha256": "5cda76fb98023080e861d84d0131f86ccef8503e89558f5d2dafe99977235541"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The outcome was underwhelming: the poster said it felt no better than Cursor or JetBrains' assistant, and in some ways less consistent and reliable. No performance gains or successful test metrics were given.",
+      "sha256": "5dcbd2caeacde986a2b2b3a2da965ed81f038c6bce612934e06f918adf09a85b"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "A key catch was plan and model limits in comments: several replies said better results required Plan Mode or higher-tier Opus access, while the poster had signed up to Pro.",
+      "sha256": "a44ee4941f032c8cbbe422eaf1a01e51cb0fa6c747a4c4a851d557d8e75148c1"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Claude Code"
+      ],
+      "sha256": "6351b4951d1874cb55c1e66d97a3348e019ee932c91367198c0c5653928df643"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1l797uh/claude_code_doesnt_seem_as_amazing_as_everyone_is_saying"
+      ],
+      "sha256": "e71ee231856984a8af9b932106091db87a53e9fdc3a6c2c0d529c3a55613edc0"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-02",
+      "sha256": "c4dde6d36c4240062de46ed1b1870778ff50ba81a0b916aad38928645f3534ea"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "a325576702e9688ccf8b3bc0ccba16cdb22c61393c17bb33690e3c41d1876834",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Add test cases for a feature change in legacy Python\nThe poster asked Claude Code to write test cases for a feature change in a legacy Python SaaS codebase.\nDone with\nCC\nClaude Code\nWhat they did\nThe poster used Claude Code on a legacy Python SaaS codebase after making a feature change and asked it to add tests. They explicitly named which API client methods to mock and told it to compare full expected output structures, but the agent still mocked extra methods, reverted to element-by-element assertions in later tests, and only fixed some missed call-check cases after the poster pointed them out.\nHow it went\nThe outcome was underwhelming: the poster said it felt no better than Cursor or JetBrains' assistant, and in some ways less consistent and reliable. No performance gains or successful test metrics were given.\nWorth knowing\nA key catch was plan and model limits in comments: several replies said better results required Plan Mode or higher-tier Opus access, while the poster had signed up to Pro.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nIn this codebase, I am changing [feature or behavior] in [file or module]. First read the existing code and any existing tests to learn the conventions, then write test cases covering the new behavior, edge cases, and anything the change might break. Run the test suite and report which tests pass and fail. Do not modify the application code without showing me the change first.\nOriginal source: https://www.reddit.com/r/ClaudeAI/comments/1l797uh/claude_code_doesnt_seem_as_amazing_as_everyone_is_saying",
+    "body_sha256": "7ca80816bcbbc2dffb95217f53d017c4b375225e4f0a04d7ecc0b8f19ccf4003",
+    "archived_at": "2026-12-04T03:08:48.498771+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-04T03:08:48.498771+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}
