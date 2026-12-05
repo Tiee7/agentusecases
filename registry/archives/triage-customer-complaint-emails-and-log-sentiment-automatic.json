@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/triage-customer-complaint-emails-and-log-sentiment-automatic",
-  "observed_at": "2026-12-04T03:07:28.682584+00:00",
-  "html_sha256": "a586414575eaec2c5084d4ee72056b97cce121389888d2e83ef347a8434e0ff8",
+  "observed_at": "2026-12-05T10:09:22.133410+00:00",
+  "html_sha256": "7dcaefbbf13d47d4a3ca404f2ce4e30b8c7dd4c4bd89fe85a2194f93c62b2733",
   "body_sha256": "cded8b9228616cef59402a0393b868ebb57ee1c618aeace1bcdee4d57c5c0dae",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Triage customer complaint emails and log sentiment automatically\nA Make AI workflow extracts complaint types and sentiment from 500 daily emails into Google Sheets, and a triage pattern creates GitHub tickets and Slack notifications.\nDone with\nMK\nMake\nWhat they did\nIn Make.com, an AI Agent module is given a narrowly scoped instruction and triggered by an inbox or webhook. It reads each email's content, pulls out complaint type and customer sentiment, and logs the results to Google Sheets. The article describes a related pattern in which the agent output creates GitHub tickets and posts Slack notifications. Escalation thresholds and handoff rules are set by the builder.\nHow it went\nThe article says one workflow extracted complaint types and sentiment from 500 daily emails into Google Sheets. It gives no accuracy figures. The triage time cut (4 hours to 12 minutes) comes from an unnamed team, not the author.\nWorth knowing\nRun at least 20 test cases, including typos and incomplete data. Add a Router after the AI module that logs failed decisions to a sheet, and add retry logic for rate limits.\nTry it yourself\nwith\nMake\nCopy prompt\nBuild a Make scenario that watches [support inbox] for new emails, has an AI step label each as a complaint type from [list of categories] with a sentiment of positive, neutral, or negative, and adds a row to [Google Sheet]. For negative complaints, draft a ticket in [GitHub repo or ticket tool] and a [Slack channel] message, but show me both before creating or sending them. Finish when five test emails are logged correctly.\nOriginal source: https://neurosignal.tech/make-ai-agents-review-automate-workflows-intelligent-ai/",
     "body_sha256": "cded8b9228616cef59402a0393b868ebb57ee1c618aeace1bcdee4d57c5c0dae",
-    "archived_at": "2026-12-04T03:07:28.682584+00:00",
+    "archived_at": "2026-12-05T10:09:22.133410+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-04T03:07:28.682584+00:00",
+    "at": "2026-12-05T10:09:22.133410+00:00",
     "status": "fetched",
     "error": null
   }

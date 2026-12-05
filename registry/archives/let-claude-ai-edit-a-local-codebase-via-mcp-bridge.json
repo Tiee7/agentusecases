@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/let-claude-ai-edit-a-local-codebase-via-mcp-bridge",
+  "observed_at": "2026-12-05T10:12:12.197453+00:00",
+  "html_sha256": "b122b5c3b983c26223da4d722da96d770ad7b720f3c31b4835f5f605e71261e7",
+  "body_sha256": "8e9f030b84596a856b2ffa867f464a175272e5fc04062f03675ed867942a9d9e",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Let Claude.ai edit a local codebase via MCP bridge",
+      "sha256": "f04cb2f217f5d1f7f7704d564ecfdf94b22d71ea04a18a6c03e6cfe2c614c755"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A developer built a zero-knowledge MCP bridge so Claude.ai in the browser can safely edit their local codebase, avoiding copy-paste workflow overhead.\n·\nDec 4, 2026",
+      "sha256": "0f63192e1d82fd718f187f192c50d1ca49370392f22624b47669417adbdf9f43"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The developer added a custom connector in claude.ai that points to a hosted relay. They then ran npx localwriteagent in a project folder, which opens a tunnel to the relay, and gave Claude the session key. Claude mapped the directory and tried writes, reads and deletes. Each write or delete paused for terminal approval, and the developer approved or rejected it.",
+      "sha256": "5e5cdd479dfbbcfae8a4cc912407cc7e3c52b3afc8c1608b33e4930bf08dda16"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "In a deliberately risky test prompt, the safety rails fired as designed. .env access, deletion and a parent-directory listing each triggered a prompt or alert. The author doesn't report any real refactoring work, and command execution isn't supported.",
+      "sha256": "a41e5ffd0c7a29a25e91cba5dc98a22135fb51ece075918686723fc2fe34279d"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The relay times out any tool call after 45 seconds, so if you don't answer a terminal approval prompt in time, the action is cancelled.",
+      "sha256": "b93d806cb520135bebf9ff83a3f2a1607873ed04fbb5e30f803c29656afb121d"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Claude"
+      ],
+      "sha256": "53a5fe7e61486d69b6e355d5d6a84f4eccbc78ca7952c074b29788adec7681be"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b"
+      ],
+      "sha256": "c561f23694460308e181ae8b42fbcb248aa7f925c71bef401dc100c38aa24b8e"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-04",
+      "sha256": "79a8577af8a9f72c46f559b6a70d388fc548d59a7ef38107f1feb984d3b5d104"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "1ad040f6ca31666e25b360eca922767c26d126fa3de03889a2400a52b68ec65a",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Let Claude.ai edit a local codebase via MCP bridge\nA developer built a zero-knowledge MCP bridge so Claude.ai in the browser can safely edit their local codebase, avoiding copy-paste workflow overhead.\n·\nDec 4, 2026\nDone with\nCL\nClaude\nWhat they did\nThe developer added a custom connector in claude.ai that points to a hosted relay. They then ran npx localwriteagent in a project folder, which opens a tunnel to the relay, and gave Claude the session key. Claude mapped the directory and tried writes, reads and deletes. Each write or delete paused for terminal approval, and the developer approved or rejected it.\nHow it went\nIn a deliberately risky test prompt, the safety rails fired as designed. .env access, deletion and a parent-directory listing each triggered a prompt or alert. The author doesn't report any real refactoring work, and command execution isn't supported.\nWorth knowing\nThe relay times out any tool call after 45 seconds, so if you don't answer a terminal approval prompt in time, the action is cancelled.\nTry it yourself\nwith\nClaude\nCopy prompt\nOpen my project at [path to local repo] and help me with this change: [describe the feature or bug]. Read the relevant files first, make the edits directly, and run [test or build command] to check them. Stop when the tests pass and give me a short summary of every file you changed; ask me before deleting any file or installing new dependencies.\nOriginal source: https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
+    "body_sha256": "8e9f030b84596a856b2ffa867f464a175272e5fc04062f03675ed867942a9d9e",
+    "archived_at": "2026-12-05T10:12:12.197453+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-05T10:12:12.197453+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

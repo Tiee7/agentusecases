@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/automate-video-editing-on-a-personal-pc",
-  "observed_at": "2026-12-04T03:02:50.612460+00:00",
-  "html_sha256": "14c42b70c22c7410db37864c34c83a0c06fbb90c9e6c5566fa0c2c5120efeae9",
+  "observed_at": "2026-12-05T10:04:44.243509+00:00",
+  "html_sha256": "bd4addb9563dfb93bb96e9c1761cf85c0658830d88668f9e5fd6f88e27e142a5",
   "body_sha256": "b21e1b784ce78a73d76f54701ca84d2904726da12a01fdcdc7dcf611f6adc2ff",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Automate video editing on a personal PC\nA user films clips on their phone, sends them to their computer, and Claude runs the editing pipeline without an editing app or MCP plugin.\n·\nNov 16, 2026\nDone with\nCL\nClaude\nWhat they did\nThey built a local pipeline Claude runs on their own PC: clips shot on a phone are dropped onto the computer, and a worker script watches a folder and starts processing automatically. It makes a 1080p working copy, transcribes with Whisper on the GPU, removes pauses, filler words, restarts, and spoken \"cut that\" sections, then Claude reviews the cut list before Python scripts use ffmpeg, OpenCV, and rembg to render full videos, shorts, and thumbnails.\nHow it went\nThe user says they use it to edit and post videos for various businesses across about 25 social accounts. The source gives no timing, cost, or performance numbers, and says final checking still happens when Claude reviews frames for quality and privacy.\nWorth knowing\nThis was plain Python on a personal PC with ffmpeg, Whisper, OpenCV, and rembg, explicitly not an editing app or MCP plugin.\nTry it yourself\nwith\nClaude\nCopy prompt\nI film short clips on my phone and move them to [folder path] on my computer. Set up a repeatable pipeline using free command-line tools like ffmpeg that takes the clips in that folder and produces one finished video with [trims, cuts, captions, music, resolution]. A finished job is one script I can run on a new folder of clips, and a sample output from my current files. Never overwrite the original clips.\nOriginal source: https://www.reddit.com/r/ClaudeAI/comments/1xxgcjo/absolutely_amazing",
     "body_sha256": "b21e1b784ce78a73d76f54701ca84d2904726da12a01fdcdc7dcf611f6adc2ff",
-    "archived_at": "2026-12-04T03:02:50.612460+00:00",
+    "archived_at": "2026-12-05T10:04:44.243509+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-04T03:02:50.612460+00:00",
+    "at": "2026-12-05T10:04:44.243509+00:00",
     "status": "fetched",
     "error": null
   }

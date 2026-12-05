@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/route-emails-to-four-specialized-agents",
+  "observed_at": "2026-12-05T10:11:58.122774+00:00",
+  "html_sha256": "b2c165154533a3ea78dc5fbde681b5fa4c7df725120c9e498df1d25a0f1803b2",
+  "body_sha256": "83318b20721807687564ce506dfa88b0cc81dad9ac6cf60bcb0418ea74c30760",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Route emails to four specialized agents",
+      "sha256": "bd0f6d6136854f4212160bb3229d621e88aa36adcf02df16e728531b9cc4d24a"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The poster split email automation into four specialized n8n agents, with routing to dedicated subflows and reply drafting.\n·\nJun 1, 2025",
+      "sha256": "d03ff3f50ea9d4e99c5e825f52479c97087bd05709dcdc4dc9bacc517d98141a"
+    },
+    "method": {
+      "status": "observed",
+      "value": "They rebuilt one catch-all email agent in n8n into a Gmail-triggered workflow with a first AI agent acting only as a classifier, then a switch node routed each message to one of four separate agent flows. Those subflows handled distinct tools and actions: sales drafted replies, logged leads to Google Sheets, and alerted Slack; HR could decide on meetings and create calendar events; support queried Pinecone and answered from retrieved context; job applications extracted candidate details, logged them, scheduled interviews, and sent follow-ups.",
+      "sha256": "2e81fbb526be5a2b1a256f8ad6cac7aa5b8c3f6180e3e59564d3785afc28044b"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The poster says the split fixed the growing prompt size and inconsistency they hit with a single agent, but gives no performance metrics and explicitly asks whether companies would find it practical or trustworthy. In comments they add there was no orchestrator beyond the initial classifier plus switch routing.",
+      "sha256": "e4130c29525b9314a0499f26e80ac48edc53048de7ea822c4e313a6855728ee5"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "They say multi-agent routing costs more in tokens, and suggest using Ollama to cut that cost.",
+      "sha256": "dff82d49d159b78192651d309d76c755c71c3df96649bcd8e753f4bdb7031cbb"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "n8n"
+      ],
+      "sha256": "a086af9fc49622854dd717ee83bfbad12021610168c4589279a5a2a8cff6db1b"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/n8n/comments/1uehxy0/i_stopped_trying_to_build_one_ai_email_assistant"
+      ],
+      "sha256": "05d6c9f8ffabe27f29a2a5a13a446f4c500b42e29cbee5351b0607ab0166d500"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "operations",
+        "label": "Work & Operations"
+      },
+      "sha256": "5be0f6a63485fa147b43ed96520e279a0c66cd689b8b8c4ec86ee533560e3228"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-04",
+      "sha256": "79a8577af8a9f72c46f559b6a70d388fc548d59a7ef38107f1feb984d3b5d104"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "a19e2294d065584f0ae3ee64aab2e19eac545adc94cb88d877ef693e37b515a9",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Route emails to four specialized agents\nThe poster split email automation into four specialized n8n agents, with routing to dedicated subflows and reply drafting.\n·\nJun 1, 2025\nDone with\nN8\nn8n\nWhat they did\nThey rebuilt one catch-all email agent in n8n into a Gmail-triggered workflow with a first AI agent acting only as a classifier, then a switch node routed each message to one of four separate agent flows. Those subflows handled distinct tools and actions: sales drafted replies, logged leads to Google Sheets, and alerted Slack; HR could decide on meetings and create calendar events; support queried Pinecone and answered from retrieved context; job applications extracted candidate details, logged them, scheduled interviews, and sent follow-ups.\nHow it went\nThe poster says the split fixed the growing prompt size and inconsistency they hit with a single agent, but gives no performance metrics and explicitly asks whether companies would find it practical or trustworthy. In comments they add there was no orchestrator beyond the initial classifier plus switch routing.\nWorth knowing\nThey say multi-agent routing costs more in tokens, and suggest using Ollama to cut that cost.\nTry it yourself\nwith\nn8n\nCopy prompt\nDesign an n8n email system with a router agent that classifies incoming mail from [email account] and passes it to specialized sub-agents for [category 1, e.g. sales], [category 2, e.g. support], [category 3, e.g. scheduling], and [category 4, e.g. everything else]. Each sub-agent should draft a reply saved as a draft, following [guidelines for each]. Don't send anything automatically, and test with one sample email per category.\nOriginal source: https://www.reddit.com/r/n8n/comments/1uehxy0/i_stopped_trying_to_build_one_ai_email_assistant",
+    "body_sha256": "83318b20721807687564ce506dfa88b0cc81dad9ac6cf60bcb0418ea74c30760",
+    "archived_at": "2026-12-05T10:11:58.122774+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-05T10:11:58.122774+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/extract-pdf-data-from-emails-into-a-crm-and-draft-replies",
+  "observed_at": "2026-12-05T10:11:54.128912+00:00",
+  "html_sha256": "a94cdf4b513da310a010cf4dbeb80cf850be470d7086debd18fc737a5551f767",
+  "body_sha256": "d075bea5c4afbf22397315c0792b1603ccffaa61de8aff635b9e4a1b37f184e6",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Extract PDF data from emails into a CRM and draft replies",
+      "sha256": "1490c6eb8fe5fe1e40b32fd1dc5b95b3583841da9556873d31d94ff1cc8b34dd"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "An n8n workflow triages incoming emails with PDFs, extracts structured data into a Google Sheets CRM, and drafts a ready-to-send reply.\n·\nJul 1, 2025",
+      "sha256": "2a5343183b724d47de48a65f74a487a1ad5ed13cf61f5a5798cd9155471c5678"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The poster built an n8n workflow for inbound emails with PDF attachments: a Gmail trigger starts it, an Extract-from-File node pulls the PDF content, Claude Haiku first classifies the email, and quote emails go to Claude Sonnet to extract fields from the PDF. The output is parsed to JSON, appended to a Google Sheets CRM, and used to draft a reply, with a person reviewing the draft in Gmail before sending; there is also an error-alert branch.",
+      "sha256": "d564008b6969f77bdf970c5bd0b181dec9b62fb84ddfc9df1b5c84a2a5a4ca0c"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "It removed the manual open-read-retype-reply loop for quote emails and the author shared a cleaned template based on a production workflow. In the shared version, auditability is still weak because the only trace is n8n execution history unless extra columns are added to the sheet.",
+      "sha256": "4e6c3cd3287c8688d9260d98dc953f02b74819236203ba029fdae039ea8e4b98"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Two practical catches from the post: keep Extract-from-File immediately after the trigger so the PDF binary survives, and use Haiku for triage plus Sonnet for extraction to lower API cost.",
+      "sha256": "e5280d72dfc0e7577f879f21fd8075da166fe1e32a6d23cf23fa09eb005efefa"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "n8n"
+      ],
+      "sha256": "a086af9fc49622854dd717ee83bfbad12021610168c4589279a5a2a8cff6db1b"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/n8n/comments/1u8egfs/built_an_ai_pipeline_that_reads_incoming_emails"
+      ],
+      "sha256": "3f4257b8e7b8191d5d0827f5660331f92d403e130bafb2270d7bb0eaa2cdc096"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "operations",
+        "label": "Work & Operations"
+      },
+      "sha256": "5be0f6a63485fa147b43ed96520e279a0c66cd689b8b8c4ec86ee533560e3228"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-04",
+      "sha256": "79a8577af8a9f72c46f559b6a70d388fc548d59a7ef38107f1feb984d3b5d104"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "4f3a75e75e5cc5b96b483f1355fc321e7a1d922a5fdf318a11242cb22a3cbb0a",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Extract PDF data from emails into a CRM and draft replies\nAn n8n workflow triages incoming emails with PDFs, extracts structured data into a Google Sheets CRM, and drafts a ready-to-send reply.\n·\nJul 1, 2025\nDone with\nN8\nn8n\nWhat they did\nThe poster built an n8n workflow for inbound emails with PDF attachments: a Gmail trigger starts it, an Extract-from-File node pulls the PDF content, Claude Haiku first classifies the email, and quote emails go to Claude Sonnet to extract fields from the PDF. The output is parsed to JSON, appended to a Google Sheets CRM, and used to draft a reply, with a person reviewing the draft in Gmail before sending; there is also an error-alert branch.\nHow it went\nIt removed the manual open-read-retype-reply loop for quote emails and the author shared a cleaned template based on a production workflow. In the shared version, auditability is still weak because the only trace is n8n execution history unless extra columns are added to the sheet.\nWorth knowing\nTwo practical catches from the post: keep Extract-from-File immediately after the trigger so the PDF binary survives, and use Haiku for triage plus Sonnet for extraction to lower API cost.\nTry it yourself\nwith\nn8n\nCopy prompt\nBuild a workflow that triggers on new emails in [Gmail/Outlook account] that have PDF attachments. Extract [fields, e.g. sender, invoice number, amount, due date] from each PDF into a row in my Google Sheet [sheet name], then draft a reply saved as a draft that acknowledges receipt and mentions the key details. It's done when a test email produces a new row and a draft; never send automatically.\nOriginal source: https://www.reddit.com/r/n8n/comments/1u8egfs/built_an_ai_pipeline_that_reads_incoming_emails",
+    "body_sha256": "d075bea5c4afbf22397315c0792b1603ccffaa61de8aff635b9e4a1b37f184e6",
+    "archived_at": "2026-12-05T10:11:54.128912+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-05T10:11:54.128912+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

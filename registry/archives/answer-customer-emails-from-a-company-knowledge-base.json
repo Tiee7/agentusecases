@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/answer-customer-emails-from-a-company-knowledge-base",
+  "observed_at": "2026-12-05T10:12:02.094144+00:00",
+  "html_sha256": "c7f83e93957ca8be9a33beb31f26b06640975e382f2cf128d2e8be5ff4703f52",
+  "body_sha256": "d881d1df026cc26c2241bce0abc41a2dc3c5f9f872dda9b32ea212de25548d9e",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Answer customer emails from a company knowledge base",
+      "sha256": "fb7eeb464308582da6be938d8dcb46237bb84ec24e380166658c49cec3a8c3e7"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "An n8n agent pulls company info from a vector database to generate replies to customer emails.\n·\nApr 1, 2025",
+      "sha256": "9a2f7bc87bb376de4745e64bc49547596ff3e56c6ca4a92e9e8473f36e6dd4a9"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The workflow watches Gmail for incoming customer messages, classifies each one into buckets like support, technical issue, or high priority, and applies labels for organization. It then uses an AI agent connected to a Pinecone vector database of company information such as services and policies to draft a reply, sends that draft to Telegram for review, and only saves it as an email draft after approval; if rejected, the agent revises and resends it.",
+      "sha256": "c6e0980bc14db551ee78c937f10473f8da5141c205e6b3595befd45e4f6bf2e6"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The post frames it as a practice project to reduce manual inbox checking, speed up repetitive responses, and keep replies consistent, with policy updates handled by updating the data source. It does not report any test volume, accuracy, or production results.",
+      "sha256": "0898023a1866512288de64627c1ef6f4d9fa2191d2972d011f604ebd48208293"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The main catch is that it is not fully autonomous: a person still reviews the Telegram draft and approves it before an email draft is created.",
+      "sha256": "99ab6e3763a9c4bafe4cf494c7c2ba78a228486d205a5ad2222b10aaaf448520"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "n8n"
+      ],
+      "sha256": "a086af9fc49622854dd717ee83bfbad12021610168c4589279a5a2a8cff6db1b"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/n8nbusinessautomation/comments/1saitcf/built_a_simple_ai_workflow_to_handle_customer"
+      ],
+      "sha256": "910030cf4eaa1f3da4867f0c083c61b652088b71f0f7613b49688d8aaefb3c29"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "growth",
+        "label": "Sales, Marketing & Support"
+      },
+      "sha256": "308cd133425e7740ac93591625e8192a0d3db97a4d9ce8cd9610f2d013ee037f"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-04",
+      "sha256": "79a8577af8a9f72c46f559b6a70d388fc548d59a7ef38107f1feb984d3b5d104"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "0df057704e961c0086413e4b52b63daf32d5e5e0e9ff02d09b2d63cf884dc0d9",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Answer customer emails from a company knowledge base\nAn n8n agent pulls company info from a vector database to generate replies to customer emails.\n·\nApr 1, 2025\nDone with\nN8\nn8n\nWhat they did\nThe workflow watches Gmail for incoming customer messages, classifies each one into buckets like support, technical issue, or high priority, and applies labels for organization. It then uses an AI agent connected to a Pinecone vector database of company information such as services and policies to draft a reply, sends that draft to Telegram for review, and only saves it as an email draft after approval; if rejected, the agent revises and resends it.\nHow it went\nThe post frames it as a practice project to reduce manual inbox checking, speed up repetitive responses, and keep replies consistent, with policy updates handled by updating the data source. It does not report any test volume, accuracy, or production results.\nWorth knowing\nThe main catch is that it is not fully autonomous: a person still reviews the Telegram draft and approves it before an email draft is created.\nTry it yourself\nwith\nn8n\nCopy prompt\nBuild an n8n workflow that takes incoming customer emails to [support address], searches a vector database built from our [help docs/FAQ/policies] for relevant info, and drafts a reply that cites that info. Save replies as drafts for human review rather than sending, and escalate anything the knowledge base doesn't cover to [person or channel]. Test it on [number] past customer emails.\nOriginal source: https://www.reddit.com/r/n8nbusinessautomation/comments/1saitcf/built_a_simple_ai_workflow_to_handle_customer",
+    "body_sha256": "d881d1df026cc26c2241bce0abc41a2dc3c5f9f872dda9b32ea212de25548d9e",
+    "archived_at": "2026-12-05T10:12:02.094144+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-05T10:12:02.094144+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

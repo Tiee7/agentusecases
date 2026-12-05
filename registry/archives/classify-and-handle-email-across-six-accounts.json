@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/classify-and-handle-email-across-six-accounts",
+  "observed_at": "2026-12-05T10:11:56.220523+00:00",
+  "html_sha256": "f77a5337e63eb526df79286dc798a8f8af848eb6a989a5fbf2577bd5ebd7063f",
+  "body_sha256": "fcf76f65496e02e6bcc54ce5a19408eb673319f49420a8de0a16db270d2b9c68",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Classify and handle email across six accounts",
+      "sha256": "db84fd6de07c90ff06917b26bf2122b18a78932cab0dd8a8314b55a909f1a366"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "An n8n email management agent classifies incoming messages and uses tool calls across six email accounts.\n·\nMay 1, 2025",
+      "sha256": "caa8feac4cce0f9fd1098fe614cb22cf4bc0037192b203ba3cd4e372152ff1cb"
+    },
+    "method": {
+      "status": "observed",
+      "value": "They built a self-hosted n8n workflow that polls six inboxes, runs a LangChain agent with GPT-4o-mini to classify each email into 16 categories, detect the language, extract the sender name, and assign priority. The agent could call Google Sheets tools for product and sender lookups, draft replies with required sales elements, and hand each message to the user in Telegram for approve, edit, archive, snooze, spam, or appointment actions, with calendar checks and mirrored filing for forwarded mail.",
+      "sha256": "dc1f8c1fabb9d22257493933079f64aec7e2862c31f371700705dfc09fd81c17"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "It was running as a real production setup, but after about six weeks the AI Agent node started crashing with an \"invalid syntax\" error on a roughly 50k-character system prompt. The direct OpenAI fallback still returned JSON, but without tool calls it could not insert product links.",
+      "sha256": "ab070ab73667fafcd5f29e6beaf8eb06ad3ad8b8c30fe5d62661cf4c5127877b"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The main catch is prompt and workflow complexity: the author says six weeks of work went into it, and the failure appeared when the LangChain agent was handling a very large system prompt.",
+      "sha256": "a187b709b548de0b092393e2b0b54d7209519c563000cf9b95020ba6e6b1f130"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "n8n"
+      ],
+      "sha256": "a086af9fc49622854dd717ee83bfbad12021610168c4589279a5a2a8cff6db1b"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/n8n/comments/1srgd3h/built_a_full_email_management_agent_in_n8n_over"
+      ],
+      "sha256": "965f77a82a3f6597dfcc179db7ed15ce59f1388b9484ba6ac4728db40098ba0b"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "operations",
+        "label": "Work & Operations"
+      },
+      "sha256": "5be0f6a63485fa147b43ed96520e279a0c66cd689b8b8c4ec86ee533560e3228"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-04",
+      "sha256": "79a8577af8a9f72c46f559b6a70d388fc548d59a7ef38107f1feb984d3b5d104"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "982d48951fba1a3cde55d5ba20088a2db4e541286e5c22f39f4b758c90f048a7",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Classify and handle email across six accounts\nAn n8n email management agent classifies incoming messages and uses tool calls across six email accounts.\n·\nMay 1, 2025\nDone with\nN8\nn8n\nWhat they did\nThey built a self-hosted n8n workflow that polls six inboxes, runs a LangChain agent with GPT-4o-mini to classify each email into 16 categories, detect the language, extract the sender name, and assign priority. The agent could call Google Sheets tools for product and sender lookups, draft replies with required sales elements, and hand each message to the user in Telegram for approve, edit, archive, snooze, spam, or appointment actions, with calendar checks and mirrored filing for forwarded mail.\nHow it went\nIt was running as a real production setup, but after about six weeks the AI Agent node started crashing with an \"invalid syntax\" error on a roughly 50k-character system prompt. The direct OpenAI fallback still returned JSON, but without tool calls it could not insert product links.\nWorth knowing\nThe main catch is prompt and workflow complexity: the author says six weeks of work went into it, and the failure appeared when the LangChain agent was handling a very large system prompt.\nTry it yourself\nwith\nn8n\nCopy prompt\nBuild an n8n email agent that watches my [number] email accounts: [list accounts]. For each new message, classify it as [categories, e.g. urgent, needs reply, newsletter, receipt, spam], apply the matching label or folder, and add a one-line summary to a daily digest sent to me at [time]. Don't delete or send anything without my approval, and test on [number] recent emails before turning it on.\nOriginal source: https://www.reddit.com/r/n8n/comments/1srgd3h/built_a_full_email_management_agent_in_n8n_over",
+    "body_sha256": "fcf76f65496e02e6bcc54ce5a19408eb673319f49420a8de0a16db270d2b9c68",
+    "archived_at": "2026-12-05T10:11:56.220523+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-05T10:11:56.220523+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}
