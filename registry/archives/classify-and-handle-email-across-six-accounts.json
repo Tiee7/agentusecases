@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/classify-and-handle-email-across-six-accounts",
-  "observed_at": "2026-12-05T10:11:56.220523+00:00",
-  "html_sha256": "f77a5337e63eb526df79286dc798a8f8af848eb6a989a5fbf2577bd5ebd7063f",
+  "observed_at": "2026-12-06T09:57:57.823936+00:00",
+  "html_sha256": "dce7f94a97e43a5e596c3035756cfbc933178a2683d6e844c13659448f811a07",
   "body_sha256": "fcf76f65496e02e6bcc54ce5a19408eb673319f49420a8de0a16db270d2b9c68",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Classify and handle email across six accounts\nAn n8n email management agent classifies incoming messages and uses tool calls across six email accounts.\n·\nMay 1, 2025\nDone with\nN8\nn8n\nWhat they did\nThey built a self-hosted n8n workflow that polls six inboxes, runs a LangChain agent with GPT-4o-mini to classify each email into 16 categories, detect the language, extract the sender name, and assign priority. The agent could call Google Sheets tools for product and sender lookups, draft replies with required sales elements, and hand each message to the user in Telegram for approve, edit, archive, snooze, spam, or appointment actions, with calendar checks and mirrored filing for forwarded mail.\nHow it went\nIt was running as a real production setup, but after about six weeks the AI Agent node started crashing with an \"invalid syntax\" error on a roughly 50k-character system prompt. The direct OpenAI fallback still returned JSON, but without tool calls it could not insert product links.\nWorth knowing\nThe main catch is prompt and workflow complexity: the author says six weeks of work went into it, and the failure appeared when the LangChain agent was handling a very large system prompt.\nTry it yourself\nwith\nn8n\nCopy prompt\nBuild an n8n email agent that watches my [number] email accounts: [list accounts]. For each new message, classify it as [categories, e.g. urgent, needs reply, newsletter, receipt, spam], apply the matching label or folder, and add a one-line summary to a daily digest sent to me at [time]. Don't delete or send anything without my approval, and test on [number] recent emails before turning it on.\nOriginal source: https://www.reddit.com/r/n8n/comments/1srgd3h/built_a_full_email_management_agent_in_n8n_over",
     "body_sha256": "fcf76f65496e02e6bcc54ce5a19408eb673319f49420a8de0a16db270d2b9c68",
-    "archived_at": "2026-12-05T10:11:56.220523+00:00",
+    "archived_at": "2026-12-06T09:57:57.823936+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-05T10:11:56.220523+00:00",
+    "at": "2026-12-06T09:57:57.823936+00:00",
     "status": "fetched",
     "error": null
   }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/pick-and-read-markdown-files-with-an-n8n-agent",
-  "observed_at": "2026-12-05T10:08:32.178723+00:00",
-  "html_sha256": "2ea2255c001c358b11cb3c71ed3d0d5d2b2b92b4b6c44a1d39f96da1015a631e",
+  "observed_at": "2026-12-06T09:54:33.857776+00:00",
+  "html_sha256": "0bfc60311fa7c34283a9892c04afbde7dee87711170f95d507084640345eb9c1",
   "body_sha256": "0c00ab50b17eee15d8323bb1c82d38a00aee03bae68d0f828b4740d61457e3e9",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Pick and read markdown files with an n8n agent\nThe poster tried n8n's agent node to choose a .md file from JSON summaries and read it from disk, but found it performed poorly.\n·\nFeb 21, 2025\nDone with\nN8\nn8n\nWhat they did\nThe poster fed an n8n agent a user request plus JSON summaries of markdown files, with two custom JavaScript tools: one to list files from disk and another to read and parse a chosen file. They tested it against a local 14B Ollama model that worked with tool calling elsewhere, but in n8n they said the tools agent would not reliably call tools, so they fell back to the conversational agent and asked how to make multi-step tool use work.\nHow it went\nIt worked poorly in n8n compared with the poster’s JavaScript SDK and other frameworks, and they could not tell whether n8n could chain multiple tool calls. Comments suggested breaking the task into smaller agents or subworkflows, and one person said tool outputs were not automatically kept in chat context.\nWorth knowing\nA reported catch is that, in this setup, tool-call results may need to be manually persisted with a chat-memory-update node for sub-agents.\nTry it yourself\nwith\nn8n\nCopy prompt\nHelp me set up an n8n AI Agent node that looks at a JSON list of file summaries from [folder path], picks the markdown file most relevant to the question [my question], and reads that file from disk to answer. Include a clear system prompt and tool descriptions so the agent selects the right file reliably. Test it with three sample questions and report which file it chose each time, and stop once it picks correctly on all three.\nOriginal source: https://www.reddit.com/r/n8n/comments/1iuz3wh/the_agent_node_is_terrible",
     "body_sha256": "0c00ab50b17eee15d8323bb1c82d38a00aee03bae68d0f828b4740d61457e3e9",
-    "archived_at": "2026-12-05T10:08:32.178723+00:00",
+    "archived_at": "2026-12-06T09:54:33.857776+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-05T10:08:32.178723+00:00",
+    "at": "2026-12-06T09:54:33.857776+00:00",
     "status": "fetched",
     "error": null
   }

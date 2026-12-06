@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/run-spoken-instructions-from-telegram-voice-notes",
-  "observed_at": "2026-12-05T10:08:42.077172+00:00",
-  "html_sha256": "6fd7f6d4106e00f1f8424df85d93565113b803a2b3d3d2bf9d03d1e9e7a5b1d2",
+  "observed_at": "2026-12-06T09:54:43.872538+00:00",
+  "html_sha256": "37dc8ce9e2016529b4f69c126b1c9596d627569d40599c7d2a32cddd905428db",
   "body_sha256": "fad0aae6e39a116b716e7b21e0041da81d5e7cb91f38465a47c97a928a8f9a2a",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Run spoken instructions from Telegram voice notes\nAn OpenClaw user sends Telegram voice notes; a trigger word makes the agent transcribe them, show what it heard, and carry out the instruction.\n·\nNov 29, 2026\nDone with\nOC\nOpenClaw\nWhat they did\nOpenClaw saves incoming Telegram voice files, but its built-in transcription doesn't fire for them (as of v2026.1.30). The author added two shell scripts that send the latest file to Deepgram's whisper-large model, with retries. After a voice note, they type \"audio\". The agent runs the scripts, replies with the transcript, then carries out the instruction.\nHow it went\nThe author reports it works reliably and uses voice notes as their main input, for example for disk checks and calendar queries. It costs one extra \"audio\" message each time, and no automatic transcription exists yet.\nWorth knowing\nDeepgram's free tier gives $200 credit, about 770 hours. After that it's about $0.0043 a minute. Under systemd, the API key must go in the service file, not .bashrc.\nTry it yourself\nwith\nOpenClaw\nCopy prompt\nSet up my Telegram so that when I send a voice note starting with the trigger word [trigger word], you transcribe it and reply with exactly what you heard. Then wait for my 'ok' before carrying out the instruction. You're done when I can send a test voice note like '[example instruction]' and see it transcribed, confirmed, and completed. Always pause before sending messages, spending money, or deleting anything.\nOriginal source: https://openclaw.turtleand.com/topics/voice-notes-telegram/",
     "body_sha256": "fad0aae6e39a116b716e7b21e0041da81d5e7cb91f38465a47c97a928a8f9a2a",
-    "archived_at": "2026-12-05T10:08:42.077172+00:00",
+    "archived_at": "2026-12-06T09:54:43.872538+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-05T10:08:42.077172+00:00",
+    "at": "2026-12-06T09:54:43.872538+00:00",
     "status": "fetched",
     "error": null
   }

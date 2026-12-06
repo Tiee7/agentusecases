@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/analyze-de-identified-patient-data-to-find-care-gaps",
+  "observed_at": "2026-12-06T09:58:31.777101+00:00",
+  "html_sha256": "fb6b527498dac032bd617b6a4706d9af7c2a561e359912b8fecaaa3e6ed5030d",
+  "body_sha256": "436831633f3c4cda06b112af4da32605b90f65421522c36d352da2ea8d70adcb",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Analyze de-identified patient data to find care gaps",
+      "sha256": "37ca2e1c5035c877ddda8b547cf59e1d1db4dcebc0bae0110b62516a0538e3aa"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A physician uploaded PHI-stripped population health spreadsheets to Claude to find quality-improvement wins and patients with A1c over 9 due for appointments or missing labs.\n·\nDec 1, 2026",
+      "sha256": "ee6e8d3c6e2473832f8605159c622837114cf6e7a0fc0c153bf705639c38b416"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The physician exported population-level health spreadsheets, removed PHI, and uploaded them to Claude to look for obvious quality-improvement opportunities. Claude then reviewed diabetes patients with A1c over 9, flagged who was due for an appointment or had gaps such as CKD without an SGLT2 inhibitor or missing labs, and drafted patient-friendly scripts that the physician handed to nursing staff, who used the MRNs outside Claude to schedule outreach.",
+      "sha256": "12e08f0c039f8a29191babac1a24246e7bf3aa7ebdcfabb20fcb4adf4071296f"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The reported result was that it was remarkably effective. The post gives no counts, timing, or comparison, so the gains are described only qualitatively.",
+      "sha256": "7cc3363bea962ef9125220ca27399b63842ab5d20a0e4c21d497a034db2918c5"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The key constraint was keeping PHI out of Claude; MRNs were added back only when the nursing staff did scheduling.",
+      "sha256": "87e20f6355bccc2233c3b57560610d691f0e8a051f6e26c32482d15a5271d15b"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Claude"
+      ],
+      "sha256": "53a5fe7e61486d69b6e355d5d6a84f4eccbc78ca7952c074b29788adec7681be"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1ya5cfs/fellow_physicians_how_are_you_using_claude"
+      ],
+      "sha256": "3de99c522ef52ae2ab3e2d2b394cc4fc97d149c91f81e04f9e588c1b528a02cc"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "life",
+        "label": "Life Admin & Home"
+      },
+      "sha256": "bf3f212414b7ec310a26c320d456a8bcca2c42d47a7f8d64fe240d270c8c3eed"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-05",
+      "sha256": "b774b7134ec8ada5cb0f77bb7fd2a6410091bb47187c1c581d53a0ef4f3fbbb0"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "3a07c3399f601e0c167e0019bcd5273237f6f38839de38292398b1143521b019",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Analyze de-identified patient data to find care gaps\nA physician uploaded PHI-stripped population health spreadsheets to Claude to find quality-improvement wins and patients with A1c over 9 due for appointments or missing labs.\n·\nDec 1, 2026\nDone with\nCL\nClaude\nWhat they did\nThe physician exported population-level health spreadsheets, removed PHI, and uploaded them to Claude to look for obvious quality-improvement opportunities. Claude then reviewed diabetes patients with A1c over 9, flagged who was due for an appointment or had gaps such as CKD without an SGLT2 inhibitor or missing labs, and drafted patient-friendly scripts that the physician handed to nursing staff, who used the MRNs outside Claude to schedule outreach.\nHow it went\nThe reported result was that it was remarkably effective. The post gives no counts, timing, or comparison, so the gains are described only qualitatively.\nWorth knowing\nThe key constraint was keeping PHI out of Claude; MRNs were added back only when the nursing staff did scheduling.\nTry it yourself\nwith\nClaude\nCopy prompt\nI'm uploading a spreadsheet of de-identified patient population data with columns like [A1c, last visit date, last lab date, other columns]. Find patients with A1c above [9] who are overdue for an appointment or missing recent labs, using [12 months] as the cutoff for overdue. Then suggest [3 to 5] quality-improvement opportunities you see in the data, with a short rationale for each. Give me a list of the flagged patients by their record ID and a summary of the patterns, and tell me about any data limits or assumptions you made.\nOriginal source: https://www.reddit.com/r/ClaudeAI/comments/1ya5cfs/fellow_physicians_how_are_you_using_claude",
+    "body_sha256": "436831633f3c4cda06b112af4da32605b90f65421522c36d352da2ea8d70adcb",
+    "archived_at": "2026-12-06T09:58:31.777101+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-06T09:58:31.777101+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

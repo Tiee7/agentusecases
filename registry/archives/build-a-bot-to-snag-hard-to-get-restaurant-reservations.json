@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/build-a-bot-to-snag-hard-to-get-restaurant-reservations",
-  "observed_at": "2026-12-05T10:09:48.147501+00:00",
-  "html_sha256": "ec5c2544dd69e48b685254ef4637d728b79c0635de20363b0b063c37f93a619f",
+  "observed_at": "2026-12-06T09:55:49.795221+00:00",
+  "html_sha256": "500db143d1ca8a35ae9ed7b8bd0bbcf8a1a875f75ddec364589ccbfcdbb3382f",
   "body_sha256": "51474748ae3f6f4ce7438ee1d33a55681ffe15e3395ca4d105e7c675ca888b61",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Build a bot to snag hard-to-get restaurant reservations\nGeorge Xing built a bot on Resy's reverse-engineered API to book Carbone; a test booking worked but the Carbone slot was gone and he got banned.\nDone with\nOC\nOpenClaw\nWhat they did\nHe wrapped Claude Code in non-interactive mode as a Telegram-controlled service, calling Resy's three reverse-engineered endpoints (find, details, book). On-demand bookings asked him to confirm. Cron jobs handled cancellation polling and drop-time booking, using drop times Claude researched, and checked calendars for conflicts. He moved it from a cloud VM to a Mac Mini after IP blocks.\nHow it went\nCancellation monitoring was ineffective. Drop-time booking landed Ha's Snack Bar and I Cavallini. Polling every 50ms starting one second early finally won a Friday 5:30pm Carbone table, but Resy banned his account the next day.\nWorth knowing\nResy banned his account the day after the bot succeeded, and the Railway VM was IP-blocked, so a residential IP was needed. Bots like this violate Resy's terms.\nTry it yourself\nwith\nOpenClaw\nCopy prompt\nI want a reservation at [restaurant] on [date range] for [party size] at [time window]. Check the booking platform [Resy/OpenTable] through its normal public interface at a polite rate, no more than [once every X minutes], and alert me as soon as a matching table opens. Do not use anything that violates the site's terms, and before you confirm any booking, pause and show me the slot and details so I can approve. Stop once I approve a booking or after [end date].\nOriginal source: https://georgexing.substack.com/p/how-i-built-a-bot-to-snag-a-reservation",
     "body_sha256": "51474748ae3f6f4ce7438ee1d33a55681ffe15e3395ca4d105e7c675ca888b61",
-    "archived_at": "2026-12-05T10:09:48.147501+00:00",
+    "archived_at": "2026-12-06T09:55:49.795221+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-05T10:09:48.147501+00:00",
+    "at": "2026-12-06T09:55:49.795221+00:00",
     "status": "fetched",
     "error": null
   }
