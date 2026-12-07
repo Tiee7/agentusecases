@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/let-codex-operate-an-android-phone-locally",
-  "observed_at": "2026-12-06T09:53:49.778125+00:00",
-  "html_sha256": "62edf4cccee300bb4ff5fb9b8441af05910b39d476ad10f402e9f8feb03ee534",
+  "observed_at": "2026-12-07T10:47:29.718646+00:00",
+  "html_sha256": "3a6e49db88d733fb54766a1262523f29c3cabb5ddcc3383b8be79e5ae065e2e6",
   "body_sha256": "201034da162cd709ea1fec4b4b7114c5c5af83205c616272400f6630b66d7a26",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Let Codex operate an Android phone locally\nThe poster built an Android app that gives Codex computer use on the phone itself, so the agent can operate the device without adb.\n·\nOct 23, 2026\nDone with\nCX\nCodex\nWhat they did\nThe poster built Buddy, an Android app whose accessibility service exposes the phone as a local MCP server with tools like read_screen, tap, type_text, scroll, open_app, screenshot, and confirm. Codex CLI runs locally in Termux through `codex exec`; after one `codex mcp add` setup, Codex could operate apps on-device, while the person watched live, could hit Stop, and had to approve sensitive actions.\nHow it went\nIn the first Codex test, it opened Amazon, found a Nintendo Switch 2, and added it to the cart without buying. The poster says sends, purchases, and deletes originally relied on the agent choosing to call confirm, which they later changed to a hard Buddy-enforced limit.\nWorth knowing\nNo PC, adb, or root were needed; the main catch is that high-risk actions needed human approval, and the safety model was tightened after feedback.\nTry it yourself\nwith\nCodex\nCopy prompt\nHelp me build an Android app that lets an AI agent operate the phone it runs on, such as tapping, scrolling, typing and reading the screen, using Android's accessibility APIs rather than adb. Set up the project in [folder], implement a basic action loop, and build a debug APK. Stop when I can install it and have the agent complete one simple task like [example task, e.g. open Settings and turn on dark mode], and list the permissions I need to grant.\nOriginal source: https://www.reddit.com/r/codex/comments/1x1djre/i_built_computer_use_for_android_with_codex",
     "body_sha256": "201034da162cd709ea1fec4b4b7114c5c5af83205c616272400f6630b66d7a26",
-    "archived_at": "2026-12-06T09:53:49.778125+00:00",
+    "archived_at": "2026-12-07T10:47:29.718646+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-06T09:53:49.778125+00:00",
+    "at": "2026-12-07T10:47:29.718646+00:00",
     "status": "fetched",
     "error": null
   }

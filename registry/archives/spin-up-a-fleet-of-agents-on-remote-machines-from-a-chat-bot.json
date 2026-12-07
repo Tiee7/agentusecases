@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot",
+  "observed_at": "2026-12-07T10:52:41.687566+00:00",
+  "html_sha256": "56ef2daf427723490ed1eba4afad5991f2301339a361b4f9784656ef3c4f4f22",
+  "body_sha256": "9ea3bc93295a305a69445f26b99091414fd2903dbafe3131cf2505d00a866018",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Spin up a fleet of agents on remote machines from a chat bot",
+      "sha256": "d783f52f7ecd0dbd09e43ef09bd72ab1b6f34e14c62de56e57c51bdd7540c93b"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The author built Stampede so a lead agent, driven from Grok Bot, can launch subagents in terminal multiplexers on their home and rented machines to do build work.\n·\nDec 6, 2026",
+      "sha256": "a22f2ea99b4dfa98b65165eb4384d94263e16769ba3d896ce7ff39130adf5956"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The author built Stampede, an interface that lets Grok Bot (or any agent) start a lead agent, which launches subagents inside Herdr, Herdr Core, or Rex terminal multiplexers on a home always-on machine, daily machines, and rented Linux servers. Subagents use the computer and browser and run tests. Trivial tasks stay with Grok Bot; big builds go to the stronger machines.",
+      "sha256": "78efe1c4b048208c3b1e31174abbbf8abbc255f568bf96aba0778dabc419bc54"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The author says agents now run around the clock on their own machines, with feedback coming through the single Grok Bot interface. The source gives no benchmarks or numbers.",
+      "sha256": "cfacf915b447fffd622c58ae084843d871dac46cfda1a28d81fd07e2f5acb0d6"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The lead agent pauses at gates and asks questions through Grok Bot, so you answer from your phone; a helper bot called Stompy walks you through installation.",
+      "sha256": "8e4784ec6fc05d04a09f5ccdf8e3c7e9dc55c9254c459b321fd7755af77b7e23"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Grok Bot",
+        "Claude",
+        "ChatGPT"
+      ],
+      "sha256": "2b21011e3c28effc53f82f370a14e4ae8403777f6efd2c041153ac1fa29f991b"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://news.ycombinator.com/item?id=50787208"
+      ],
+      "sha256": "6e916442afb3a7d8b98c90c398443748f7497a21e568a4cb60cf28dcff3026ae"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-06",
+      "sha256": "314226d97be9c87f4d6abf9afcf1d330b2c221b386d4d489975cd0df6fa9e2f2"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "73c83c2b4b19f2f7ef913dc3b71659b5b06f9016d64eda67e2f06ebc90dc0351",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Spin up a fleet of agents on remote machines from a chat bot\nThe author built Stampede so a lead agent, driven from Grok Bot, can launch subagents in terminal multiplexers on their home and rented machines to do build work.\n·\nDec 6, 2026\nDone with\nGB\nGrok Bot\nCL\nClaude\nGP\nChatGPT\nWhat they did\nThe author built Stampede, an interface that lets Grok Bot (or any agent) start a lead agent, which launches subagents inside Herdr, Herdr Core, or Rex terminal multiplexers on a home always-on machine, daily machines, and rented Linux servers. Subagents use the computer and browser and run tests. Trivial tasks stay with Grok Bot; big builds go to the stronger machines.\nHow it went\nThe author says agents now run around the clock on their own machines, with feedback coming through the single Grok Bot interface. The source gives no benchmarks or numbers.\nWorth knowing\nThe lead agent pauses at gates and asks questions through Grok Bot, so you answer from your phone; a helper bot called Stompy walks you through installation.\nTry it yourself\nwith\nGrok Bot\nCopy prompt\nAct as a lead agent that launches coding subagents on my machines: [list of home or rented machines with SSH details]. For each one, start a terminal multiplexer session and run a subagent on this build task: [describe the build or coding task and the repo]. Report back with each machine's status and a summary of what each subagent finished. Before you spend money on rented machines or run destructive commands, stop and show me what you plan to do.\nOriginal source: https://news.ycombinator.com/item?id=50787208",
+    "body_sha256": "9ea3bc93295a305a69445f26b99091414fd2903dbafe3131cf2505d00a866018",
+    "archived_at": "2026-12-07T10:52:41.687566+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-07T10:52:41.687566+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

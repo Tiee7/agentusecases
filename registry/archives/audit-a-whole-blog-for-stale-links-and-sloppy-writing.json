@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/audit-a-whole-blog-for-stale-links-and-sloppy-writing",
+  "observed_at": "2026-12-07T10:52:25.702913+00:00",
+  "html_sha256": "bfb0592cefb24da1e79a52bf62ef0f09e9e2aaa93e7ba95310ed7fec52376607",
+  "body_sha256": "9fab50f31495841335b95f8b0b54eb22f45e89ab9099bdfea8bfe6d1887c2d08",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Audit a whole blog for stale links and sloppy writing",
+      "sha256": "0fa4f96d1ed7da2db9dcb08e8fc29b2f3aabb91a67049bd6e9e40f063fffa819"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A blogger pointed Grok Bot at every post to find stale links and weak writing, then had it write a per-file Cursor Agent prompt to patch the repo.",
+      "sha256": "c0729757834bbda0d76de4173054ec8f9c9462d6c488e29864858fe187b41bf5"
+    },
+    "method": {
+      "status": "observed",
+      "value": "Grok Bot reviewed the live site, 49 posts plus the About, Contact and category pages, for dead links, sloppy writing and filler, with no rewriting. The blogger then iterated a per-file Cursor Agent prompt in Grok. It had Edit or No-edits sections and rules such as never changing pubDate and not committing. Cursor Agent ran it against the repo, and the blogger spot-checked several edited files.",
+      "sha256": "5b7dbd17d79603337309f850f401cbee7b4d4feb142a8f0ead6a91f1700896c4"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "Cursor ran 4 minutes 34 seconds, edited 24 posts and left 25 untouched. It removed every roundme.com link and set updatedDate on changed files. Where no replacement existed, it unlinked the dead URL.",
+      "sha256": "64230928b86c4295825d827ffc7d10bc993d60fb8a17a41d9e4dfdb834809499"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Spell out the files to leave alone and the exact wording for tricky replacements. Roundme took three prompt revisions, and the blogger read the diffs rather than trusting the agent's report.",
+      "sha256": "58bbbf003fd44e6c7d8fdf44fdc8ff974e8e8862356c736a3e0da1e8fe89dbdf"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "Grok Bot",
+        "Cursor"
+      ],
+      "sha256": "5e9fa8668144ed80587676940e4277405babaff83531ef7b94f70b9a52164a70"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://revthat.com/using-grok-bot-to-review-this-entire-blog/"
+      ],
+      "sha256": "5d30dd75897575298db2193d16f81d7385e138fd07e36e35694758f6fdff6c11"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "creative",
+        "label": "Content & Creative"
+      },
+      "sha256": "9cf1b8016dcb862e1f5b8d02a784cb1beb8b47bcc5c26339f4f0d477a1cf4ad5"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-06",
+      "sha256": "314226d97be9c87f4d6abf9afcf1d330b2c221b386d4d489975cd0df6fa9e2f2"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "1a6c39b94df677322ba979b93030eb532df08e3c1a582ffc41fc85e3fc15f796",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Audit a whole blog for stale links and sloppy writing\nA blogger pointed Grok Bot at every post to find stale links and weak writing, then had it write a per-file Cursor Agent prompt to patch the repo.\nDone with\nGB\nGrok Bot\nCR\nCursor\nWhat they did\nGrok Bot reviewed the live site, 49 posts plus the About, Contact and category pages, for dead links, sloppy writing and filler, with no rewriting. The blogger then iterated a per-file Cursor Agent prompt in Grok. It had Edit or No-edits sections and rules such as never changing pubDate and not committing. Cursor Agent ran it against the repo, and the blogger spot-checked several edited files.\nHow it went\nCursor ran 4 minutes 34 seconds, edited 24 posts and left 25 untouched. It removed every roundme.com link and set updatedDate on changed files. Where no replacement existed, it unlinked the dead URL.\nWorth knowing\nSpell out the files to leave alone and the exact wording for tricky replacements. Roundme took three prompt revisions, and the blogger read the diffs rather than trusting the agent's report.\nTry it yourself\nwith\nGrok Bot\nCopy prompt\nGo through every post in my blog repo at [folder path] and audit each one for broken or stale links and weak writing such as [rambling intros, passive voice, unclear claims]. Write the findings to a report file with one section per post, listing each problem and a suggested fix. Don't edit any posts yet; when the report is done, show it to me and ask which fixes to apply.\nOriginal source: https://revthat.com/using-grok-bot-to-review-this-entire-blog/",
+    "body_sha256": "9fab50f31495841335b95f8b0b54eb22f45e89ab9099bdfea8bfe6d1887c2d08",
+    "archived_at": "2026-12-07T10:52:25.702913+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-07T10:52:25.702913+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

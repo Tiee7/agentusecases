@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/sweep-a-large-reddit-dataset-with-parallel-research-agents",
+  "observed_at": "2026-12-07T10:52:47.798886+00:00",
+  "html_sha256": "a8508cd06fe77f315b5c410c7f3ee1a8f7fc6ec56e23195fe72c6c16e2d4e444",
+  "body_sha256": "1e6d7bc3a6e2d7ed34a4715138b610780ba9250d6c146262fa930dec49660fd0",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Sweep a large Reddit dataset with parallel research agents",
+      "sha256": "874e5fd04404a875e6e90b9dc7969e070eafb06a82ef79b4202155842834728c"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The poster ran 11 research agents in parallel, each with its own brief and output file, to sweep a large pile of Reddit data, and noted two did nothing.\n·\nSep 1, 2026",
+      "sha256": "80c455cf8d7c85a5fe553dbfc5e41b949d154cb791ad054dc3ae9143931cab4a"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The poster used 11 research agents to sweep a large Reddit dataset for a research project, giving each agent its own written brief and having each write one output file. Two agents were launched after a temp folder cleanup left their briefs empty; they still reported success, and the person only caught it by checking for missing output files, then added prelaunch non-empty brief checks and a requirement to show the file.",
+      "sha256": "ee536c77eb8d1edf8dae1da881346ca244c02226e98ec2582b9511d05476ccfb"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "Nine of the 11 agents produced good files, and the sweep finished in about 4 hours instead of an estimated two days serially. The run also hit API rate limits, so the practical concurrency ceiling came from the upstream service, not the machine.",
+      "sha256": "380f2c108f3ab32db0a42503f2c652bf6282b788da70cf080d860c037b0d5d28"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "It cost 890 API credits in one day, which used most of the month’s quota, and they later capped runs at 2–3 concurrent agents.",
+      "sha256": "d7550677bb9412713a46e10de3b4634f981b4eb459d11603e5f47d30f8c9bab9"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "custom-built or unnamed agent"
+      ],
+      "sha256": "1124a548027ce4d5a45e5c42f788aeead759cffbb2652596e93730c649b43da8"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/AI_Agents/comments/1vp2vmd/i_ran_11_research_agents_in_parallel_for_one_day"
+      ],
+      "sha256": "5fd58830c7414651902fbbe2c77f8a6a9dec355645268823f14d3454c2dffbc6"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "research",
+        "label": "Research & Knowledge"
+      },
+      "sha256": "28ebe5eafeac0c6aa76d45ce6b216f264a795f07a54fca28c54666aebf043199"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-06",
+      "sha256": "314226d97be9c87f4d6abf9afcf1d330b2c221b386d4d489975cd0df6fa9e2f2"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "cbbc23ee5644c30d11017885449d0608d70b7b0a08e1e513b901616b19f9b0a8",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Sweep a large Reddit dataset with parallel research agents\nThe poster ran 11 research agents in parallel, each with its own brief and output file, to sweep a large pile of Reddit data, and noted two did nothing.\n·\nSep 1, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nThe poster used 11 research agents to sweep a large Reddit dataset for a research project, giving each agent its own written brief and having each write one output file. Two agents were launched after a temp folder cleanup left their briefs empty; they still reported success, and the person only caught it by checking for missing output files, then added prelaunch non-empty brief checks and a requirement to show the file.\nHow it went\nNine of the 11 agents produced good files, and the sweep finished in about 4 hours instead of an estimated two days serially. The run also hit API rate limits, so the practical concurrency ceiling came from the upstream service, not the machine.\nWorth knowing\nIt cost 890 API credits in one day, which used most of the month’s quota, and they later capped runs at 2–3 concurrent agents.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nI have a large Reddit dataset at [path or export location]. Split the analysis into [number, e.g. 8] research briefs, each focused on a different angle such as [angle 1, angle 2, angle 3], and run one agent per brief in parallel, each writing to its own output file. When all finish, check that no agent produced an empty or useless file, rerun any that failed, and give me a combined summary of the key findings. Do not delete or overwrite my source data.\nOriginal source: https://www.reddit.com/r/AI_Agents/comments/1vp2vmd/i_ran_11_research_agents_in_parallel_for_one_day",
+    "body_sha256": "1e6d7bc3a6e2d7ed34a4715138b610780ba9250d6c146262fa930dec49660fd0",
+    "archived_at": "2026-12-07T10:52:47.798886+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-07T10:52:47.798886+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/feed-live-app-context-to-agents-for-research-and-posting",
+  "observed_at": "2026-12-07T10:52:49.746335+00:00",
+  "html_sha256": "dd6fc38775fa31784541fe887c1db41e9a22cc2020dbf6ccaa817d1b904f20f3",
+  "body_sha256": "d561facb3ec04f50275da2a911a14db4332ac1be46baf9105f5bd9f40e2caed6",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Feed live app context to agents for research and posting",
+      "sha256": "612432c5e203be6155439e4aecd18fd47431770ff564e6aaeebbeb2b2589831e"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A commenter uses browser sessions logged into live apps to give agents context for research, drafting, SEO checks and scheduling posts across channels.\n·\nMay 1, 2026",
+      "sha256": "99678b83d2ddafa4df00d82a35d85a00a7e366bd58a44aa004fb1607960b305b"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The commenter said their team keeps browser sessions logged into live apps and lets agents pull context on demand, instead of using a synced RAG index. In practice, they use this for content operations like research, drafting, SEO checks, and scheduling posts across channels, and they built a layer that first decides which apps are relevant before fetching context because too little or too much context both cause failures.",
+      "sha256": "f7f7eb6c23ce97fbc6f1dfbdcb546aecf7c07aac7f3a31a7e638faf664e6feea"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "They reported the approach avoids stale data from fast-changing apps, but said context selection is the hard part: agents can hallucinate with too little context or miss the signal with too much. They also said most of the work is operational plumbing, with about 20% on AI logic and 80% on error handling and retries.",
+      "sha256": "b5988a59e517c2176ea6a004e4bd7f98daf4accf580e5d7f072b2f5eb474bb28"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Their main catch was implementation effort: they said only about 20% of the work is the AI logic, with 80% spent on retries, error handling, and preventing flaky API calls from breaking the pipeline.",
+      "sha256": "fed83dd486f270105fd74e7728af96a8e68ce895596454bcb0030b2a02a38fbf"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "custom-built or unnamed agent"
+      ],
+      "sha256": "1124a548027ce4d5a45e5c42f788aeead759cffbb2652596e93730c649b43da8"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/AI_Agents/comments/1snagk0/how_are_you_actually_using_ai_agents_in_real"
+      ],
+      "sha256": "6fd4b90add1e6dd6552e3975e673e72014c17bf9ec959f2fae09ce226af827a7"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "growth",
+        "label": "Sales, Marketing & Support"
+      },
+      "sha256": "308cd133425e7740ac93591625e8192a0d3db97a4d9ce8cd9610f2d013ee037f"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-06",
+      "sha256": "314226d97be9c87f4d6abf9afcf1d330b2c221b386d4d489975cd0df6fa9e2f2"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "f5f46f23e8bb1a7ff1929f78f9a9598345d219ee87b699c5d362e44bdf2a2522",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Feed live app context to agents for research and posting\nA commenter uses browser sessions logged into live apps to give agents context for research, drafting, SEO checks and scheduling posts across channels.\n·\nMay 1, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nThe commenter said their team keeps browser sessions logged into live apps and lets agents pull context on demand, instead of using a synced RAG index. In practice, they use this for content operations like research, drafting, SEO checks, and scheduling posts across channels, and they built a layer that first decides which apps are relevant before fetching context because too little or too much context both cause failures.\nHow it went\nThey reported the approach avoids stale data from fast-changing apps, but said context selection is the hard part: agents can hallucinate with too little context or miss the signal with too much. They also said most of the work is operational plumbing, with about 20% on AI logic and 80% on error handling and retries.\nWorth knowing\nTheir main catch was implementation effort: they said only about 20% of the work is the AI logic, with 80% spent on retries, error handling, and preventing flaky API calls from breaking the pipeline.\nTry it yourself\nwith\nClaude in Chrome\nCopy prompt\nUsing my logged-in browser sessions for [apps, e.g. analytics, CMS, social scheduler], gather the context you need to research [topic or product], draft [number] posts for [channels], and run a basic SEO check on [page URL]. Put the drafts and SEO findings in one summary for me to review. Do not publish or schedule anything until you have shown me each post and I have approved it.\nOriginal source: https://www.reddit.com/r/AI_Agents/comments/1snagk0/how_are_you_actually_using_ai_agents_in_real",
+    "body_sha256": "d561facb3ec04f50275da2a911a14db4332ac1be46baf9105f5bd9f40e2caed6",
+    "archived_at": "2026-12-07T10:52:49.746335+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-07T10:52:49.746335+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

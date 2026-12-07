@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/parse-order-emails-and-update-purchase-orders-automatically",
+  "observed_at": "2026-12-07T10:52:35.740112+00:00",
+  "html_sha256": "510bd6455f76273f5ce814ad55eda9e99b3f216b98c8e65206122245421450e1",
+  "body_sha256": "63f86669bcd3b1bdc7a31d3f6afbc8824811ea94658b16318fc33369b2e6c41c",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Parse order emails and update purchase orders automatically",
+      "sha256": "a6f4f6b447210f5046585eda26d2b956d489c2b9aef1d252ac3f5d622e97e564"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A small parts supplier built agents that read email every five minutes, update purchase orders with shipping info and parse customer orders, alongside an iPad kiosk for order filling.",
+      "sha256": "511c387816164b7ee52181fd7e1a22a163c3a3eb46cd7c8d04e503decc09473b"
+    },
+    "method": {
+      "status": "observed",
+      "value": "A small parts supplier said they built a central operating system for orders, CRM, QuickBooks, product development, Shopify launches, and employee workflows, plus an iPad kiosk for filling orders, printing labels, and counting inventory. They said it uses MCPs, CLIs, and APIs to connect systems, and that agents check email every five minutes to update purchase orders with shipping information and parse customer orders sent by email.",
+      "sha256": "99d0e172f6dbe826f409f48ca56b822d5d1926e8e16f6c147965fed16731c3e5"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "They said the business is in year 4 and will clear $2 million, and that automating the email and PO work saves them about half a day. The post does not give implementation details, error rates, or where a person reviews the agents’ changes.",
+      "sha256": "cf51dec8a225161b3bf1d640236ed004f63d46580e590d7eb49692f9ff3745d6"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The main concrete catch is that the source stays high level: it names the integrations and tasks, but not the tools, prompts, or approval flow.",
+      "sha256": "17c405dd1ab75d05b5bc6b8b9bd7ef3e91ff0b31142825a3c01bdb16026051dc"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "custom-built or unnamed agent"
+      ],
+      "sha256": "1124a548027ce4d5a45e5c42f788aeead759cffbb2652596e93730c649b43da8"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1y0nwcv/small_business_owners"
+      ],
+      "sha256": "5f1991a47147179ec167fefe16e49f16eb05e937b7261947ca34e06e8debabaa"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "operations",
+        "label": "Work & Operations"
+      },
+      "sha256": "5be0f6a63485fa147b43ed96520e279a0c66cd689b8b8c4ec86ee533560e3228"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-06",
+      "sha256": "314226d97be9c87f4d6abf9afcf1d330b2c221b386d4d489975cd0df6fa9e2f2"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "962d23f78453291a6b676e768f15831736eae8185c9ee93e1bb9245cdf1a794a",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Parse order emails and update purchase orders automatically\nA small parts supplier built agents that read email every five minutes, update purchase orders with shipping info and parse customer orders, alongside an iPad kiosk for order filling.\nDone with a\ncustom-built or unnamed agent\nWhat they did\nA small parts supplier said they built a central operating system for orders, CRM, QuickBooks, product development, Shopify launches, and employee workflows, plus an iPad kiosk for filling orders, printing labels, and counting inventory. They said it uses MCPs, CLIs, and APIs to connect systems, and that agents check email every five minutes to update purchase orders with shipping information and parse customer orders sent by email.\nHow it went\nThey said the business is in year 4 and will clear $2 million, and that automating the email and PO work saves them about half a day. The post does not give implementation details, error rates, or where a person reviews the agents’ changes.\nWorth knowing\nThe main concrete catch is that the source stays high level: it names the integrations and tasks, but not the tools, prompts, or approval flow.\nTry it yourself\nwith\nn8n\nCopy prompt\nBuild a workflow that checks my [email provider] inbox every five minutes for two types of emails: supplier shipping updates and customer orders. For shipping updates, extract [PO number, carrier, tracking, ship date] and update the matching purchase order in [system or spreadsheet]. For customer orders, parse [item, quantity, customer, address] into a new order row. Put anything it can't parse in a review queue, and don't send any replies without showing me the draft first.\nOriginal source: https://www.reddit.com/r/ClaudeAI/comments/1y0nwcv/small_business_owners",
+    "body_sha256": "63f86669bcd3b1bdc7a31d3f6afbc8824811ea94658b16318fc33369b2e6c41c",
+    "archived_at": "2026-12-07T10:52:35.740112+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-07T10:52:35.740112+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

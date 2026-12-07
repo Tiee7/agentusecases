@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/coordinate-multiple-ai-chat-threads-from-one-workspace",
+  "observed_at": "2026-12-07T10:52:57.807245+00:00",
+  "html_sha256": "c4b195bb36ba807a933f10991e4dca6ad567a2ad756a8664b1dc0594bf64f35d",
+  "body_sha256": "f17669d0cf6d7496c63f291749c55cc06fe3077674f6fbe6a00684c7295288c7",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Coordinate multiple AI chat threads from one workspace",
+      "sha256": "5fd5a48fa6211a39f16e5ea9edc0c6af80d935ae4217dd0f3c8cc96d37021816"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "The poster built a cloud-computer workspace where Grok coordinated work across ChatGPT, Claude and Grok threads, sharing files and handling a failure without manual relaying.\n·\nOct 1, 2026",
+      "sha256": "ea021272de7ffd7ecc61993024c0f44db94b812812f90990aa0cdbedc5564b12"
+    },
+    "method": {
+      "status": "observed",
+      "value": "The poster used Wrkr, a cloud-computer workspace they are building, to let one Grok 4.7 thread talk to three other AI threads, split up work, and share files without the human relaying messages. Grok was given only a loose goal to build something shareable, chose the app idea itself, assigned jobs across ChatGPT, Claude, and another Grok thread, then noticed an input-handoff problem and redirected the threads to fix it while the poster mostly just watched the conversations.",
+      "sha256": "8662e5d0921cdbe4e2637be6b4cab61a9ae57de312d2491c6c5fd7c65e9cfca8"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "It produced a small experimental app and, for the poster, the main result was seeing Grok coordinate multiple model threads and recover from a failure on its own. The post does not give performance numbers or claim the app itself was the important outcome.",
+      "sha256": "430c740ccd85d8bfb5759537f499be27bfa7de2b8eb6246bef57d6c73adb89ef"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "The setup depended on the poster’s custom thread-communication layer in Wrkr, T3 Code for agent sessions, and existing ChatGPT and Claude subscriptions.",
+      "sha256": "f0fbe34c355f8d77dc273bdd88081ca8a945f7d407bbc86110824cc6b26ad59e"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "sha256": "0d9b047e458fd1b588430ed15dd7b72ac9622a8391d9901b78abc371d1c983de"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.reddit.com/r/grok/comments/1wn1m6s/i_put_grok_47_in_charge_of_chatgpt_claude_and"
+      ],
+      "sha256": "2195e718be92db0ac0fb54c853c181fa392f8919f05d8fe0f8738cb780051b08"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "operations",
+        "label": "Work & Operations"
+      },
+      "sha256": "5be0f6a63485fa147b43ed96520e279a0c66cd689b8b8c4ec86ee533560e3228"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-06",
+      "sha256": "314226d97be9c87f4d6abf9afcf1d330b2c221b386d4d489975cd0df6fa9e2f2"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "bc37e51940b58fd52c6d0eb9d48ab41a841266e9961c231291d06f02c1f1cf94",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Coordinate multiple AI chat threads from one workspace\nThe poster built a cloud-computer workspace where Grok coordinated work across ChatGPT, Claude and Grok threads, sharing files and handling a failure without manual relaying.\n·\nOct 1, 2026\nDone with\nGP\nChatGPT\nCL\nClaude\nWhat they did\nThe poster used Wrkr, a cloud-computer workspace they are building, to let one Grok 4.7 thread talk to three other AI threads, split up work, and share files without the human relaying messages. Grok was given only a loose goal to build something shareable, chose the app idea itself, assigned jobs across ChatGPT, Claude, and another Grok thread, then noticed an input-handoff problem and redirected the threads to fix it while the poster mostly just watched the conversations.\nHow it went\nIt produced a small experimental app and, for the poster, the main result was seeing Grok coordinate multiple model threads and recover from a failure on its own. The post does not give performance numbers or claim the app itself was the important outcome.\nWorth knowing\nThe setup depended on the poster’s custom thread-communication layer in Wrkr, T3 Code for agent sessions, and existing ChatGPT and Claude subscriptions.\nTry it yourself\nwith\nChatGPT\nCopy prompt\nSet up a shared folder at [folder path] that serves as a workspace for coordinating a project across several AI chat tools. Create a file called TASKS.md listing [your project goal] broken into steps, with a section for each tool ([ChatGPT, Claude, other]) stating what it should do and where its output goes. Write ready-to-paste instructions for each tool that reference the shared files, and a handoff log where results are recorded and failures are noted with a suggested retry. Stop once the folder, task list, and per-tool instructions are in place, and show me the plan before running anything that deletes or overwrites files.\nOriginal source: https://www.reddit.com/r/grok/comments/1wn1m6s/i_put_grok_47_in_charge_of_chatgpt_claude_and",
+    "body_sha256": "f17669d0cf6d7496c63f291749c55cc06fe3077674f6fbe6a00684c7295288c7",
+    "archived_at": "2026-12-07T10:52:57.807245+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-07T10:52:57.807245+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

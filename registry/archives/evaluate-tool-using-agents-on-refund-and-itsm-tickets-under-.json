@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-",
+  "observed_at": "2026-12-07T10:52:15.741477+00:00",
+  "html_sha256": "8d6f8fa163601a74ef84d1d15ea733f9b0a924cae57170a9a241b9700cbfc952",
+  "body_sha256": "cef6c3ee4d1d51a5295eaee5acdecc87164198ee4fbd93d5d193d88ea316c301",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Evaluate tool-using agents on refund and ITSM tickets under tool drift",
+      "sha256": "bc90b17704705439c032052640b56bcef1dc02e6c24621f0a0b2013b9fae8535"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "Faultline is an eval environment where agents work refund tickets and ITSM records via MCP tools that drift or fail, graded on final database state.\n·\nDec 6, 2026",
+      "sha256": "b744d2e4ce89b1486f59f990c36eb0870306bf0ddcfd119fc109e069c72807db"
+    },
+    "method": {
+      "status": "observed",
+      "value": "Naman built Faultline, an MIT-licensed eval environment where agents handle refund tickets and ITSM records through MCP tools that drift or fail mid-task. A grader inspects the final database state, including records the agent should have left untouched. He ran GLM-5.3-Flash under description drift and compared pass@2 with pass^2.",
+      "sha256": "9a9031fb30bcef03c0da37e53e19008d11c1ad9a75dbdefceb56dd937b15f8ab"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "GLM-5.3-Flash scored 1.00 on pass@2 but 0.88 on pass^2, so pass@k hid flakiness. The run covered only 42 of 100 test tasks at k=2, with no top-tier model.",
+      "sha256": "0cd8968667d21f865732a0f4b3bf634dfa7edc2a6e560f09da242fba482cef60"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "Partial coverage: results come from 42 of 100 tasks at k=2 and no top-tier model, so treat the flakiness finding as preliminary.",
+      "sha256": "9bbe768df740348ff2b234163337dd4cb519634e29654cfbdae42f9cc38158f7"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "custom-built or unnamed agent"
+      ],
+      "sha256": "1124a548027ce4d5a45e5c42f788aeead759cffbb2652596e93730c649b43da8"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://news.ycombinator.com/item?id=50781749"
+      ],
+      "sha256": "dca795fb6c92bd2ed62eaeacdf6fe4ba4e4069a1d8c2c44e091288fb568fede5"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "software",
+        "label": "Software & DevOps"
+      },
+      "sha256": "c68e79b616c51bf4ffb6f2e9b5ea10554ab4cb79c41fd7781f3c514b883ddcf6"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-06",
+      "sha256": "314226d97be9c87f4d6abf9afcf1d330b2c221b386d4d489975cd0df6fa9e2f2"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "c7573f4aae892a1c349c90461e411734f18f9b284683d3809bba3868f8ac3956",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Evaluate tool-using agents on refund and ITSM tickets under tool drift\nFaultline is an eval environment where agents work refund tickets and ITSM records via MCP tools that drift or fail, graded on final database state.\n·\nDec 6, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nNaman built Faultline, an MIT-licensed eval environment where agents handle refund tickets and ITSM records through MCP tools that drift or fail mid-task. A grader inspects the final database state, including records the agent should have left untouched. He ran GLM-5.3-Flash under description drift and compared pass@2 with pass^2.\nHow it went\nGLM-5.3-Flash scored 1.00 on pass@2 but 0.88 on pass^2, so pass@k hid flakiness. The run covered only 42 of 100 test tasks at k=2, with no top-tier model.\nWorth knowing\nPartial coverage: results come from 42 of 100 tasks at k=2 and no top-tier model, so treat the flakiness finding as preliminary.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nHelp me build a small eval harness in this repo that tests an agent on [refund tickets or IT service management records] using mock tools that sometimes drift (renamed fields, changed parameters) or fail with errors. Create a seed database, 10 test tickets, and a grader that checks the final database state against the expected result instead of the agent's reply. Run it once, then show me a pass/fail table and the failures you think are caused by tool drift.\nOriginal source: https://news.ycombinator.com/item?id=50781749",
+    "body_sha256": "cef6c3ee4d1d51a5295eaee5acdecc87164198ee4fbd93d5d193d88ea316c301",
+    "archived_at": "2026-12-07T10:52:15.741477+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-07T10:52:15.741477+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}
