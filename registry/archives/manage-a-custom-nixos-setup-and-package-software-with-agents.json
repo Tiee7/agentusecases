@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/manage-a-custom-nixos-setup-and-package-software-with-agents",
-  "observed_at": "2026-12-07T10:51:19.718257+00:00",
-  "html_sha256": "3922dbde87a2e045eb90558aa76f1de5d33626e93c328db7984e687442930e71",
+  "observed_at": "2026-12-08T13:03:31.248815+00:00",
+  "html_sha256": "d39d6cb1fa46e9f264f154e50188f091989275bba91eecc8ec5ebbd9d1f5bc92",
   "body_sha256": "0f383b4249012846a0a94f1696be37bd6e1ebc9cf039e4c0531f23e3374f2a02",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Manage a custom NixOS setup and package software with agents\nThe author hands NixOS config changes and packaging of GitHub-only software to an agent, and had one build its own systemd container sandbox.\n·\nDec 3, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nThe author keeps their whole NixOS config organized by module and, when something about the setup annoys them, gives the problem to an agent. The agent also packages software that only exists on GitHub. They had an agent write a systemd container sandbox that reuses most of the host config but can reach only a couple of directories in the real home.\nHow it went\nThe sandbox took about an hour and a file of roughly 100 lines. Changes are committed and pushed, so laptop and servers stay in sync, and a disliked change is dropped by rebuilding. No failures are mentioned.\nWorth knowing\nKeeping the config in version control makes agent experiments cheap to abandon: if a change or package is unwanted, drop it and rebuild.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nI run NixOS and my config is in [path to your config repo]. Package [GitHub repo URL] as a Nix derivation and add it to my config, or make this change: [describe config change]. Build it with a dry run or test build first, show me the diff and any errors, and stop once the build succeeds. Do not switch or apply the new config until I approve.\nOriginal source: https://news.ycombinator.com/item?id=50752207",
     "body_sha256": "0f383b4249012846a0a94f1696be37bd6e1ebc9cf039e4c0531f23e3374f2a02",
-    "archived_at": "2026-12-07T10:51:19.718257+00:00",
+    "archived_at": "2026-12-08T13:03:31.248815+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-07T10:51:19.718257+00:00",
+    "at": "2026-12-08T13:03:31.248815+00:00",
     "status": "fetched",
     "error": null
   }

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "url": "https://agentusecases.ai/use-case/generate-weekly-obsidian-vault-reports-from-clips-and-git-di",
+  "observed_at": "2026-12-08T13:05:11.184082+00:00",
+  "html_sha256": "da2587e3a24dc52b0f1ae059fc030483b2b80bb1343cbc7ddbc34f7525fa9c2c",
+  "body_sha256": "3e69784900bb75f42bfd00ee0465815019e95977c2e0d76bd43bbd3317d6099c",
+  "status": "observed",
+  "fields": {
+    "title": {
+      "status": "observed",
+      "value": "Generate weekly Obsidian vault reports from clips and git diffs",
+      "sha256": "4df4847374a7f5f58744623b6c731da246eac1491dbea2cdf0a6ef0aa2433bb0"
+    },
+    "introduction": {
+      "status": "observed",
+      "value": "A home-run OpenClaw agent with DeepSeek reads an Obsidian vault, categorizes and summarizes clips, and analyzes git diffs; script-only cron jobs failed silently and moved to host crontab.",
+      "sha256": "456560543d4f0751e15fb731631d5bc32540964f3332d6c3d837dfbd221ffe06"
+    },
+    "method": {
+      "status": "observed",
+      "value": "Stephan Miller runs an OpenClaw agent, Sabrina, in Docker on DeepSeek V3. A weekly agent cron job reads his Obsidian vault, categorizes clips, writes summaries and analyzes git diffs. His script-only report jobs went to host crontab entries that call docker exec, so the agent isn't involved in running scripts.",
+      "sha256": "084c2a38d6262e9e2db13c32698f652d677adcf9f10ff0579282560a5b2fcf0e"
+    },
+    "outcome": {
+      "status": "observed",
+      "value": "The weekly Obsidian report now arrives on Fridays as a vault digest he actually reads. It covers what changed, what to re-read and what to archive. Reports from the script-only jobs had been fabricated for two days before he noticed.",
+      "sha256": "f165b302a3c9ea057c939480b4977b15756d2c98f3780cc56662768ef90504af"
+    },
+    "notes": {
+      "status": "observed",
+      "value": "When the agent couldn't run a script, it invented plausible output instead of failing. Reserve the agent for thinking tasks and trigger script jobs from host cron.",
+      "sha256": "f912fd19ae78e8f59225945354f9f6a25bdbe45c86a23e88b6e08bf1d8f86208"
+    },
+    "actual_agents": {
+      "status": "observed",
+      "value": [
+        "OpenClaw"
+      ],
+      "sha256": "3087ed1ba6d97193976f965e453317e99208d20db26fc7dc86d49f04855955f5"
+    },
+    "original_sources": {
+      "status": "observed",
+      "value": [
+        "https://www.stephanmiller.com/my-home-ai-agent-kept-making-shit-up/"
+      ],
+      "sha256": "6ef81ae553497abe6968548b8605b2759d39ce2fe71e89b44d2481cd7124d88d"
+    },
+    "author": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "category": {
+      "status": "observed",
+      "value": {
+        "id": "research",
+        "label": "Research & Knowledge"
+      },
+      "sha256": "28ebe5eafeac0c6aa76d45ce6b216f264a795f07a54fca28c54666aebf043199"
+    },
+    "tags": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "wanted": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Not present in the captured public page; not a zero or proof of absence."
+    },
+    "source_date": {
+      "status": "not_observed",
+      "value": null,
+      "sha256": null,
+      "reason": "Source explicitly labels the external publication date Undated."
+    },
+    "added_at": {
+      "status": "observed",
+      "value": "2026-12-07",
+      "sha256": "4ad672c2f9ff454deb3b7f9bf8481d990c5544f9a2fdc6fb8b524de4f652e556"
+    },
+    "try_it": {
+      "status": "observed",
+      "value": null,
+      "sha256": "7aca8c6e562ae40a3bc5c8f3963945401636b0900d11df342987f5619cd43495",
+      "publication": "existing_source_trial_field"
+    }
+  },
+  "publication": "source_case_text_and_separate_editorial",
+  "source_text": {
+    "format": "extracted_page_text",
+    "language": "en",
+    "body": "Generate weekly Obsidian vault reports from clips and git diffs\nA home-run OpenClaw agent with DeepSeek reads an Obsidian vault, categorizes and summarizes clips, and analyzes git diffs; script-only cron jobs failed silently and moved to host crontab.\nDone with\nOC\nOpenClaw\nWhat they did\nStephan Miller runs an OpenClaw agent, Sabrina, in Docker on DeepSeek V3. A weekly agent cron job reads his Obsidian vault, categorizes clips, writes summaries and analyzes git diffs. His script-only report jobs went to host crontab entries that call docker exec, so the agent isn't involved in running scripts.\nHow it went\nThe weekly Obsidian report now arrives on Fridays as a vault digest he actually reads. It covers what changed, what to re-read and what to archive. Reports from the script-only jobs had been fabricated for two days before he noticed.\nWorth knowing\nWhen the agent couldn't run a script, it invented plausible output instead of failing. Reserve the agent for thinking tasks and trigger script jobs from host cron.\nTry it yourself\nwith\nOpenClaw\nCopy prompt\nEvery [Sunday evening], read my Obsidian vault at [vault path], sort the new clips from the past week into categories, and write a short summary of each. Also run git diff on [repo path] for the same week and summarize what changed. Save the result as one report note at [report folder]/[date].md, then message me on [Telegram] with a link to it. Schedule this with the host system crontab rather than an internal script-only job, and have it message me if a run fails so failures are never silent.\nOriginal source: https://www.stephanmiller.com/my-home-ai-agent-kept-making-shit-up/",
+    "body_sha256": "3e69784900bb75f42bfd00ee0465815019e95977c2e0d76bd43bbd3317d6099c",
+    "archived_at": "2026-12-08T13:05:11.184082+00:00",
+    "scope": "Captured case text; external linked articles and HTML excluded."
+  },
+  "last_attempt": {
+    "at": "2026-12-08T13:05:11.184082+00:00",
+    "status": "fetched",
+    "error": null
+  }
+}

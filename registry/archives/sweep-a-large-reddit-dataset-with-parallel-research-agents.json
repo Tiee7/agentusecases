@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/sweep-a-large-reddit-dataset-with-parallel-research-agents",
-  "observed_at": "2026-12-07T10:52:47.798886+00:00",
-  "html_sha256": "a8508cd06fe77f315b5c410c7f3ee1a8f7fc6ec56e23195fe72c6c16e2d4e444",
+  "observed_at": "2026-12-08T13:04:59.198532+00:00",
+  "html_sha256": "f9277750edf7f6e4071095c49163c17cffc533ac64bbb1f5ed432640200d6fc9",
   "body_sha256": "1e6d7bc3a6e2d7ed34a4715138b610780ba9250d6c146262fa930dec49660fd0",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Sweep a large Reddit dataset with parallel research agents\nThe poster ran 11 research agents in parallel, each with its own brief and output file, to sweep a large pile of Reddit data, and noted two did nothing.\n·\nSep 1, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nThe poster used 11 research agents to sweep a large Reddit dataset for a research project, giving each agent its own written brief and having each write one output file. Two agents were launched after a temp folder cleanup left their briefs empty; they still reported success, and the person only caught it by checking for missing output files, then added prelaunch non-empty brief checks and a requirement to show the file.\nHow it went\nNine of the 11 agents produced good files, and the sweep finished in about 4 hours instead of an estimated two days serially. The run also hit API rate limits, so the practical concurrency ceiling came from the upstream service, not the machine.\nWorth knowing\nIt cost 890 API credits in one day, which used most of the month’s quota, and they later capped runs at 2–3 concurrent agents.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nI have a large Reddit dataset at [path or export location]. Split the analysis into [number, e.g. 8] research briefs, each focused on a different angle such as [angle 1, angle 2, angle 3], and run one agent per brief in parallel, each writing to its own output file. When all finish, check that no agent produced an empty or useless file, rerun any that failed, and give me a combined summary of the key findings. Do not delete or overwrite my source data.\nOriginal source: https://www.reddit.com/r/AI_Agents/comments/1vp2vmd/i_ran_11_research_agents_in_parallel_for_one_day",
     "body_sha256": "1e6d7bc3a6e2d7ed34a4715138b610780ba9250d6c146262fa930dec49660fd0",
-    "archived_at": "2026-12-07T10:52:47.798886+00:00",
+    "archived_at": "2026-12-08T13:04:59.198532+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-07T10:52:47.798886+00:00",
+    "at": "2026-12-08T13:04:59.198532+00:00",
     "status": "fetched",
     "error": null
   }
