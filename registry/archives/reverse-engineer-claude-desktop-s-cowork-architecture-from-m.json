@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/reverse-engineer-claude-desktop-s-cowork-architecture-from-m",
-  "observed_at": "2026-12-08T13:02:23.201128+00:00",
-  "html_sha256": "45e4224bde16f0a14f9a7b9d7d5c1c20009141f9d138cb7064b7852c72a8064c",
+  "observed_at": "2026-12-09T13:44:46.383066+00:00",
+  "html_sha256": "5ea0e3bc58654b997f928e1d5d03a06d468cb0d7f6336d8c126063bc6105fc7f",
   "body_sha256": "2e72cbb679e0b78e390142d808120310d1a35a1628f3f0d1d5625761c7e626df",
   "status": "observed",
   "fields": {
@@ -96,11 +96,11 @@
     "language": "en",
     "body": "Reverse engineer Claude Desktop's Cowork architecture from minified JS\nA contributor pointed Claude at minified JavaScript and asked it to reverse engineer how Cowork mode works, producing an architecture deep dive.\nDone with\nCL\nClaude\nCW\nClaude Cowork\nWhat they did\nThe author, who maintains a Linux repackaging project for Claude Desktop, fed Claude Desktop’s minified JavaScript to Claude and had it reverse engineer Cowork mode. From that analysis and follow-up discussion, they traced a startup flow where Claude Desktop downloads or promotes a roughly 2GB Linux rootfs, boots a VM with Apple’s Virtualization Framework and 8GB RAM, installs Claude Code CLI inside it via an installSdk() RPC call, mounts user folders with VirtioFS, and runs work inside bubblewrap plus seccomp; a commenter then verified a config flag the author had identified.\nHow it went\nThe result was an architecture deep dive the author says included code samples, diagrams, and evidence that Anthropic hosts both ARM and x64 VM images, suggesting a Linux version might be feasible. It did not directly answer every behavior question in-thread, such as how Cowork controls Mac apps.\nWorth knowing\nA practical catch from the thread is that Cowork appears tied to a secureVmFeaturesEnabled setting in Claude Desktop’s config; setting it false produced “Feature disabled” for one commenter.\nTry it yourself\nwith\nClaude\nCopy prompt\nI'm attaching the minified JavaScript from [app or file name]. Reverse engineer how [feature, e.g. a mode or workflow] works and write an architecture deep dive covering the main components, how they communicate, where data and permissions flow, and any notable design decisions. Mark what you inferred versus what the code shows directly, and list open questions. Stop when you have a structured write-up with a diagram described in text.\nOriginal source: https://www.reddit.com/r/ClaudeAI/comments/1qnrldh/deep_dive_how_claude_desktops_cowork_mode",
     "body_sha256": "2e72cbb679e0b78e390142d808120310d1a35a1628f3f0d1d5625761c7e626df",
-    "archived_at": "2026-12-08T13:02:23.201128+00:00",
+    "archived_at": "2026-12-09T13:44:46.383066+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-08T13:02:23.201128+00:00",
+    "at": "2026-12-09T13:44:46.383066+00:00",
     "status": "fetched",
     "error": null
   }

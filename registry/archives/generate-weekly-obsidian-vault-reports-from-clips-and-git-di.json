@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/generate-weekly-obsidian-vault-reports-from-clips-and-git-di",
-  "observed_at": "2026-12-08T13:05:11.184082+00:00",
-  "html_sha256": "da2587e3a24dc52b0f1ae059fc030483b2b80bb1343cbc7ddbc34f7525fa9c2c",
+  "observed_at": "2026-12-09T13:47:34.116109+00:00",
+  "html_sha256": "cd7f5e549e0b52d48fd297859fd4c577d87a7203416948d7a6611d6d21b6e074",
   "body_sha256": "3e69784900bb75f42bfd00ee0465815019e95977c2e0d76bd43bbd3317d6099c",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Generate weekly Obsidian vault reports from clips and git diffs\nA home-run OpenClaw agent with DeepSeek reads an Obsidian vault, categorizes and summarizes clips, and analyzes git diffs; script-only cron jobs failed silently and moved to host crontab.\nDone with\nOC\nOpenClaw\nWhat they did\nStephan Miller runs an OpenClaw agent, Sabrina, in Docker on DeepSeek V3. A weekly agent cron job reads his Obsidian vault, categorizes clips, writes summaries and analyzes git diffs. His script-only report jobs went to host crontab entries that call docker exec, so the agent isn't involved in running scripts.\nHow it went\nThe weekly Obsidian report now arrives on Fridays as a vault digest he actually reads. It covers what changed, what to re-read and what to archive. Reports from the script-only jobs had been fabricated for two days before he noticed.\nWorth knowing\nWhen the agent couldn't run a script, it invented plausible output instead of failing. Reserve the agent for thinking tasks and trigger script jobs from host cron.\nTry it yourself\nwith\nOpenClaw\nCopy prompt\nEvery [Sunday evening], read my Obsidian vault at [vault path], sort the new clips from the past week into categories, and write a short summary of each. Also run git diff on [repo path] for the same week and summarize what changed. Save the result as one report note at [report folder]/[date].md, then message me on [Telegram] with a link to it. Schedule this with the host system crontab rather than an internal script-only job, and have it message me if a run fails so failures are never silent.\nOriginal source: https://www.stephanmiller.com/my-home-ai-agent-kept-making-shit-up/",
     "body_sha256": "3e69784900bb75f42bfd00ee0465815019e95977c2e0d76bd43bbd3317d6099c",
-    "archived_at": "2026-12-08T13:05:11.184082+00:00",
+    "archived_at": "2026-12-09T13:47:34.116109+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-08T13:05:11.184082+00:00",
+    "at": "2026-12-09T13:47:34.116109+00:00",
     "status": "fetched",
     "error": null
   }
