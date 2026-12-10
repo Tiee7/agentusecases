@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/route-emails-to-four-specialized-agents",
-  "observed_at": "2026-12-09T13:46:14.388505+00:00",
-  "html_sha256": "883b776c4d9cfcdd6c1926beb2237e6d07df4029a9d008e44e32c9c0431c9be3",
+  "observed_at": "2026-12-10T16:27:14.990147+00:00",
+  "html_sha256": "ad3e2d910aa55fd1097ffabf56edcdc913dad12e8d4a9d3eee08ee4d997659ed",
   "body_sha256": "83318b20721807687564ce506dfa88b0cc81dad9ac6cf60bcb0418ea74c30760",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Route emails to four specialized agents\nThe poster split email automation into four specialized n8n agents, with routing to dedicated subflows and reply drafting.\n·\nJun 1, 2025\nDone with\nN8\nn8n\nWhat they did\nThey rebuilt one catch-all email agent in n8n into a Gmail-triggered workflow with a first AI agent acting only as a classifier, then a switch node routed each message to one of four separate agent flows. Those subflows handled distinct tools and actions: sales drafted replies, logged leads to Google Sheets, and alerted Slack; HR could decide on meetings and create calendar events; support queried Pinecone and answered from retrieved context; job applications extracted candidate details, logged them, scheduled interviews, and sent follow-ups.\nHow it went\nThe poster says the split fixed the growing prompt size and inconsistency they hit with a single agent, but gives no performance metrics and explicitly asks whether companies would find it practical or trustworthy. In comments they add there was no orchestrator beyond the initial classifier plus switch routing.\nWorth knowing\nThey say multi-agent routing costs more in tokens, and suggest using Ollama to cut that cost.\nTry it yourself\nwith\nn8n\nCopy prompt\nDesign an n8n email system with a router agent that classifies incoming mail from [email account] and passes it to specialized sub-agents for [category 1, e.g. sales], [category 2, e.g. support], [category 3, e.g. scheduling], and [category 4, e.g. everything else]. Each sub-agent should draft a reply saved as a draft, following [guidelines for each]. Don't send anything automatically, and test with one sample email per category.\nOriginal source: https://www.reddit.com/r/n8n/comments/1uehxy0/i_stopped_trying_to_build_one_ai_email_assistant",
     "body_sha256": "83318b20721807687564ce506dfa88b0cc81dad9ac6cf60bcb0418ea74c30760",
-    "archived_at": "2026-12-09T13:46:14.388505+00:00",
+    "archived_at": "2026-12-10T16:27:14.990147+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-09T13:46:14.388505+00:00",
+    "at": "2026-12-10T16:27:14.990147+00:00",
     "status": "fetched",
     "error": null
   }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/transcribe-meeting-recordings-in-a-group-chat-bot",
-  "observed_at": "2026-12-09T13:43:00.391146+00:00",
-  "html_sha256": "7ecbd16848ba6831daf2da43c19a78bfdc7ffd13ab6295f14b9f936b4116ea04",
+  "observed_at": "2026-12-10T16:24:01.101600+00:00",
+  "html_sha256": "7483ee586e531c812c0b4a09e0ce639f749d49436b176df5bb9ef010af6426cd",
   "body_sha256": "261ccfac1ebee6ea47a0954338417eb3dabd768ffbda8261dd9ce1912cc94ecc",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Transcribe meeting recordings in a group chat bot\nA contributor added an audio-to-text tool to a QQ group chat agent so it could turn a 58MB meeting recording into minutes, which worked end to end in production.\n·\nNov 29, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nAn AI agent (Hermes Agent with a GLM model), supervised by foxlesbiao, wrote a get_message_audio tool. It fetches the voice, video or audio-file URL from the QQ message, downloads it, writes a temp file, converts it with ffmpeg to 16k PCM, and sends that to Seed-ASR over WebSocket. The transcript goes back to the chat model. The maintainer reviewed it and requested fixes.\nHow it went\nA 58MB real meeting recording transcribed end to end on the production instance. The first PR version had a bug that made ffmpeg fail on every call; fixes followed, and the PR was merged.\nWorth knowing\nWriting the file to disk before ffmpeg matters, since m4a/mp4 files often have their metadata at the end. Set a per-hour quota, because pay-per-use transcription can run up the bill.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nIn my chat bot project at [folder path], add a tool that takes an uploaded meeting recording ([format, e.g. mp3], up to [size] MB) and turns it into text, then into meeting minutes with attendees, decisions, and action items. Use [speech-to-text service or local model] and split long files if needed. You're done when a sample recording in [path] produces minutes end to end, and show me the plan before changing any existing code.\nOriginal source: https://github.com/sakurawwwxh/qq-agent-plus/pull/13",
     "body_sha256": "261ccfac1ebee6ea47a0954338417eb3dabd768ffbda8261dd9ce1912cc94ecc",
-    "archived_at": "2026-12-09T13:43:00.391146+00:00",
+    "archived_at": "2026-12-10T16:24:01.101600+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-09T13:43:00.391146+00:00",
+    "at": "2026-12-10T16:24:01.101600+00:00",
     "status": "fetched",
     "error": null
   }

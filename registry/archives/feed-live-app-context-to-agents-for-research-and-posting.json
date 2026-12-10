@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/feed-live-app-context-to-agents-for-research-and-posting",
-  "observed_at": "2026-12-09T13:47:24.401012+00:00",
-  "html_sha256": "8ac66a8f0784752ab4dced14be1556799def8a5811e21f051d1c71736b062a32",
+  "observed_at": "2026-12-10T16:28:25.073325+00:00",
+  "html_sha256": "935f00815f53101651f3d3c2f784cf919b5ab3a7c757d11559ea20398390569e",
   "body_sha256": "d561facb3ec04f50275da2a911a14db4332ac1be46baf9105f5bd9f40e2caed6",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Feed live app context to agents for research and posting\nA commenter uses browser sessions logged into live apps to give agents context for research, drafting, SEO checks and scheduling posts across channels.\n·\nMay 1, 2026\nDone with a\ncustom-built or unnamed agent\nWhat they did\nThe commenter said their team keeps browser sessions logged into live apps and lets agents pull context on demand, instead of using a synced RAG index. In practice, they use this for content operations like research, drafting, SEO checks, and scheduling posts across channels, and they built a layer that first decides which apps are relevant before fetching context because too little or too much context both cause failures.\nHow it went\nThey reported the approach avoids stale data from fast-changing apps, but said context selection is the hard part: agents can hallucinate with too little context or miss the signal with too much. They also said most of the work is operational plumbing, with about 20% on AI logic and 80% on error handling and retries.\nWorth knowing\nTheir main catch was implementation effort: they said only about 20% of the work is the AI logic, with 80% spent on retries, error handling, and preventing flaky API calls from breaking the pipeline.\nTry it yourself\nwith\nClaude in Chrome\nCopy prompt\nUsing my logged-in browser sessions for [apps, e.g. analytics, CMS, social scheduler], gather the context you need to research [topic or product], draft [number] posts for [channels], and run a basic SEO check on [page URL]. Put the drafts and SEO findings in one summary for me to review. Do not publish or schedule anything until you have shown me each post and I have approved it.\nOriginal source: https://www.reddit.com/r/AI_Agents/comments/1snagk0/how_are_you_actually_using_ai_agents_in_real",
     "body_sha256": "d561facb3ec04f50275da2a911a14db4332ac1be46baf9105f5bd9f40e2caed6",
-    "archived_at": "2026-12-09T13:47:24.401012+00:00",
+    "archived_at": "2026-12-10T16:28:25.073325+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-09T13:47:24.401012+00:00",
+    "at": "2026-12-10T16:28:25.073325+00:00",
     "status": "fetched",
     "error": null
   }
