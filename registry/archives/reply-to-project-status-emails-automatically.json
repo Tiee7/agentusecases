@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/reply-to-project-status-emails-automatically",
-  "observed_at": "2026-12-10T16:27:17.105468+00:00",
-  "html_sha256": "9583734a57d69142fe4675b6c6b6df52c61256eb6212a42630af2986d75270c9",
+  "observed_at": "2026-12-11T17:29:26.134901+00:00",
+  "html_sha256": "4133d326445acb89f7ca94f4fd65baa1dbddaef78e5dc78ccaeff84fc12786df",
   "body_sha256": "23460a717053b382853f8f923a9650af99d4e2d7351a0f51f4c0b39636bbd431",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Reply to project status emails automatically\nAn n8n AI agent connected to Pinecone classifies project status emails and replies with the correct status.\n·\nNov 1, 2024\nDone with\nN8\nn8n\nWhat they did\nThe workflow started with a form where the user uploaded work PDFs; n8n extracted text from PDFs that already had selectable text, created embeddings, and stored them in Pinecone. A chatbot then used RAG over Pinecone to answer questions and draft email replies, which it sent back to his dad for use; the fully automatic Gmail classification-and-reply flow was only planned, not finished.\nHow it went\nIt solved the main pain point enough to impress his dad by replacing a manual document search that usually took almost a day. It fell short of the title use case because pulling incoming emails, classifying them by project, and auto-sending replies were still next steps.\nWorth knowing\nThe key catch is that this version relied on PDFs with selectable text rather than OCR, and the Gmail-connected auto-reply part was not yet implemented.\nTry it yourself\nwith\nn8n\nCopy prompt\nBuild an n8n AI agent that reads incoming project status emails sent to [email account], looks up the current status in a Pinecone index built from [source, e.g. project docs or tracker export], and replies with the right status and next step. Before it sends anything live, show me the reply for [number] test emails and ask me to approve switching to auto-send. Include a fallback that forwards unclear emails to me.\nOriginal source: https://www.reddit.com/r/n8n/comments/1nm12ah/made_my_first_n8n_workflow",
     "body_sha256": "23460a717053b382853f8f923a9650af99d4e2d7351a0f51f4c0b39636bbd431",
-    "archived_at": "2026-12-10T16:27:17.105468+00:00",
+    "archived_at": "2026-12-11T17:29:26.134901+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-10T16:27:17.105468+00:00",
+    "at": "2026-12-11T17:29:26.134901+00:00",
     "status": "fetched",
     "error": null
   }

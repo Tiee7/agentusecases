@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/rebook-flights-from-a-war-zone-with-a-browser-agent",
-  "observed_at": "2026-12-10T16:24:07.086681+00:00",
-  "html_sha256": "287d430aaf2e0e986da9faf74b64ed4b6c180b4056931df66048b8f24941a3e2",
+  "observed_at": "2026-12-11T17:26:16.162147+00:00",
+  "html_sha256": "80e663e954952a888a5877496c400dc94b59c23c08f6ea982468afad71e6dbf2",
   "body_sha256": "e910ef08623bb91fc8afaf954fed49daff33c4aa792e2c023ecc15bf63364bd6",
   "status": "observed",
   "fields": {
@@ -96,11 +96,11 @@
     "language": "en",
     "body": "Rebook flights from a war zone with a browser agent\nThe poster tried Claude Code with Chrome to wait for a human and message the airline to rebook their flight, but the run hit rate limits during the waiting step.\n·\nFeb 1, 2025\nDone with\nCC\nClaude Code\nCH\nClaude in Chrome\nWhat they did\nThe poster used Claude Code with Chrome to open the airline’s live chat, using a simple prompt that included their full name, flight PNR, and disruption details. The agent got the support chat started and sent the first message, then kept checking screenshots every 30 seconds to see whether a human had joined; when that waiting loop stalled or disconnected, the poster restarted it and later replaced the wait with a browser console script that played a sound when someone responded.\nHow it went\nIt worked for starting the live chat, but not for completing the rebooking. The first run lasted 12 minutes 45 seconds before stopping, later runs disconnected after 21 minutes or 5 minutes, and the poster then hit the API rate limit.\nWorth knowing\nTheir main catch was cost: each 30-second wait used about 100 to 200 tokens, so passive monitoring quickly ran into limits.\nTry it yourself\nwith\nClaude Code\nCopy prompt\nOpen the [airline name] website and sign in with my account for booking [confirmation code]. My flight on [date] was disrupted, so find the rebooking or contact option and prepare a request to move me to the next available flight to [destination], preferably before [date/time]. Pause and show me the exact message or rebooking choice before you submit anything, and tell me if you hit a waiting step or queue so I can decide how long to keep it going.\nOriginal source: https://www.reddit.com/r/ClaudeCode/comments/1ri4j7i/using_cc_chrome_in_a_war_zone_to_rebook_my_flights",
     "body_sha256": "e910ef08623bb91fc8afaf954fed49daff33c4aa792e2c023ecc15bf63364bd6",
-    "archived_at": "2026-12-10T16:24:07.086681+00:00",
+    "archived_at": "2026-12-11T17:26:16.162147+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-10T16:24:07.086681+00:00",
+    "at": "2026-12-11T17:26:16.162147+00:00",
     "status": "fetched",
     "error": null
   }
