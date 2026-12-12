@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/answer-customer-emails-from-a-company-knowledge-base",
-  "observed_at": "2026-12-11T17:29:28.016418+00:00",
-  "html_sha256": "df085cb7916ac5e021ac5865fa5f114a2786db15f9192caab815fb21593da985",
+  "observed_at": "2026-12-12T16:46:29.166637+00:00",
+  "html_sha256": "eeeee6e4b41372be036c588a34fe44a31f73d63467f76d666804ab2005e383e6",
   "body_sha256": "d881d1df026cc26c2241bce0abc41a2dc3c5f9f872dda9b32ea212de25548d9e",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Answer customer emails from a company knowledge base\nAn n8n agent pulls company info from a vector database to generate replies to customer emails.\n·\nApr 1, 2025\nDone with\nN8\nn8n\nWhat they did\nThe workflow watches Gmail for incoming customer messages, classifies each one into buckets like support, technical issue, or high priority, and applies labels for organization. It then uses an AI agent connected to a Pinecone vector database of company information such as services and policies to draft a reply, sends that draft to Telegram for review, and only saves it as an email draft after approval; if rejected, the agent revises and resends it.\nHow it went\nThe post frames it as a practice project to reduce manual inbox checking, speed up repetitive responses, and keep replies consistent, with policy updates handled by updating the data source. It does not report any test volume, accuracy, or production results.\nWorth knowing\nThe main catch is that it is not fully autonomous: a person still reviews the Telegram draft and approves it before an email draft is created.\nTry it yourself\nwith\nn8n\nCopy prompt\nBuild an n8n workflow that takes incoming customer emails to [support address], searches a vector database built from our [help docs/FAQ/policies] for relevant info, and drafts a reply that cites that info. Save replies as drafts for human review rather than sending, and escalate anything the knowledge base doesn't cover to [person or channel]. Test it on [number] past customer emails.\nOriginal source: https://www.reddit.com/r/n8nbusinessautomation/comments/1saitcf/built_a_simple_ai_workflow_to_handle_customer",
     "body_sha256": "d881d1df026cc26c2241bce0abc41a2dc3c5f9f872dda9b32ea212de25548d9e",
-    "archived_at": "2026-12-11T17:29:28.016418+00:00",
+    "archived_at": "2026-12-12T16:46:29.166637+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-11T17:29:28.016418+00:00",
+    "at": "2026-12-12T16:46:29.166637+00:00",
     "status": "fetched",
     "error": null
   }

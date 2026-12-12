@@ -1,8 +1,8 @@
 {
   "version": 1,
   "url": "https://agentusecases.ai/use-case/extract-pdf-data-from-emails-into-a-crm-and-draft-replies",
-  "observed_at": "2026-12-11T17:29:20.127956+00:00",
-  "html_sha256": "15919ddca36fb46c8165c32adc1f1b5267d5bb14c37a4f406a5c223660a9d66b",
+  "observed_at": "2026-12-12T16:46:21.093200+00:00",
+  "html_sha256": "a72347d75ec4fce52e385559542017160902a9a3fa565e4816f23d11fc0789bd",
   "body_sha256": "d075bea5c4afbf22397315c0792b1603ccffaa61de8aff635b9e4a1b37f184e6",
   "status": "observed",
   "fields": {
@@ -95,11 +95,11 @@
     "language": "en",
     "body": "Extract PDF data from emails into a CRM and draft replies\nAn n8n workflow triages incoming emails with PDFs, extracts structured data into a Google Sheets CRM, and drafts a ready-to-send reply.\n·\nJul 1, 2025\nDone with\nN8\nn8n\nWhat they did\nThe poster built an n8n workflow for inbound emails with PDF attachments: a Gmail trigger starts it, an Extract-from-File node pulls the PDF content, Claude Haiku first classifies the email, and quote emails go to Claude Sonnet to extract fields from the PDF. The output is parsed to JSON, appended to a Google Sheets CRM, and used to draft a reply, with a person reviewing the draft in Gmail before sending; there is also an error-alert branch.\nHow it went\nIt removed the manual open-read-retype-reply loop for quote emails and the author shared a cleaned template based on a production workflow. In the shared version, auditability is still weak because the only trace is n8n execution history unless extra columns are added to the sheet.\nWorth knowing\nTwo practical catches from the post: keep Extract-from-File immediately after the trigger so the PDF binary survives, and use Haiku for triage plus Sonnet for extraction to lower API cost.\nTry it yourself\nwith\nn8n\nCopy prompt\nBuild a workflow that triggers on new emails in [Gmail/Outlook account] that have PDF attachments. Extract [fields, e.g. sender, invoice number, amount, due date] from each PDF into a row in my Google Sheet [sheet name], then draft a reply saved as a draft that acknowledges receipt and mentions the key details. It's done when a test email produces a new row and a draft; never send automatically.\nOriginal source: https://www.reddit.com/r/n8n/comments/1u8egfs/built_an_ai_pipeline_that_reads_incoming_emails",
     "body_sha256": "d075bea5c4afbf22397315c0792b1603ccffaa61de8aff635b9e4a1b37f184e6",
-    "archived_at": "2026-12-11T17:29:20.127956+00:00",
+    "archived_at": "2026-12-12T16:46:21.093200+00:00",
     "scope": "Captured case text; external linked articles and HTML excluded."
   },
   "last_attempt": {
-    "at": "2026-12-11T17:29:20.127956+00:00",
+    "at": "2026-12-12T16:46:21.093200+00:00",
     "status": "fetched",
     "error": null
   }
